@@ -377,15 +377,76 @@ footer{border-top:1px solid var(--line);background:#fbfdfb;padding:26px 0;margin
 </section>
 
 <section id="page-copy">
-  <h2>How Pitch changer works here</h2>
-  <p>This page is a task-specific entry point: the control named in the headline is the one to reach for first. Every page on this site loads one shared workbench: you open a single audio file you have the rights to use, set speed, key, loop points and effects once, then take a free 60-second preview. Pro unlocks full-length and batch exports from that same file.</p>
-  <h3>Where this page starts</h3>
-  <p>No preset is applied: speed 1.00x, 0 semitones, reverb off, center cancellation off and output gain at 0 dB. You can change any of those values before exporting; the preset is a starting point, not a limit.</p>
-  <h3>The exact steps on this page</h3>
-  <p>In practice, the Transpose slider changes pitch in semitones without changing playback speed. The result is rendered with OfflineAudioContext and encoded to WAV inside your browser. Nothing is uploaded and the free preview needs no account; Google sign-in is required only to buy Pro or unlock Pro features.</p>
-  <h3>What comes out</h3>
-  <p>The free tier exports a 16-bit WAV preview of the first 60 seconds or of the A-B region; Pro exports the full track. Batch export writes several versions plus a plain-text manifest, and the share link carries speed, key, loop points and notes - never the audio.</p>
-  <div class="card"><h3>Also available from this page</h3><ul><li>Slow down or speed up 50-125% while keeping the pitch</li><li>Transpose -12 to +12 semitones and mark an A-B loop</li><li>Pick any of eight presets; Pro exports several versions at once</li><li>Share a practice sheet by link - parameters only, never audio</li></ul></div>
+  <h2>Pitch changer: open, shift, preview, export</h2>
+  <p>This <strong>pitch changer</strong> is for changing the pitch of a song without changing its duration. In one sentence, it lets you <strong>change pitch of a song</strong> while keeping the tempo and timing intact: that is <strong>pitch shifting without changing speed</strong>.</p>
+  <div class="card">
+    <h3>1. Use the pitch changer in the tool above</h3>
+    <ol>
+      <li><strong>Open audio:</strong> drop an MP3, WAV, M4A, OGG, or FLAC file you have the right to use into the upload area.</li>
+      <li><strong>Drag the semitone slider:</strong> find the <strong>Transpose (applied on export)</strong> control labelled <strong>-12 to +12 semitones</strong>. Negative values lower the pitch; positive values raise it.</li>
+      <li><strong>Preview:</strong> press <strong>Play</strong> to hear the result. Compare the shifted melody with the original before exporting.</li>
+      <li><strong>Export WAV:</strong> press <strong>Export WAV</strong> to save the pitch-shifted version as a 16-bit WAV.</li>
+    </ol>
+    <p><a href="#tool">Open the pitch changer tool</a> to begin. The file is decoded and processed locally in your browser; the explanatory page does not add a separate paywall, price, or upgrade prompt.</p>
+  </div>
+
+  <div class="card">
+    <h3>2. Pitch shifting, speed changes, and transpose</h3>
+    <table style="width:100%;border-collapse:collapse">
+      <thead><tr><th style="text-align:left;padding:8px;border-bottom:1px solid var(--line)">Task</th><th style="text-align:left;padding:8px;border-bottom:1px solid var(--line)">What changes</th><th style="text-align:left;padding:8px;border-bottom:1px solid var(--line)">Best for</th></tr></thead>
+      <tbody>
+        <tr><td style="padding:8px;border-bottom:1px solid var(--line)"><strong>Pitch shift / transpose</strong></td><td style="padding:8px;border-bottom:1px solid var(--line)">Pitch and key move; duration stays the same</td><td style="padding:8px;border-bottom:1px solid var(--line)">Moving a melody into a singer’s or player’s comfortable range</td></tr>
+        <tr><td style="padding:8px;border-bottom:1px solid var(--line)"><a href="/change-speed-of-audio/">Speed change</a></td><td style="padding:8px;border-bottom:1px solid var(--line)">Duration and tempo move; practice mode keeps pitch locked</td><td style="padding:8px;border-bottom:1px solid var(--line)">Slowing a difficult passage for study or making it faster</td></tr>
+        <tr><td style="padding:8px"><a href="/transpose-song/">Transpose a song</a></td><td style="padding:8px">The song’s key moves by semitones</td><td style="padding:8px">Choosing a target key for a specific song, arrangement, or vocal range</td></tr>
+      </tbody>
+    </table>
+    <p>Use the <a href="/pitch-shifter-online/">online pitch shifter</a> for a direct pitch-only route, the <a href="/change-speed-of-audio/">change speed of audio tool</a> when timing—not key—is the problem, and the <a href="/transpose-song/">change key of a song tool</a> when the goal is specifically to transpose a song into another key.</p>
+  </div>
+
+  <div class="card">
+    <h3>3. Convert semitones into the right shift</h3>
+    <ol>
+      <li>Listen to the original and decide whether the melody is too high or too low.</li>
+      <li>Start with a small shift such as -1 or +1 semitone, preview it, then increase the amount in steps.</li>
+      <li>Check both the singer’s highest note and lowest note. For accompaniment, check whether the melody is still clear against the backing track.</li>
+      <li>When the key fits, export the WAV rather than relying on the preview alone.</li>
+    </ol>
+    <table style="width:100%;border-collapse:collapse">
+      <thead><tr><th style="text-align:left;padding:8px;border-bottom:1px solid var(--line)">Slider</th><th style="text-align:left;padding:8px;border-bottom:1px solid var(--line)">Semitones</th><th style="text-align:left;padding:8px;border-bottom:1px solid var(--line)">Effect on pitch</th><th style="text-align:left;padding:8px;border-bottom:1px solid var(--line)">Example result from C</th></tr></thead>
+      <tbody>
+        <tr><td style="padding:8px;border-bottom:1px solid var(--line)"><strong>-12</strong></td><td style="padding:8px;border-bottom:1px solid var(--line)">-12</td><td style="padding:8px;border-bottom:1px solid var(--line)">One octave lower</td><td style="padding:8px;border-bottom:1px solid var(--line)">C → C</td></tr>
+        <tr><td style="padding:8px;border-bottom:1px solid var(--line)"><strong>-7</strong></td><td style="padding:8px;border-bottom:1px solid var(--line)">-7</td><td style="padding:8px;border-bottom:1px solid var(--line)">Perfect fifth lower</td><td style="padding:8px;border-bottom:1px solid var(--line)">C → F</td></tr>
+        <tr><td style="padding:8px;border-bottom:1px solid var(--line)"><strong>-5</strong></td><td style="padding:8px;border-bottom:1px solid var(--line)">-5</td><td style="padding:8px;border-bottom:1px solid var(--line)">Perfect fourth lower</td><td style="padding:8px;border-bottom:1px solid var(--line)">C → G</td></tr>
+        <tr><td style="padding:8px;border-bottom:1px solid var(--line)"><strong>-3</strong></td><td style="padding:8px;border-bottom:1px solid var(--line)">-3</td><td style="padding:8px;border-bottom:1px solid var(--line)">Minor third lower</td><td style="padding:8px;border-bottom:1px solid var(--line)">C → A</td></tr>
+        <tr><td style="padding:8px;border-bottom:1px solid var(--line)"><strong>-1</strong></td><td style="padding:8px;border-bottom:1px solid var(--line)">-1</td><td style="padding:8px;border-bottom:1px solid var(--line)">One semitone lower</td><td style="padding:8px;border-bottom:1px solid var(--line)">C → B</td></tr>
+        <tr><td style="padding:8px;border-bottom:1px solid var(--line)"><strong>0</strong></td><td style="padding:8px;border-bottom:1px solid var(--line)">0</td><td style="padding:8px;border-bottom:1px solid var(--line)">No pitch change</td><td style="padding:8px;border-bottom:1px solid var(--line)">C → C</td></tr>
+        <tr><td style="padding:8px;border-bottom:1px solid var(--line)"><strong>+1</strong></td><td style="padding:8px;border-bottom:1px solid var(--line)">+1</td><td style="padding:8px;border-bottom:1px solid var(--line)">One semitone higher</td><td style="padding:8px;border-bottom:1px solid var(--line)">C → C♯</td></tr>
+        <tr><td style="padding:8px;border-bottom:1px solid var(--line)"><strong>+3</strong></td><td style="padding:8px;border-bottom:1px solid var(--line)">+3</td><td style="padding:8px;border-bottom:1px solid var(--line)">Minor third higher</td><td style="padding:8px;border-bottom:1px solid var(--line)">C → E♭</td></tr>
+        <tr><td style="padding:8px;border-bottom:1px solid var(--line)"><strong>+5</strong></td><td style="padding:8px;border-bottom:1px solid var(--line)">+5</td><td style="padding:8px;border-bottom:1px solid var(--line)">Perfect fourth higher</td><td style="padding:8px;border-bottom:1px solid var(--line)">C → F</td></tr>
+        <tr><td style="padding:8px;border-bottom:1px solid var(--line)"><strong>+7</strong></td><td style="padding:8px;border-bottom:1px solid var(--line)">+7</td><td style="padding:8px;border-bottom:1px solid var(--line)">Perfect fifth higher</td><td style="padding:8px;border-bottom:1px solid var(--line)">C → G</td></tr>
+        <tr><td style="padding:8px"><strong>+12</strong></td><td style="padding:8px">+12</td><td style="padding:8px">One octave higher</td><td style="padding:8px">C → C</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h3>4. Example: check a vocal and its accompaniment</h3>
+    <p>Suppose a recorded vocal is too high for the singer. Open the full mix, set the transpose slider to <strong>-2 semitones</strong>, and preview the same passage. Check that the singer can reach the lowest phrase without strain and that the new vocal still sits clearly above the accompaniment. Then play the accompaniment alone—using the <a href="/backing-track/">backing track tool</a> when needed—to confirm that the shifted melody does not collide with a guitar or piano line. If the vocal feels crowded, try -1 or -3 semitones and compare.</p>
+    <p>For a version without the centered lead vocal, open the <a href="/remove-vocals-for-practice/">remove vocals for practice tool</a>. Center cancellation is only an approximation: it can also weaken centered instruments, so compare the accompaniment with the original.</p>
+  </div>
+
+  <div class="card">
+    <h3>5. Frequently asked pitch changer questions</h3>
+    <details><summary><strong>Does changing pitch also change the speed?</strong></summary><p>No. This pitch shifter performs pitch shifting without changing speed: the shifted audio keeps the same duration and tempo. Use the <a href="/change-speed-of-audio/">speed changer</a> when you want the duration to change too.</p></details>
+    <details><summary><strong>Can I pitch-shift only one part of a song?</strong></summary><p>Not directly in this page’s main export flow: the transpose setting applies to the whole opened file. You can mark an A-B region on the waveform and use <strong>Export loop only</strong> to export that section with the chosen shift, but you cannot apply one shift to a selected segment while leaving the rest of the same full-track export unchanged.</p></details>
+    <details><summary><strong>Should I use pitch shifting or transposition?</strong></summary><p>They are closely related here: both move pitch in semitone steps without changing speed. Use this page’s semitone slider for a direct pitch-shift workflow, or <a href="/transpose-song/">change key of a song</a> when you want to transpose the song to a target key.</p></details>
+    <details><summary><strong>How many semitones should I move?</strong></summary><p>Start with one or two semitones and listen. Larger jumps such as ±5, ±7, or ±12 have a stronger musical effect and are useful when matching a different key or octave.</p></details>
+  </div>
+
+  <div class="card">
+    <h3>Ready to shift the pitch?</h3>
+    <p><a href="#tool"><strong>Open the pitch changer tool</strong></a> and one click returns you to the upload, semitone slider, preview, and WAV export controls.</p>
+  </div>
 </section>
 <section id="how">
   <h2 data-i18n="howH">Three steps to a practice track</h2>
