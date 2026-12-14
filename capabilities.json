@@ -2,6 +2,12 @@
   "name": "Songbench",
   "type": "client-side-audio-workbench",
   "domain": "https://songbench.online",
+  "deploy": {
+    "target": "production",
+    "branch": "main",
+    "publish_directory": ".",
+    "functions_directory": "functions/api"
+  },
   "contact_email": "contact@songbench.online",
   "terms_url": "https://songbench.online/terms/",
   "privacy_url": "https://songbench.online/privacy/",
