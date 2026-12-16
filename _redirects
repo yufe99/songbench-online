@@ -1,3 +1,10 @@
+# Merged slowed pages -> flagship (2026-12-16, one intent one page)
+/slowed-reverb-online/index.html /slowed-reverb/ 301
+/slowed-reverb-online/ /slowed-reverb/ 301
+/slowed-reverb-online /slowed-reverb/ 301
+/tiktok-slowed-reverb/index.html /slowed-reverb/ 301
+/tiktok-slowed-reverb/ /slowed-reverb/ 301
+/tiktok-slowed-reverb /slowed-reverb/ 301
 # Canonicalise raw file URLs so /tool/index.html never competes with /tool/
 /index.html / 301
 /*/index.html /:splat/ 301
