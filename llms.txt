@@ -51,7 +51,7 @@ recording does not make it royalty-free. Share links contain practice parameters
 - https://songbench.online/ :: slow down song without changing pitch
 - https://songbench.online/transpose-song/ :: change key of a song
 - https://songbench.online/ab-loop/ :: ab loop player
-- https://songbench.online/slowed-reverb/ :: slowed and reverb maker
+- https://songbench.online/slowed-reverb/ :: slowed and reverb generator (free online maker)
 - https://songbench.online/nightcore/ :: nightcore maker
 - https://songbench.online/daycore/ :: daycore maker
 - https://songbench.online/speed-up/ :: sped up song
@@ -66,7 +66,7 @@ recording does not make it royalty-free. Share links contain practice parameters
 - https://songbench.online/key-finder/ :: key finder
 - https://songbench.online/tap-tempo/ :: tap tempo
 - https://songbench.online/pitch-changer/ :: pitch changer
-- https://songbench.online/speed-changer/ :: speed changer
+- https://songbench.online/speed-changer/ :: audio speed changer
 - https://songbench.online/volume-booster/ :: volume booster
 - https://songbench.online/slow-down-for-practice/ :: slow down song for practice
 - https://songbench.online/slow-down-guitar-solo/ :: slow down guitar solo to learn
@@ -99,9 +99,7 @@ recording does not make it royalty-free. Share links contain practice parameters
 - https://songbench.online/music-speed-changer/ :: music speed changer
 - https://songbench.online/lower-key/ :: lower key of a song
 - https://songbench.online/raise-key/ :: raise key of a song
-- https://songbench.online/slowed-reverb-online/ :: slowed reverb online
 - https://songbench.online/sped-up-song-maker/ :: sped up song maker
-- https://songbench.online/tiktok-slowed-reverb/ :: tiktok slowed reverb
 
 ## Note on draft pages
 
