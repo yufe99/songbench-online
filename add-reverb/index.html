@@ -29,7 +29,7 @@
 <link rel="canonical" href="https://songbench.online/add-reverb/">
 <!--/SEO_BLOCK-->
 <!--CONFIG_BLOCK-->
-<script>window.PAGE_CONFIG={"key": "add-reverb", "lang": "en", "tier": "TOOL", "preset": "original", "publish": true, "title": "Add reverb to audio - Free Online Tool | Songbench", "desc": "Free add reverb to audio tool. Choose a generated hall, plate or room and dial the wet mix. Slow down, transpose, A-B loop, remove center vocals, add reverb and export WAV - all processed locally in your browser. No signup, no upload, no watermark.", "h1": "Add reverb to audio", "sub": "Choose a generated hall, plate or room and dial the wet mix. One file in, several versions out - free, in your browser, no signup and no upload.", "related": [{"u": "../audio-cutter/index.html", "t": "audio cutter"}, {"u": "../audio-trimmer/index.html", "t": "audio trimmer"}, {"u": "../mp3-to-wav/index.html", "t": "mp3 to wav"}, {"u": "../audio-normalizer/index.html", "t": "audio normalizer"}, {"u": "../bpm-finder/index.html", "t": "bpm finder"}, {"u": "../key-finder/index.html", "t": "key finder"}, {"u": "../index.html", "t": "slow down song without changing pi"}, {"u": "../transpose-song/index.html", "t": "change key of a song"}, {"u": "../ab-loop/index.html", "t": "ab loop player"}, {"u": "../slowed-reverb/index.html", "t": "slowed and reverb maker"}]};</script>
+<script>window.PAGE_CONFIG={"key": "add-reverb", "lang": "en", "tier": "TOOL", "preset": "reverb", "publish": true, "title": "Add reverb to audio - Free Online Tool | Songbench", "desc": "Free add reverb to audio tool. Choose a generated hall, plate or room and dial the wet mix. Slow down, transpose, A-B loop, remove center vocals, add reverb and export WAV - all processed locally in your browser. No signup, no upload, no watermark.", "h1": "Add reverb to audio", "sub": "Choose a generated hall, plate or room and dial the wet mix. One file in, several versions out - free, in your browser, no signup and no upload.", "related": [{"u": "../audio-cutter/index.html", "t": "audio cutter"}, {"u": "../audio-trimmer/index.html", "t": "audio trimmer"}, {"u": "../mp3-to-wav/index.html", "t": "mp3 to wav"}, {"u": "../audio-normalizer/index.html", "t": "audio normalizer"}, {"u": "../bpm-finder/index.html", "t": "bpm finder"}, {"u": "../key-finder/index.html", "t": "key finder"}, {"u": "../index.html", "t": "slow down song without changing pi"}, {"u": "../transpose-song/index.html", "t": "change key of a song"}, {"u": "../ab-loop/index.html", "t": "ab loop player"}, {"u": "../slowed-reverb/index.html", "t": "slowed and reverb generator"}]};</script>
 <!--/CONFIG_BLOCK-->
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Songbench","url":"https://songbench.online/","image":"https://songbench.online/og.png","applicationCategory":"MultimediaApplication","operatingSystem":"Any modern browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Make lesson-ready practice tracks from audio you own. Slow down, transpose, A-B loop, remove center vocals and export practice sheets. All processing runs locally in the browser.","featureList":["Slow down without changing pitch","Transpose by semitones","A-B loop a section","Remove centered lead vocal","Export WAV","Share a practice sheet by link","No account and no upload"]}
@@ -242,7 +242,7 @@ footer{border-top:1px solid var(--line);background:#fbfdfb;padding:26px 0;margin
   <div class="row fx">
     <div class="ctl" style="min-width:170px">
       <label><span data-i18n2="revL">Reverb mix</span><b id="revV">0%</b></label>
-      <input type="range" id="rev" min="0" max="70" value="0" step="5">
+      <input type="range" id="rev" min="0" max="70" value="35" step="5">
     </div>
     <div class="ctl" style="min-width:170px">
       <label><span data-i18n2="bassL">Warm bass</span><b id="bassV">0 dB</b></label>
@@ -743,6 +743,7 @@ function restoreHash(){
 }
 var PRESETS=[
 {id:"original",L:{en:"Original",es:"Original",pt:"Original",id:"Asli",ja:"オリジナル",ru:"Оригинал"},speed:1,semi:0,cancel:false,rev:0,sec:2.5,bass:0,pan:false},
+{id:"reverb",L:{en:"Reverb",es:"Reverb",pt:"Reverb",id:"Reverb",ja:"リバーブ",ru:"Реверб"},speed:1,semi:0,cancel:false,rev:0.35,sec:2.5,bass:0,pan:false},
 {id:"slowed",L:{en:"Slowed + reverb",es:"Slowed + reverb",pt:"Slowed + reverb",id:"Slowed + reverb",ja:"スロー＋リバーブ",ru:"Slowed + reverb"},speed:0.85,semi:0,follow:true,cancel:false,rev:0.35,sec:3.2,bass:6,pan:false},
 {id:"nightcore",L:{en:"Nightcore",es:"Nightcore",pt:"Nightcore",id:"Nightcore",ja:"ナイトコア",ru:"Найткор"},speed:1.25,semi:0,follow:true,cancel:false,rev:0.1,sec:0.8,bass:0,pan:false},
 {id:"daycore",L:{en:"Daycore",es:"Daycore",pt:"Daycore",id:"Daycore",ja:"デイコア",ru:"Дэйкор"},speed:0.8,semi:0,follow:true,cancel:false,rev:0.25,sec:2,bass:3,pan:false},
