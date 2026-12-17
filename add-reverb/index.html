@@ -241,7 +241,7 @@ footer{border-top:1px solid var(--line);background:#fbfdfb;padding:26px 0;margin
   <div class="presets" id="presets"></div>
   <div class="row fx">
     <div class="ctl" style="min-width:170px">
-      <label><span data-i18n2="revL">Reverb mix</span><b id="revV">0%</b></label>
+      <label><span data-i18n2="revL">Reverb mix</span><b id="revV">35%</b></label>
       <input type="range" id="rev" min="0" max="70" value="35" step="5">
     </div>
     <div class="ctl" style="min-width:170px">
@@ -380,7 +380,7 @@ footer{border-top:1px solid var(--line);background:#fbfdfb;padding:26px 0;margin
   <h2>How Add reverb to audio works here</h2>
   <p>This page is a task-specific entry point: the control named in the headline is the one to reach for first. Every page on this site loads one shared workbench: you open a single audio file you have the rights to use, set speed, key, loop points and effects once, then take a free 60-second preview. Pro unlocks full-length and batch exports from that same file.</p>
   <h3>Where this page starts</h3>
-  <p>No preset is applied: speed 1.00x, 0 semitones, reverb off, center cancellation off and output gain at 0 dB. You can change any of those values before exporting; the preset is a starting point, not a limit.</p>
+  <p>The Reverb preset is applied by default: speed 1.00x, 0 semitones, reverb mix at 35%, center cancellation off and output gain at 0 dB. You can change any of those values before exporting; the preset is a starting point, not a limit.</p>
   <h3>The exact steps on this page</h3>
   <p>In practice, the Reverb mix slider feeds a convolution node fed by an impulse response generated in your browser. The result is rendered with OfflineAudioContext and encoded to WAV inside your browser. Nothing is uploaded and the free preview needs no account; Google sign-in is required only to buy Pro or unlock Pro features.</p>
   <h3>What comes out</h3>
