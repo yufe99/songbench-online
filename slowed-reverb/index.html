@@ -224,6 +224,22 @@ footer{border-top:1px solid var(--line);background:#fbfdfb;padding:26px 0;margin
     <input type="file" id="file" accept="audio/*,.mp3,.wav,.m4a,.aac,.ogg,.flac">
   </div>
 
+  <div class="row" style="margin-top:14px">
+    <button class="pri" id="play" disabled data-i18n="btnPlay">Play</button>
+    <button id="stop" disabled data-i18n="btnStop">Stop</button>
+    <button id="loopBtn" disabled data-i18n="btnLoop">Loop: off</button>
+    <button id="clearLoop" disabled data-i18n="btnClear">Clear A-B</button>
+    <button id="cancelBtn" disabled data-i18n="btnCancel">Remove center vocal: off</button>
+  </div>
+
+  <div class="row" style="margin-top:10px">
+    <button id="expWav" disabled data-i18n="btnWav">Export WAV</button>
+    <button id="expLoop" disabled data-i18n="btnLoopWav">Export loop only</button>
+    <button id="expSheet" disabled data-i18n="btnSheet">Download practice sheet</button>
+    <button id="share" disabled data-i18n="btnShare">Copy share link</button>
+  </div>
+
+
   <div class="wave">
     <canvas id="cv" role="img" aria-label="Waveform with draggable A-B loop selection">Waveform display</canvas>
     <div class="legend">
@@ -242,7 +258,7 @@ footer{border-top:1px solid var(--line);background:#fbfdfb;padding:26px 0;margin
   <div class="presets" id="presets"></div>
   <div class="row fx">
     <div class="ctl" style="min-width:170px">
-      <label><span data-i18n2="revL">Reverb mix</span><b id="revV">0%</b></label>
+      <label><span data-i18n2="revL">Reverb mix</span><b id="revV">35%</b></label>
       <input type="range" id="rev" min="0" max="70" value="0" step="5">
     </div>
     <div class="ctl" style="min-width:170px">
@@ -263,14 +279,6 @@ footer{border-top:1px solid var(--line);background:#fbfdfb;padding:26px 0;margin
       <label><span data-i18n2="normL">Peak normalize</span><b id="normV">off</b></label>
       <button id="normBtn" data-i18n2="normOff">Normalize: off</button>
     </div>
-  </div>
-
-  <div class="row" style="margin-top:18px">
-    <button class="pri" id="play" disabled data-i18n="btnPlay">Play</button>
-    <button id="stop" disabled data-i18n="btnStop">Stop</button>
-    <button id="loopBtn" disabled data-i18n="btnLoop">Loop: off</button>
-    <button id="clearLoop" disabled data-i18n="btnClear">Clear A-B</button>
-    <button id="cancelBtn" disabled data-i18n="btnCancel">Remove center vocal: off</button>
   </div>
 
   <div class="row" style="margin-top:18px">
@@ -298,13 +306,6 @@ footer{border-top:1px solid var(--line);background:#fbfdfb;padding:26px 0;margin
       <label><span data-i18n="lbNote">Note for your student</span></label>
       <input type="text" id="note" placeholder="e.g. bars 12-20, watch the pickup" maxlength="160">
     </div>
-  </div>
-
-  <div class="row" style="margin-top:18px">
-    <button id="expWav" disabled data-i18n="btnWav">Export WAV</button>
-    <button id="expLoop" disabled data-i18n="btnLoopWav">Export loop only</button>
-    <button id="expSheet" disabled data-i18n="btnSheet">Download practice sheet</button>
-    <button id="share" disabled data-i18n="btnShare">Copy share link</button>
   </div>
 
   <div class="row" style="margin-top:18px">
