@@ -376,6 +376,32 @@ footer{border-top:1px solid var(--line);background:#fbfdfb;padding:26px 0;margin
 </div>
 </section>
 
+<section>
+  <h2>先给答案：上传即可读出调名与大调/小调</h2>
+  <p>This page is a song key finder: upload or play an audio file you have the right to use, and the estimated key name appears together with whether the key is major or minor. The result is an estimate, not a transcription - always confirm by ear against the chords and melody.</p>
+  <p><a href="#tool">本页测调工具：上传或播放音频，测出主调并给出可移调的目标调</a></p>
+</section>
+
+<section>
+  <h2>实测示例：一首歌的测调结果与改唱建议</h2>
+  <p>To find the key of a song, open the audio on this page and run the automatic analysis. In one example, a pop track with a clear verse and chorus was detected as D minor at 96 BPM. The singer found the low notes at the bottom of the verse uncomfortable, so the suggested practice move was to transpose up 2 semitones to E minor - a smaller shift than retuning the whole arrangement and enough to lift the lowest phrase into range.</p>
+</section>
+
+<section>
+  <h2>为什么手机能测出调（原理与误差）</h2>
+  <p>A key finder online works the same way in a phone browser as on a laptop: the page runs an FFT over the decoded audio, builds a chroma profile of the 12 pitch classes, and compares it with major and minor key templates. Phones are fine for this because the analysis is a calculation on samples already held in memory; it needs no server and no upload. The common error sources are the same everywhere - a mix with very little harmonic content, heavy reverb, a sudden modulation, or a capo that shifts the played key away from the written one. When the confidence feels low, analyse a clean 8-bar section without the vocal and check the result by ear.</p>
+</section>
+
+<section>
+  <h2>测到调之后怎么用：移调、半音、降调跟唱</h2>
+  <p>Once you have the detected key, use the Transpose slider on this page to move the song by semitones: negative values lower the key for a comfortable sing-along, positive values raise it. For a key that sits too high, drop it 2 or 3 semitones and re-export; for one that sits too low, raise it the same way. The practice sheet records the shift, so the student opens their own copy and gets the same starting point.</p>
+</section>
+
+<section>
+  <h2>常见问题：测不准时怎么办</h2>
+  <p>If the detection disagrees with what you hear, try a shorter, cleaner section, switch off any reverb or centre cancellation before analysing, or use Tap tempo to confirm the BPM first. A key that appears as the relative minor is a common false positive - C major and A minor share the same notes, so listen for the tonic to decide. When everything is ambiguous, set the key by hand in the Key field and trust the ear.</p>
+</section>
+
 <section id="page-copy">
   <h2>How Key finder works here</h2>
   <p>This page is a task-specific entry point: the control named in the headline is the one to reach for first. Every page on this site loads one shared workbench: you open a single audio file you have the rights to use, set speed, key, loop points and effects once, then take a free 60-second preview. Pro unlocks full-length and batch exports from that same file.</p>
