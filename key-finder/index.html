@@ -117,6 +117,15 @@ textarea{min-height:62px;resize:vertical}
 .remix-seo details{border-bottom:1px solid var(--line);padding:10px 0}
 .remix-seo summary{cursor:pointer;font-weight:600;font-size:14.5px}
 .remix-seo details p{margin:8px 0 0;color:var(--mut);font-size:14px}
+.key-guide h3{margin-top:24px}
+.key-guide p{max-width:820px}
+.key-guide .tool-entry{margin-top:10px;display:inline-block;font-weight:650}
+.key-guide .example{border-left:3px solid var(--acc);padding-left:16px}
+.key-guide table{width:100%;border-collapse:collapse;margin-top:12px}
+.key-guide th,.key-guide td{padding:10px 12px;border:1px solid var(--line);text-align:left}
+.key-guide th{background:var(--soft);color:var(--ink)}
+.key-guide details{border-bottom:1px solid var(--line);padding:12px 0}
+.key-guide summary{cursor:pointer;font-weight:650;color:var(--ink)}
 .faq summary{cursor:pointer;font-weight:600;color:#23362c}
 .faq p{color:var(--mut);font-size:14px;margin:8px 0 0}
 .note{background:#f7faef;border:1px solid #dce8c8;border-radius:14px;padding:15px 18px;font-size:13.5px;color:#4f6638}
@@ -374,6 +383,29 @@ footer{border-top:1px solid var(--line);background:#fbfdfb;padding:26px 0;margin
   <div class="status" id="status"></div>
   <p class="mut" style="margin:14px 0 0" data-i18n="techNote">All processing runs offline in your browser with the Web Audio API. Export is 16-bit WAV.</p>
 </div>
+</section>
+
+<section id="key-guide" class="key-guide">
+  <h2>Key finder guide: from an uploaded song to a practical target key</h2>
+  <p>A <strong>song key finder</strong> helps you find the key of a song, check whether it sounds major or minor, and choose a version that is easier to sing or play. This guide explains what the result means and how to use it in the workbench above.</p>
+
+  <h3>先给答案：上传即可读出调名与大调/小调</h3>
+  <p>Open an audio file in the tool, run the automatic analysis, and the page shows an estimated key such as D major or B minor. The estimate is based on the notes in the recording, so check it by ear and edit the <strong>Key</strong> field if needed. If you want to <strong>find the key of a song</strong>, this gives you a quick starting point without sending the audio anywhere.</p>
+  <p class="tool-entry"><a href="#analysisBox">本页测调工具：上传或播放音频，测出主调并给出可移调的目标调</a></p>
+
+  <h3>实测示例：一首歌的测调结果与改唱建议</h3>
+  <p class="example">Suppose a song is measured as <strong>D minor</strong>. A singer who is comfortable in F major can use the Transpose slider to move the exported track up two semitones, while the Key field remains the clear reference for the song. For an instrumental learner, the same result can be copied into the practice sheet beside a suggested tempo and loop.</p>
+
+  <h3>为什么手机能测出调（原理与误差）</h3>
+  <p>The browser converts the audio into short frequency frames, groups the strongest notes into twelve pitch classes, and compares their distribution with major and minor key profiles. This is why a modern phone can identify the likely center of a song: the Web Audio API does the signal analysis on the device. Results can be wrong when the recording is noisy, starts with a long intro, changes key, has heavy drums, or uses an unusual tuning, so an estimate is guidance rather than a laboratory measurement.</p>
+
+  <h3>测到调之后怎么用：移调、半音、降调跟唱</h3>
+  <p>Use the <strong>Transpose</strong> control to move the exported audio by whole semitones. A +1 semitone step brings a melody closer to a higher comfortable range; a -1 or -2 semitone step can make a high passage easier to follow. Transposition is applied on export, while the speed control can remain at 100% for pitch-preserving practice. Listen to the result and change the shift by one semitone at a time rather than making a large move at once.</p>
+
+  <h3>常见问题：测不准时怎么办</h3>
+  <details open><summary>Why might the detected key be different from the key I hear?</summary><p>Check the beginning of the track for an intro, listen for a strong tonal center, and compare the estimate with familiar notes. A song that modulates or has a short sample may need a manual Key entry.</p></details>
+  <details><summary>Can I use this key finder online on a phone?</summary><p>Yes. This <strong>key finder online</strong> runs in a current mobile browser. Open the file, wait for the waveform, then run the analysis. Audio is decoded and processed locally, so it is not uploaded.</p></details>
+  <details><summary>Does changing speed change the detected key?</summary><p>The analysis is intended for the original recording. Slowing or speeding up for practice can change how the harmony sounds, so transcribe the original key first and then use the separate Transpose control for the export.</p></details>
 </section>
 
 <section id="page-copy">
