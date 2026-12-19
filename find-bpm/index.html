@@ -376,6 +376,40 @@ footer{border-top:1px solid var(--line);background:#fbfdfb;padding:26px 0;margin
 </div>
 </section>
 
+<section id="direct-answer" style="padding-top:6px">
+  <h2>直接回答：怎么找一首歌的 BPM</h2>
+  <p>找一首歌的 BPM（每分钟拍数）有两条路：跟着节拍打点（tap tempo），或让工具自动估算。本站两种都有，而且都在你本地浏览器里完成，音频不上传。</p>
+  <h3>打拍子实例：用 Tap tempo 找 BPM</h3>
+  <p>打开音频后，一边播放一边跟着鼓点或节拍连续点击 <strong>Tap</strong> 按钮至少 4-8 次。工具会取最近几次点击的平均间隔，算出每分钟拍数。例如：</p>
+  <ul>
+    <li>每拍间隔约 0.5 秒 → 约 120 BPM</li>
+    <li>每拍间隔约 0.75 秒 → 约 80 BPM</li>
+    <li>每拍间隔约 0.4 秒 → 约 150 BPM</li>
+  </ul>
+  <p>点得越稳，结果越准。打完后 BPM 会显示在 Tap tempo 旁，并写进练习单。</p>
+  <h3>自动检测与手动修正</h3>
+  <p>打开文件后，本页的 <strong>Automatic tempo &amp; key</strong> 区域会自动估算 BPM 和调性，并给出参考值。估算值标记为 estimate，不保证精确，你可以这样手动修正：</p>
+  <ul>
+    <li>用 <strong>Tap</strong> 按钮手动打拍，覆盖自动结果</li>
+    <li>把估算的调性当作起点，按自己的耳朵确认并修改 Key 输入框</li>
+    <li>打开 <strong>Beat grid</strong>（节拍网格）对照波形，检查估算是否落在强拍上</li>
+    <li>始终以听感为准，上课前再核对一次</li>
+  </ul>
+  <h3>songbpm 与本站工具的区别</h3>
+  <p>songbpm.com 这类网站通常要你把歌曲交给它的服务器，或依赖它的曲库来匹配。本站不依赖曲库，也不上传音频：你打开自己有权使用的文件，BPM 和调性都在浏览器里本地计算，然后可以直接慢放、移调、A-B 循环、去人声、加混响并导出 WAV——全程不上传。</p>
+  <h3>本站工具怎么用</h3>
+  <p>在本页打开一个你有权使用的音频文件（MP3、WAV、M4A、OGG、FLAC），工具会在本地找出 BPM 与调性（估算值，可手动修正）。然后你可以：</p>
+  <ol>
+    <li>用 <strong>Speed</strong> 滑块慢放（50%-125%），练习时保持原调</li>
+    <li>用 <strong>Transpose</strong> 滑块移调（-12 到 +12 半音）</li>
+    <li>在波形上拖出 <strong>A-B 循环</strong>，反复练难点段落</li>
+    <li>点 <strong>Remove center vocal</strong> 去掉居中人声，做伴奏</li>
+    <li>加一点 <strong>Reverb mix</strong>，让练习更接近现场</li>
+    <li>点 <strong>Export WAV</strong> 导出 16-bit WAV；免费版可导出前 60 秒或 A-B 段落，Pro 解锁全曲</li>
+  </ol>
+  <p>全程在浏览器本地处理，音频不上传、不离开你的设备。</p>
+</section>
+
 <section id="page-copy">
   <h2>How Find bpm of a song works here</h2>
   <p>This page is a task-specific entry point: the control named in the headline is the one to reach for first. Every page on this site loads one shared workbench: you open a single audio file you have the rights to use, set speed, key, loop points and effects once, then take a free 60-second preview. Pro unlocks full-length and batch exports from that same file.</p>
