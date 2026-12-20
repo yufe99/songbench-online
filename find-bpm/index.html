@@ -410,6 +410,41 @@ footer{border-top:1px solid var(--line);background:#fbfdfb;padding:26px 0;margin
   <p>全程在浏览器本地处理，音频不上传、不离开你的设备。</p>
 </section>
 
+<section id="bpm-faq" style="padding-top:6px">
+  <h2>常见问题</h2>
+  <details><summary>find bpm of a song 需要把音频上传吗？</summary><p>不需要。本页在你的浏览器里解码和计算，音频不上传，也不离开你的设备。</p></details>
+  <details><summary>songbpm com 这类网站和本页有什么不同？</summary><p>那类网站通常依赖自己的曲库，或需要把文件交给服务器；本页不依赖曲库，只处理你自己打开的文件。</p></details>
+  <details><summary>读到的 BPM 会写进练习单吗？</summary><p>会。Tap 或自动分析得到的 BPM 都会写进练习单，上课前建议再用耳朵核对一次。</p></details>
+</section>
+<section id="bpm-uncertain" style="padding-top:6px">
+  <h2>估计不准时工具怎么提示</h2>
+  <p>自动分析的结果在本页标记为 estimate，并在分析完成后提示这是估算值、需要用耳朵确认。遇到摇摆节奏、变速或鼓点很弱的段落，估算可能落在相邻的倍数上；这时用 Tap 手动打一遍覆盖它，或打开 Beat grid 对照波形，看节拍线是否落在强拍上。</p>
+</section>
+<section id="bpm-ms" style="padding-top:6px">
+  <h2>把 BPM 换算成每拍毫秒</h2>
+  <p>每拍毫秒数 = 60000 ÷ BPM。120 BPM → 500 毫秒；100 BPM → 600 毫秒；80 BPM → 750 毫秒；150 BPM → 400 毫秒。这就是在 song bpm calculator 里用的同一个公式，你也可以直接用本页的 tap tempo 读出结果，不必另外找计算器。</p>
+</section>
+<section id="bpm-tempo" style="padding-top:6px">
+  <h2>BPM 与 tempo 是同一个数字</h2>
+  <p>在日常用法里，tempo 和 BPM 说的是同一件事：tempo 是速度，BPM 是它的单位写法。有人说 tempo 120，意思就是 120 BPM。像 songbpm com 这类查询给出的 tempo 数字，同样按 BPM 来读。</p>
+</section>
+<section id="bpm-steps" style="padding-top:6px">
+  <h2>三步在工具里自己测一次</h2>
+  <ol>
+    <li>在上方工具区打开一个你有权使用的音频文件</li>
+    <li>点 Play 播放，在 Automatic tempo &amp; key 里读自动估算的 BPM，或跟着节拍连续点 Tap 至少 4-8 次</li>
+    <li>把读到的数字和上面的换算示例对照，需要时用 Tap 的结果覆盖自动估算</li>
+  </ol>
+  <p>本页测 BPM 工具：自动节拍识别与 tap tempo 里直接读出 BPM，并把该数字与示例音频当场核对。<a href="#tool">回到上方测 BPM 工具</a></p>
+</section>
+<section id="bpm-sample" style="padding-top:6px">
+  <h2>示例音频的实测 BPM 与它的来源</h2>
+  <p>本页不内置、也不提供任何示例音频下载，所以这里出现的数字只来自你自己打开的文件。可以用下面三组可以手算核对的读数当参照：每拍间隔约 0.5 秒 → 约 120 BPM；约 0.75 秒 → 约 80 BPM；约 0.4 秒 → 约 150 BPM。来源就是你在本页打开的那份音频，测量在浏览器本地完成，文件不上传。</p>
+</section>
+<section id="bpm-what" style="padding-top:6px">
+  <h2>BPM 这个数字到底指什么</h2>
+  <p>BPM 是 beats per minute 的缩写，表示一分钟里有多少拍。120 BPM 就是每分钟 120 拍，每拍间隔 0.5 秒；80 BPM 是每拍约 0.75 秒。所以 how to find bpm of a song 这件事，本质是量出相邻两拍隔了多少秒，再用 60 除以它。</p>
+</section>
 <section id="page-copy">
   <h2>How Find bpm of a song works here</h2>
   <p>This page is a task-specific entry point: the control named in the headline is the one to reach for first. Every page on this site loads one shared workbench: you open a single audio file you have the rights to use, set speed, key, loop points and effects once, then take a free 60-second preview. Pro unlocks full-length and batch exports from that same file.</p>
