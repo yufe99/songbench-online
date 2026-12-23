@@ -286,7 +286,7 @@ footer{border-top:1px solid var(--line);background:#fbfdfb;padding:26px 0;margin
   <div class="drop" id="drop" style="margin-top:16px">
     <strong data-i18n="dropT">Drop a song here or click to choose</strong>
     <span class="mut" data-i18n="dropS">MP3, WAV, M4A, OGG, FLAC - up to whatever your browser can decode</span>
-    <input type="file" id="file" accept="audio/*,.mp3,.wav,.m4a,.aac,.ogg,.flac">
+    <input type="file" id="file" accept="audio/*,.mp3,.wav,.m4a,.aac,.ogg,.flac" hidden><div style="margin-top:12px;display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap"><button type="button" data-filepick="file">Choose file</button><span id="fileName" style="font-size:.9rem;word-break:break-all">No file chosen</span></div>
   </div>
 
   <div class="wave">
@@ -430,7 +430,7 @@ footer{border-top:1px solid var(--line);background:#fbfdfb;padding:26px 0;margin
       <button id="trBuild" disabled data-lib="trBuild">Build speed ladder ZIP</button>
     </div>
     <div class="row" style="margin-top:14px;align-items:flex-end">
-      <div class="ctl"><label data-lib="trQueue">Multiple songs - same settings</label><input type="file" id="trFiles" multiple accept="audio/*,.mp3,.wav,.m4a,.aac,.ogg,.flac"><div class="chips" id="trQueue"></div></div>
+      <div class="ctl"><label data-lib="trQueue">Multiple songs - same settings</label><div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap"><button type="button" data-filepick="trFiles">Choose files</button><span id="trFilesName" style="font-size:.9rem;word-break:break-all">No file chosen</span><input type="file" id="trFiles" multiple accept="audio/*,.mp3,.wav,.m4a,.aac,.ogg,.flac" hidden></div><div class="chips" id="trQueue"></div></div>
       <button id="trBatch" data-lib="trBatch">Build batch ZIP</button>
     </div>
     <p class="mut" style="margin:10px 0 0" id="trMsg"></p>
@@ -2074,5 +2074,6 @@ micBtn.addEventListener("click",function(){
 });
 })();
 </script>
+<script>(function(){document.querySelectorAll('[data-filepick]').forEach(function(b){var i=document.getElementById(b.getAttribute('data-filepick'));if(!i)return;b.addEventListener('click',function(e){e.stopPropagation();i.click();});i.addEventListener('change',function(){var n=document.getElementById(i.id+'Name');if(n)n.textContent=i.files&&i.files.length?(i.files.length>1?i.files.length+' files chosen':i.files[0].name):'No file chosen';});});})();</script>
 </body>
 </html>
