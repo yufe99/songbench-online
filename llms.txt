@@ -63,7 +63,8 @@ recording does not make it royalty-free. Share links contain practice parameters
 - https://songbench.online/audio-normalizer/ :: audio normalizer
 - https://songbench.online/add-reverb/ :: add reverb to audio
 - https://songbench.online/bpm-finder/ :: bpm finder
-- https://songbench.online/key-finder/ :: key finder
+- https://songbench.online/key-finder/ :: key finder (estimated key, Camelot code, closest alternatives; upload, microphone or built-in sample)
+- https://songbench.online/voice-changer/ :: voice changer (deep, chipmunk, robot, alien, echo, telephone effects; record or upload, preview, export WAV; effects only, no voice cloning)
 - https://songbench.online/tap-tempo/ :: tap tempo
 - https://songbench.online/pitch-changer/ :: pitch changer
 - https://songbench.online/speed-changer/ :: audio speed changer
