@@ -17,6 +17,9 @@
 - Practice library: save and reopen named setups with student labels and notes (one setup free, unlimited with Pro)
 - Speed ladder ZIP: graded tempo versions from one file, plus a manifest and practice sheet (Pro)
 - Multi-file batch ZIP: apply the current settings to a queue of audio files in one download (Pro)
+- AI vocal remover / stem splitter at /vocal-remover/: HTDemucs model runs in the browser (WebGPU/WASM), vocals/instrumental/drums/bass/other stems, plus instant center-cancel quick mode
+- Chord finder at /chord-finder/: timestamped major/minor/7th chord chart from local chroma analysis
+- Audio to MIDI at /audio-to-midi/: monophonic pitch tracking to a standard MIDI file
 - Six UI languages: English, Spanish, Portuguese, Indonesian, Japanese, Russian
 
 ## Architecture
