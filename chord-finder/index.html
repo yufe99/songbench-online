@@ -1,0 +1,1861 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zk6oy99zvr");
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chord Finder — Find the Chords of a Song Online | Songbench</title>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<meta name="description" content="Free online chord finder: drop in a song and get a timestamped chord chart (major, minor, 7ths) analyzed in your browser. No upload, no signup. Free first 60 seconds; Pro analyzes the full song.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Songbench">
+<meta property="og:title" content="Chord Finder — Find the Chords of a Song Online | Songbench">
+<meta property="og:description" content="Free online chord finder: drop in a song and get a timestamped chord chart (major, minor, 7ths) analyzed in your browser. No upload, no signup. Free first 60 seconds; Pro analyzes the full song.">
+<meta property="og:url" content="https://songbench.online/chord-finder/">
+<meta property="og:image" content="https://songbench.online/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Chord Finder — Find the Chords of a Song Online | Songbench">
+<meta name="twitter:description" content="Free online chord finder: drop in a song and get a timestamped chord chart (major, minor, 7ths) analyzed in your browser. No upload, no signup. Free first 60 seconds; Pro analyzes the full song.">
+<meta name="twitter:image" content="https://songbench.online/og.png">
+<!--SEO_BLOCK-->
+<link rel="canonical" href="https://songbench.online/chord-finder/">
+<!--/SEO_BLOCK-->
+<!--CONFIG_BLOCK-->
+<script>window.PAGE_CONFIG={"key": "chord-finder", "lang": "en", "tier": "TOOL", "preset": "original", "publish": true, "title": "Chord Finder \u2014 Find the Chords of a Song Online | Songbench", "desc": "Free online chord finder: drop in a song and get a timestamped chord chart (major, minor, 7ths) analyzed in your browser. No upload, no signup. Free first 60 seconds; Pro analyzes the full song.", "h1": "Chord Finder", "sub": "Drop in a song and get its chords with timestamps \u2014 analyzed in your browser, nothing uploaded.", "related": [{"u": "../key-finder/index.html", "t": "key finder"}, {"u": "../bpm-finder/index.html", "t": "bpm finder"}, {"u": "../vocal-remover/index.html", "t": "vocal remover"}, {"u": "../transpose-song/index.html", "t": "transpose a song"}, {"u": "../audio-to-midi/index.html", "t": "audio to midi"}, {"u": "../tools/index.html", "t": "all Songbench tools"}]};</script>
+<!--/CONFIG_BLOCK-->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Songbench","url":"https://songbench.online/","image":"https://songbench.online/og.png","applicationCategory":"MultimediaApplication","operatingSystem":"Any modern browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Make lesson-ready practice tracks from audio you own. Slow down, transpose, A-B loop, remove center vocals and export practice sheets. All processing runs locally in the browser.","featureList":["Slow down without changing pitch","Transpose by semitones","A-B loop a section","Remove centered lead vocal","Export WAV","Share a practice sheet by link","No account and no upload"]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need an account or do my files get uploaded?", "acceptedAnswer": {"@type": "Answer", "text": "No. All audio is decoded and processed inside your browser. Nothing is uploaded, there is no account and there are no watermarks."}}, {"@type": "Question", "name": "Can I use copyrighted songs?", "acceptedAnswer": {"@type": "Answer", "text": "Songbench does not supply songs, lyrics or downloads of third-party content. Only open audio you have the right to use, such as your own recordings, licensed material or student work."}}, {"@type": "Question", "name": "What do I share with students?", "acceptedAnswer": {"@type": "Answer", "text": "You share a practice sheet: speed, key shift, loop points, tempo and notes. No audio is included in the link, so students open their own legally held copy of the song."}}, {"@type": "Question", "name": "Which formats can I open?", "acceptedAnswer": {"@type": "Answer", "text": "Any format your browser can decode, typically MP3, WAV, M4A, AAC, OGG and FLAC. Exports are 16-bit WAV."}}, {"@type": "Question", "name": "How do I make a slowed + reverb song?", "acceptedAnswer": {"@type": "Answer", "text": "Drop your audio in and click the Slowed + reverb preset. It sets 0.85x speed with the pitch following the speed - the classic slowed sound - and adds a generated hall reverb with a warm bass shelf. Preview, then export WAV. Everything runs in your browser; the reverb is baked into the file."}}, {"@type": "Question", "name": "How do I make a nightcore or sped up version?", "acceptedAnswer": {"@type": "Answer", "text": "Click Nightcore for 1.25x or Sped up for 1.15x. The pitch rises with the speed, which gives the bright nightcore and sped-up sound. You can fine-tune the Speed slider from 50% to 125% before exporting."}}, {"@type": "Question", "name": "Does the pitch change when I slow a song down?", "acceptedAnswer": {"@type": "Answer", "text": "Yes in remix mode and no in practice mode. The Slowed + reverb, Nightcore, Daycore and Sped up presets let pitch follow speed, like a tape. The Pitch button under Speed switches to locked pitch for rehearsal in the original key."}}]}
+</script>
+<style>
+:root{--bg:#fff;--card:#fff;--line:#e4ebe5;--ink:#16201b;--mut:#617067;--acc:#2f9e44;--acc2:#0e9c93;--soft:#eaf7ea;--grad:linear-gradient(100deg,#5ab61d 0%,#0aa58f 100%);--shadow:0 12px 34px rgba(24,72,49,.06)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc2);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header{position:relative;z-index:20;background:rgba(255,255,255,.93);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;gap:18px;padding:16px 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center}
+.logo a{display:inline-flex;align-items:center;gap:10px;color:var(--ink)}
+.logo a:hover{text-decoration:none}
+.logo .mark{flex:0 0 auto;display:block}
+.logo .word{font-size:20px;font-weight:750;letter-spacing:-.5px;color:var(--ink)}
+.logo .word span{color:var(--acc)}
+.hd nav{margin-left:auto;display:flex;gap:22px;font-size:14px}
+.hd nav a{color:#3f4e46;font-weight:500}
+.hd nav a:hover{color:var(--acc)}
+.hd select{font:13.5px inherit;padding:7px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--mut);cursor:pointer}
+.hero{position:relative;isolation:isolate;text-align:center;max-width:none;margin:0 -24px;padding:74px 24px 40px}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse 44% 62% at 50% 22%,rgba(185,232,170,.55),transparent 70%),radial-gradient(ellipse 30% 44% at 78% 8%,rgba(165,233,223,.42),transparent 72%),linear-gradient(rgba(21,121,91,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(21,121,91,.045) 1px,transparent 1px),#fff;background-size:auto,auto,42px 42px,42px 42px,auto;-webkit-mask-image:linear-gradient(#000 0%,#000 74%,transparent 100%);mask-image:linear-gradient(#000 0%,#000 74%,transparent 100%)}
+h1{font-size:clamp(34px,5vw,58px);line-height:1.12;letter-spacing:-1.6px;margin:0 auto 18px;max-width:900px;font-weight:750;color:var(--acc);background:linear-gradient(95deg,#2f9e44 4%,#0aa58f 96%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.sub{font-size:18px;color:var(--mut);max-width:760px;margin:0 auto 22px}
+.badges{display:flex;gap:9px;flex-wrap:wrap;justify-content:center}
+.badge{background:rgba(255,255,255,.82);color:#2c6d4e;border:1px solid #d5e7d7;border-radius:999px;padding:6px 14px;font-size:12.5px;box-shadow:0 3px 12px rgba(30,80,55,.05)}
+h2{font-size:clamp(24px,3vw,34px);line-height:1.22;letter-spacing:-.8px;margin:0 0 10px;font-weight:700;color:#122019}
+h3{font-size:17px;margin:0 0 7px;font-weight:650}
+section{padding:40px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:18px}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid .card{transition:transform .2s ease,box-shadow .2s ease}
+.grid .card:hover{transform:translateY(-3px);box-shadow:0 18px 42px rgba(24,72,49,.10)}
+.mut{color:var(--mut);font-size:13.5px}
+.drop{border:2px dashed #b8d9c3;border-radius:18px;padding:36px 20px;text-align:center;background:linear-gradient(135deg,#f8fcf7,#f3fbf9);cursor:pointer;transition:border-color .18s,background .18s,box-shadow .18s}
+.drop:hover,.drop.over{border-color:var(--acc);background:var(--soft);box-shadow:0 0 0 6px rgba(47,158,68,.06)}
+.drop strong{display:block;font-size:17px;margin-bottom:5px;color:#1c3327}
+input[type=file]{display:none}
+.row{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.ctl{display:flex;flex-direction:column;gap:6px;min-width:180px;flex:1}
+.ctl label{font-size:13px;color:var(--mut);display:flex;justify-content:space-between;gap:10px}
+input[type=range]{width:100%;accent-color:var(--acc)}
+button{font:14px inherit;padding:10px 16px;border:1px solid #dce5dd;border-radius:11px;background:#fff;color:#294036;cursor:pointer;transition:border-color .18s,color .18s,background .18s,box-shadow .18s}
+button:hover{border-color:#96caa5;color:var(--acc);background:#f7fcf7}
+button.pri{background:var(--grad);border:0;color:#fff;font-weight:600;box-shadow:0 8px 22px rgba(15,150,120,.24)}
+button.pri:hover{filter:brightness(1.05);color:#fff;transform:translateY(-1px)}
+button:disabled{opacity:.45;cursor:not-allowed;transform:none;box-shadow:none}
+button:disabled:hover{background:#fff;color:#294036;border-color:#dce5dd}
+button.pri:disabled:hover{background:var(--grad);color:#fff;border:0}
+button.on{background:var(--soft);border-color:#a8d6b0;color:#237345}
+.wave{position:relative;margin-top:18px}
+canvas{width:100%;height:140px;display:block;background:linear-gradient(180deg,#fbfdfb,#f6faf8);border:1px solid #dfe8df;border-radius:14px;touch-action:none;cursor:crosshair}
+.legend{display:flex;gap:16px;font-size:12.5px;color:var(--mut);margin-top:9px;flex-wrap:wrap}
+.legend b{color:var(--ink);font-variant-numeric:tabular-nums}
+.pill{display:inline-block;background:#edf6ee;border-radius:7px;padding:2px 7px;font-variant-numeric:tabular-nums}
+input[type=text],input[type=number],textarea{font:14px inherit;padding:10px 12px;border:1px solid #dce5dd;border-radius:10px;background:#fbfdfb;color:var(--ink);width:100%;outline:none}
+input[type=text]:focus,input[type=number]:focus,textarea:focus{border-color:var(--acc);box-shadow:0 0 0 3px rgba(47,158,68,.10)}
+textarea{min-height:62px;resize:vertical}
+.status{margin-top:12px;font-size:13.5px;color:var(--mut);min-height:20px}
+.status.err{color:#b3261e}
+.status.ok{color:#0f8b70}
+.steps{counter-reset:s}
+.step{position:relative;padding-left:42px}
+.step:before{counter-increment:s;content:counter(s);position:absolute;left:0;top:1px;width:29px;height:29px;border-radius:50%;background:var(--soft);color:#237345;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700}
+.usecase{border-top:3px solid var(--acc);padding-top:16px}
+.usecase .url{font:12px ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--mut);margin-top:9px;word-break:break-all}
+.price{border:1px solid var(--line);border-radius:20px;padding:26px;background:#fff;box-shadow:var(--shadow)}
+.price.feat{border:1.5px solid transparent;background:linear-gradient(#fff,#fff) padding-box,var(--grad) border-box;box-shadow:0 16px 40px rgba(15,150,120,.14)}
+.price .amt{font-size:36px;font-weight:750;letter-spacing:-1px;color:#1d7a41}
+.price ul{padding-left:18px;margin:12px 0 0;font-size:14px}
+.price li{margin:6px 0}
+.faq details{border-bottom:1px solid var(--line);padding:14px 0}
+.remix-seo{margin-top:26px;padding-top:8px;border-top:1px solid var(--line)}
+.remix-seo h2{font-size:24px;margin:18px 0 10px}
+.remix-seo h3{font-size:18px;margin:20px 0 8px}
+.remix-seo ul li{margin:6px 0;font-size:14.5px}
+.remix-seo details{border-bottom:1px solid var(--line);padding:10px 0}
+.remix-seo summary{cursor:pointer;font-weight:600;font-size:14.5px}
+.remix-seo details p{margin:8px 0 0;color:var(--mut);font-size:14px}
+.faq summary{cursor:pointer;font-weight:600;color:#23362c}
+.faq p{color:var(--mut);font-size:14px;margin:8px 0 0}
+.note{background:#f7faef;border:1px solid #dce8c8;border-radius:14px;padding:15px 18px;font-size:13.5px;color:#4f6638}
+footer{border-top:1px solid var(--line);background:#fbfdfb;padding:26px 0;margin-top:20px;font-size:13px;color:var(--mut)}
+.out{font:12.5px ui-monospace,SFMono-Regular,Consolas,monospace;background:linear-gradient(180deg,#fbfdfb,#f6faf8);border:1px solid #dfe8df;border-radius:12px;padding:13px;white-space:pre-wrap;word-break:break-all;margin-top:12px;max-height:180px;overflow:auto}
+.presets{display:flex;gap:9px;flex-wrap:wrap;margin-top:10px}
+.preset{font-size:13px;padding:8px 15px;border-radius:999px}
+.preset.on{background:var(--grad);border:0;color:#fff;box-shadow:0 6px 16px rgba(15,150,120,.22)}
+.preset.on:hover{background:var(--grad);color:#fff}
+.remixbar{margin-top:18px;padding:17px 18px;border:1px solid #d3ebe0;border-radius:16px;background:linear-gradient(135deg,#f1fbf1,#eefaf8);box-shadow:inset 0 1px 0 #fff}
+.remixbar .plabel{margin-top:0}
+#remixes .preset{background:#fff;border-color:#dbe7dd;font-weight:600}
+#remixes .preset.on{background:var(--grad);border:0;color:#fff}
+.plabel{font-size:13px;color:var(--mut);margin:18px 0 0}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.chip{display:flex;align-items:center;gap:6px;font-size:12.5px;background:#f7faf7;border:1px solid #dce5dd;border-radius:9px;padding:6px 10px;cursor:pointer}
+.chip input{width:auto;accent-color:var(--acc)}
+.pro{background:#f7faef;color:#4f6638;border:1px solid #dce8c8;border-radius:7px;padding:1px 6px;font-size:11.5px;margin-left:7px}
+.buybtn{display:block;width:100%;margin-top:14px;padding:12px 14px;border:0;border-radius:11px;background:var(--grad);color:#fff;font-size:14px;font-weight:600;cursor:pointer;box-shadow:0 8px 22px rgba(15,150,120,.22)}
+.buybtn:hover{filter:brightness(1.05)}
+.buybtn:disabled{opacity:.65;cursor:wait}
+.buymsg{display:block;margin-top:8px;font-size:12.5px;min-height:16px}
+.fx{margin-top:12px}
+.pager{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.pager a{font-size:12.5px;background:#edf6ee;border-radius:7px;padding:5px 10px}
+.acct{display:flex;align-items:center;gap:8px;margin-left:auto}
+.acct[hidden],.gatewrap[hidden]{display:none}
+.acct .who{font-size:12.5px;color:#5c7063;max-width:170px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.acct button{font-size:12.5px;padding:6px 12px;border:1px solid #d6e6d8;background:#fff;border-radius:999px;cursor:pointer;color:var(--acc)}
+.proTag{font-size:11.5px;font-weight:700;color:#0b6b3a;background:#e3f6ec;border:1px solid #bfe6d0;border-radius:999px;padding:3px 9px;white-space:nowrap}
+.proTag[hidden]{display:none}
+.gatewrap{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;padding:18px;background:rgba(13,28,25,.58);backdrop-filter:blur(4px)}
+.gatecard{width:100%;max-width:440px;border:1px solid #d5e7d7;background:#fff;border-radius:22px;box-shadow:0 20px 60px rgba(9,25,20,.28);padding:24px}
+.gatecard h3{margin:0 0 8px;font-size:19px}
+.gatecard .gbtn{min-height:44px;margin:14px 0 8px}
+.gatecard .gacts{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.gatecard .gmsg{font-size:12.5px;color:#8a4a10;min-height:16px}
+.linkbtn{background:none;border:0;color:var(--acc2);text-decoration:underline;cursor:pointer;font-size:13px;padding:0}
+.libbox{margin-top:18px;border:1px solid #e1ebe2;border-radius:16px;background:linear-gradient(180deg,#fbfdfb,#f7faf7);padding:18px}
+.libbox h3{margin:0;font-size:16px}
+.libhead{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.libbox .mut{font-size:12.5px}
+.libbox input[type=text],.libbox input[type=number]{width:100%;padding:8px 10px;border:1px solid #dce5dd;border-radius:9px;font:inherit;font-size:13.5px;background:#fff;box-sizing:border-box}
+.libbox input[type=file]{font-size:12.5px;max-width:100%}
+.libbox .ctl label{display:block}
+.liblist{margin-top:12px;max-height:230px;overflow:auto;border:1px solid #e1ebe2;border-radius:11px;background:#fff}
+.libitem{display:flex;gap:9px;align-items:center;padding:10px 12px;border-bottom:1px solid #eef3ef;flex-wrap:wrap}
+.libitem:last-child{border-bottom:0}
+.libitem .lt{flex:1;min-width:150px;font-size:13.5px}
+.libitem .lm{font-size:11.5px;color:#6b7f73;display:block;margin-top:2px}
+.libitem button{font-size:12px;padding:5px 10px;min-height:0}
+.libempty{padding:14px;font-size:13px;color:#6b7f73}
+.markchip{display:inline-flex;align-items:center;background:#edf6ee;border:1px solid #d5e7d7;border-radius:20px;padding:4px 10px;font-size:12px;cursor:pointer;margin:3px 4px 3px 0}
+.markchip .x{margin-left:8px;color:#8a4a10;font-weight:700}
+#printSheet{display:none;font:14px/1.6 system-ui,sans-serif;color:#111}
+#printSheet h1{font-size:22px;margin:0 0 4px}
+#printSheet h2{font-size:16px;margin:18px 0 6px;border-bottom:1px solid #ccc;padding-bottom:4px}
+#printSheet table{border-collapse:collapse;width:100%}
+#printSheet td{padding:5px 8px;border-bottom:1px solid #ddd;vertical-align:top}
+#printSheet td:first-child{width:160px;color:#555}
+@media print{body.app>*:not(#printSheet){display:none!important}#printSheet{display:block!important}@page{margin:18mm}}
+@media(max-width:900px){.hd nav{gap:14px}}
+@media(max-width:760px){h1{font-size:34px;letter-spacing:-1px;background:none;-webkit-text-fill-color:var(--acc)}.sub{font-size:16px}.g3,.g2{grid-template-columns:1fr}.hd nav{display:none}.hero{padding:52px 20px 28px;margin:0 -20px}.card{padding:18px}.wrap{padding:0 20px}}
+</style>
+<style>
+/* Focused first-screen tool (key finder / voice changer) */
+.hero{padding:30px 24px 14px}
+.hero h1{font-size:clamp(30px,4.4vw,46px);margin-bottom:8px}
+.hero .sub{margin:0 auto 10px;max-width:760px}
+.focus-tool{border:1px solid var(--drop-line);background:var(--drop-bg);border-radius:16px;padding:18px;margin:0 0 22px}
+.focus-tool h2{margin:0 0 4px;font-size:21px}
+.focus-tool .focus-lead{margin:0 0 14px;color:var(--mut)}
+.focus-drop{display:block;width:100%;text-align:center;border:2px dashed var(--drop-line);border-radius:14px;padding:22px 16px;background:var(--surface);color:var(--drop-ink);cursor:pointer;font:inherit}
+.focus-drop strong{display:block;font-size:17px}
+.focus-drop span{color:var(--mut);font-size:13.5px}
+.focus-drop.drag{outline:3px solid var(--acc);outline-offset:2px}
+.focus-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}
+.focus-row button,.focus-presets button{font:inherit;font-weight:600;border:1px solid var(--control-line);background:var(--surface);color:var(--control-ink);border-radius:999px;padding:9px 16px;cursor:pointer}
+.focus-row button:hover,.focus-presets button:hover{background:var(--control-hover)}
+.focus-row button.pri{background:var(--grad);color:#fff;border-color:transparent}
+.focus-row button:disabled{opacity:.5;cursor:not-allowed}
+.focus-row button.rec-on{background:#c92a2a;color:#fff;border-color:transparent}
+.focus-status{margin-top:12px;min-height:1.4em;color:var(--mut)}
+.focus-note{margin-top:10px;font-size:13px;color:var(--mut)}
+.focus-result{margin-top:14px;border:1px solid var(--line);background:var(--surface);border-radius:14px;padding:16px}
+.focus-result[hidden]{display:none}
+.kf-key{font-size:clamp(34px,6vw,52px);font-weight:800;letter-spacing:-1px;line-height:1.05;color:var(--heading)}
+.kf-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:12px}
+.kf-grid .kf-cell{border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.kf-grid .kf-lab{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut)}
+.kf-grid .kf-val{font-size:18px;font-weight:700}
+.kf-chroma{display:grid;grid-template-columns:repeat(12,1fr);gap:6px;align-items:end;height:92px;margin-top:14px}
+.kf-chroma .kf-bar{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px}
+.kf-chroma .kf-fill{width:100%;max-width:34px;border-radius:6px 6px 0 0;background:var(--grad);min-height:3px}
+.kf-chroma .kf-note{font-size:11.5px;color:var(--mut);font-weight:600}
+.focus-presets{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.focus-presets button.on{background:var(--grad);color:#fff;border-color:transparent}
+.focus-slider{display:flex;align-items:center;gap:12px;margin-top:14px;flex-wrap:wrap}
+.focus-slider input[type=range]{flex:1;min-width:180px}
+.focus-slider b{min-width:118px}
+@media(max-width:760px){.hero{padding:22px 20px 10px}.focus-tool{padding:14px}}
+</style>
+</head>
+<body class="app">
+<header><div class="wrap hd">
+  <div class="logo"><a href="/" aria-label="Songbench home"><svg class="mark" viewBox="0 0 48 48" width="34" height="34" aria-hidden="true" focusable="false"><defs><linearGradient id="sbMark" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5ab61d"/><stop offset="1" stop-color="#0aa58f"/></linearGradient></defs><rect width="48" height="48" rx="13" fill="url(#sbMark)"/><path d="M11 30h26" stroke="#fff" stroke-width="3.6" stroke-linecap="round"/><path d="M15 30v7M33 30v7" stroke="#fff" stroke-width="3.6" stroke-linecap="round"/><path d="M15 23v-5M21 23v-11M27 23v-8M33 23v-4" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg><span class="word">Song<span>bench</span></span></a></div>
+  <nav>
+    <a href="#tool" data-i18n="navTool">Tool</a>
+    <a href="/pricing/" data-i18n="navPrice">Pricing</a>
+    <a href="#faq" data-i18n="navFaq">FAQ</a>
+    <a href="/contact/">Contact</a>
+  </nav>
+  <select id="lang" aria-label="Language">
+    <option value="en">English</option><option value="es">Espanol</option>
+    <option value="pt">Portugues</option><option value="id">Bahasa Indonesia</option>
+    <option value="ja">日本語</option><option value="ru">Русский</option>
+  </select>
+  <div class="acct" id="acct" hidden><span class="proTag" id="proBadge" hidden>Pro active</span><span class="who" id="acctWho"></span><button type="button" id="signOut">Sign out</button></div>
+</div></header>
+
+<div class="wrap">
+<section class="hero">
+  <h1 data-i18n="h1">Chord Finder</h1>
+  <p class="sub" data-i18n="sub">Drop in a song and get its chords with timestamps — analyzed in your browser, nothing uploaded.</p>
+  <div class="badges">
+    <span class="badge" data-i18n="b1">No signup</span>
+    <span class="badge" data-i18n="b2">No upload - files stay on your device</span>
+    <span class="badge" data-i18n="b3">No watermark</span>
+    <span class="badge" data-i18n="b4">Works on Chromebook and phone</span>
+  </div>
+</section>
+
+<section id="tool" style="padding-top:6px">
+<div class="card">
+<div class="focus-tool" id="chordFinderTool">
+  <style>.focus-chip{margin:4px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);cursor:pointer;font:600 14px inherit}.focus-chip:hover{border-color:var(--acc)}</style>
+  <h2>Find the chords of a song</h2>
+  <p class="focus-lead">Open a song and Songbench estimates its chord progression — major, minor, dominant 7 and minor 7 chords with timestamps. Click any chord to hear that moment and check it by ear.</p>
+  <button type="button" class="focus-drop" id="cfDrop">
+    <strong>Drop a song here or click to choose</strong>
+    <span>MP3, WAV, M4A, OGG or FLAC — any audio your browser can decode</span>
+  </button>
+  <input type="file" id="cfFile" accept="audio/*,.mp3,.wav,.m4a,.aac,.ogg,.flac" hidden>
+  <div class="focus-row">
+    <button type="button" class="pri" id="cfRun" disabled>Find chords</button>
+    <button type="button" id="cfCopy" disabled>Copy full chord chart (Pro)</button>
+  </div>
+  <audio id="cfPlayer" controls preload="metadata" style="width:100%;margin:10px 0"></audio>
+  <div id="cfOut"></div>
+  <div class="focus-status" id="cfStatus" role="status" aria-live="polite">Open a song to start. Free analysis covers the first 60 seconds; Pro ($3.99 once) analyzes the full song and unlocks the copyable chart.</div>
+  <p class="focus-note">Chord detection is an estimate: dense mixes, inversions and passing chords can be misread, so always confirm by ear. Pair it with the <a href="/key-finder/">key finder</a> for the song's key and the <a href="/bpm-finder/">BPM finder</a> for tempo.</p>
+</div>
+
+  <h2 data-i18n="toolH">Practice studio</h2>
+  <p class="mut" data-i18n="toolSub">Optional: open a song here to slow it down, transpose it, loop a section and export a WAV. Everything runs locally on your device.</p>
+
+  <div class="drop" id="drop" style="margin-top:16px">
+    <strong data-i18n="dropT">Drop a song here or click to choose</strong>
+    <span class="mut" data-i18n="dropS">MP3, WAV, M4A, OGG, FLAC - up to whatever your browser can decode</span>
+    <input type="file" id="file" accept="audio/*,.mp3,.wav,.m4a,.aac,.ogg,.flac" hidden><div style="margin-top:12px;display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap"><button type="button" data-filepick="file">Choose file</button><span id="fileName" style="font-size:.9rem;word-break:break-all">No file chosen</span></div>
+  </div>
+
+  <div class="wave">
+    <canvas id="cv" role="img" aria-label="Waveform with draggable A-B loop selection">Waveform display</canvas>
+    <div class="legend">
+      <span data-i18n="lgFile">File</span> <b id="fName">-</b>
+      <span data-i18n="lgTime">Position</span> <b id="tPos">0:00.0</b>
+      <span data-i18n="lgLoop">Loop</span> <b id="tLoop">A - / B -</b>
+      <span data-i18n="lgHint">Drag on the waveform to set A and B</span>
+    </div>
+  </div>
+
+  <div class="remixbar">
+    <p class="plabel"><span data-i18n2="remixL">One-click remixes</span> — <span data-i18n2="remixHint">Slowed + reverb, Nightcore, Daycore and Sped up - pitch moves with the speed, the way these edits are meant to sound.</span></p>
+    <div class="presets" id="remixes"></div>
+  </div>
+  <p class="plabel"><span data-i18n2="presetL">Quick presets</span> — <span data-i18n2="presetHint">one click sets speed, key and effects; every button opens the same studio</span></p>
+  <div class="presets" id="presets"></div>
+  <div class="row fx">
+    <div class="ctl" style="min-width:170px">
+      <label><span data-i18n2="revL">Reverb mix</span><b id="revV">0%</b></label>
+      <input type="range" id="rev" min="0" max="70" value="0" step="5">
+    </div>
+    <div class="ctl" style="min-width:170px">
+      <label><span data-i18n2="bassL">Warm bass</span><b id="bassV">0 dB</b></label>
+      <input type="range" id="bass" min="0" max="9" value="0" step="1">
+    </div>
+    <div class="ctl" style="min-width:170px">
+      <label><span data-i18n2="verL">Versions from one file</span><b id="verCount">8 presets</b></label>
+      <span class="mut" data-i18n2="verHint">Pick any set below and export them together.</span>
+    </div>
+  </div>
+  <div class="row fx">
+    <div class="ctl" style="min-width:170px">
+      <label><span data-i18n2="gainL">Output gain</span><b id="gainV">0 dB</b></label>
+      <input type="range" id="gain" min="0" max="12" value="0" step="1">
+    </div>
+    <div class="ctl" style="min-width:170px">
+      <label><span data-i18n2="normL">Peak normalize</span><b id="normV">off</b></label>
+      <button id="normBtn" data-i18n2="normOff">Normalize: off</button>
+    </div>
+  </div>
+
+  <div class="row" style="margin-top:18px">
+    <button class="pri" id="play" disabled data-i18n="btnPlay">Play</button>
+    <button id="stop" disabled data-i18n="btnStop">Stop</button>
+    <button id="loopBtn" disabled data-i18n="btnLoop">Loop: off</button>
+    <button id="clearLoop" disabled data-i18n="btnClear">Clear A-B</button>
+    <button id="cancelBtn" disabled data-i18n="btnCancel">Remove center vocal: off</button>
+  </div>
+
+  <div class="row" style="margin-top:18px">
+    <div class="ctl">
+      <label><span data-i18n="lbSpeed">Speed</span><b id="speedV">100%</b></label>
+      <input type="range" id="speed" min="50" max="125" value="100" step="1">
+      <button type="button" class="linkbtn" id="pitchBtn" style="margin-top:5px" data-i18n2="pitchLocked">Pitch: locked (practice)</button>
+    </div>
+    <div class="ctl">
+      <label><span data-i18n="lbKey">Transpose (applied on export)</span><b id="semiV">0 st</b></label>
+      <input type="range" id="semi" min="-12" max="12" value="0" step="1">
+    </div>
+    <div class="ctl" style="min-width:150px;flex:0 0 150px">
+      <label><span data-i18n="lbBpm">Tap tempo</span><b id="bpmV">- BPM</b></label>
+      <button id="tap" data-i18n="btnTap">Tap</button>
+    </div>
+  </div>
+
+  <div class="row" style="margin-top:18px;align-items:flex-end">
+    <div class="ctl" style="min-width:120px;flex:0 0 120px">
+      <label><span data-i18n="lbKeyName">Key</span></label>
+      <input type="text" id="keyName" placeholder="e.g. D minor" maxlength="24">
+    </div>
+    <div class="ctl" style="min-width:260px">
+      <label><span data-i18n="lbNote">Note for your student</span></label>
+      <input type="text" id="note" placeholder="e.g. bars 12-20, watch the pickup" maxlength="160">
+    </div>
+  </div>
+
+  <div class="row" style="margin-top:18px">
+    <button id="expWav" disabled data-i18n="btnWav">Export WAV</button>
+    <button id="expLoop" disabled data-i18n="btnLoopWav">Export loop only</button>
+    <button id="expSheet" disabled data-i18n="btnSheet">Download practice sheet</button>
+    <button id="share" disabled data-i18n="btnShare">Copy share link</button>
+  </div>
+
+  <div class="row" style="margin-top:18px">
+    <div class="ctl">
+      <label><span><span data-i18n2="batchL">Batch versions</span><span class="pro">Songbench Pro</span></span><b id="batchCount">0 selected</b></label>
+      <div class="chips" id="batchChips"></div>
+    </div>
+  </div>
+  <div class="row" style="margin-top:12px">
+    <button id="expBatch" disabled data-i18n2="batchBtn">Export selected versions</button>
+    <span class="mut" data-i18n2="batchHint">Pick any set of presets and export them together as separate WAV files, plus a plain-text manifest.</span>
+  </div>
+
+  <div class="libbox" id="analysisBox">
+    <div class="libhead"><h3 data-lib="anH">Automatic tempo &amp; key</h3><span class="badge" data-lib="anEst">estimate</span></div>
+    <p class="mut" data-lib="anSub">Analysed in your browser after you open a file. Results are estimates that you can always edit by hand.</p>
+    <div class="row" style="margin-top:12px;align-items:flex-end">
+      <div class="ctl" style="min-width:110px;flex:0 0 110px"><label data-lib="anTempo">Tempo</label><b id="anBpm">- BPM</b></div>
+      <div class="ctl" style="min-width:140px;flex:0 0 140px"><label data-lib="anKey">Estimated key</label><b id="anKey">-</b></div>
+      <div class="ctl" style="min-width:150px;flex:0 0 150px"><label data-lib="anGrid">Beat grid</label><button id="gridBtn" data-lib="anGridOff">Grid: off</button></div>
+      <div class="ctl"><label data-lib="anSections">Suggested 8-bar sections</label><div class="chips" id="sectionChips"><span class="mut">-</span></div></div>
+    </div>
+    <div class="row" style="margin-top:10px"><button id="analyzeBtn" disabled data-lib="anRun">Analyse this file</button><span class="mut" id="anMsg"></span></div>
+  </div>
+
+  <div class="libbox" id="libraryBox">
+    <div class="libhead"><h3 data-lib="libH">Practice library</h3><span class="badge" data-lib="libLocal">saved on this device</span></div>
+    <p class="mut" data-lib="libSub">Save a setup - speed, key, loop, named sections, student and notes - and reopen it next week. Nothing is uploaded. Audio files are not stored; reopen the same file to continue.</p>
+    <div class="row" style="margin-top:12px;align-items:flex-end">
+      <div class="ctl" style="min-width:200px"><label data-lib="libName">Setup name</label><input type="text" id="libTitle" maxlength="80" placeholder="e.g. Chorus - D minor"></div>
+      <div class="ctl" style="min-width:160px"><label data-lib="libStudent">Student / class</label><input type="text" id="libStudent" maxlength="60" placeholder="e.g. Class 3A"></div>
+      <button class="pri" id="libSave" data-lib="libSave">Save setup</button>
+    </div>
+    <div class="row" style="margin-top:12px"><div class="ctl"><label data-lib="libMarks">Named sections</label><div id="markChips"></div></div></div>
+    <div class="row" style="margin-top:8px;align-items:flex-end">
+      <div class="ctl" style="min-width:180px"><label data-lib="libMarkName">Section name</label><input type="text" id="markName" maxlength="60" placeholder="e.g. Chorus, bars 12-20"></div>
+      <button id="libAddMark" disabled data-lib="libAddMark">Save current A-B as named section</button>
+      <span class="mut" id="libMatch"></span>
+    </div>
+    <div class="liblist" id="libList"></div>
+    <div class="row" style="margin-top:12px;flex-wrap:wrap;gap:8px">
+      <button id="libExport" data-lib="libExport">Export backup (.json)</button>
+      <button id="libImport" data-lib="libImport">Import backup</button>
+      <button id="libPrint" data-lib="libPrint">Print homework sheet</button>
+      <button id="libClear" class="linkbtn" data-lib="libClear">Clear all</button>
+      <input type="file" id="libFile" accept=".json,application/json" hidden>
+    </div>
+    <p class="mut" style="margin:10px 0 0" data-lib="libWarn">Stored in this browser only. Clearing site data or using private mode removes it - export a backup to keep it or move it to another device.</p>
+  </div>
+
+  <div class="libbox" id="trainerBox">
+    <div class="libhead"><h3 data-lib="trH">Speed ladder &amp; practice packs</h3><span class="badge" data-lib="trZip">ZIP, made in your browser</span></div>
+    <p class="mut" data-lib="trSub">Build a graded set of versions from one file, or apply the current settings to a whole set of songs. One ZIP instead of a wall of download prompts.</p>
+    <div class="row" style="margin-top:12px;align-items:flex-end">
+      <div class="ctl" style="min-width:110px;flex:0 0 110px"><label data-lib="trStart">Start speed %</label><input type="number" id="trStart" min="50" max="100" value="60" step="5"></div>
+      <div class="ctl" style="min-width:100px;flex:0 0 100px"><label data-lib="trStep">Step %</label><input type="number" id="trStep" min="5" max="20" value="10" step="5"></div>
+      <div class="ctl" style="min-width:100px;flex:0 0 100px"><label data-lib="trLevels">Steps</label><input type="number" id="trLevels" min="2" max="8" value="5" step="1"></div>
+      <button id="trBuild" disabled data-lib="trBuild">Build speed ladder ZIP</button>
+    </div>
+    <div class="row" style="margin-top:14px;align-items:flex-end">
+      <div class="ctl"><label data-lib="trQueue">Multiple songs - same settings</label><div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap"><button type="button" data-filepick="trFiles">Choose files</button><span id="trFilesName" style="font-size:.9rem;word-break:break-all">No file chosen</span><input type="file" id="trFiles" multiple accept="audio/*,.mp3,.wav,.m4a,.aac,.ogg,.flac" hidden></div><div class="chips" id="trQueue"></div></div>
+      <button id="trBatch" data-lib="trBatch">Build batch ZIP</button>
+    </div>
+    <p class="mut" style="margin:10px 0 0" id="trMsg"></p>
+  </div>
+
+  <div class="out" id="out" data-i18n="outInit">Result will appear here. Nothing is sent to a server.</div>
+  <div class="status" id="status"></div>
+  <p class="mut" style="margin:14px 0 0" data-i18n="techNote">All processing runs offline in your browser with the Web Audio API. Export is 16-bit WAV.</p>
+</div>
+</section>
+
+<section>
+  <h2>How the chord finder works</h2>
+  <p>The analysis runs entirely in your browser. The song is sliced into short windows, each window is transformed into a chroma profile — how much energy sits on each of the twelve pitch classes — and that profile is matched against major, minor, dominant-7 and minor-7 chord templates. A smoothing pass removes one-frame flicker, and the result is a timestamped chord chart you can play along with.</p>
+</section>
+<section>
+  <h2>Using the chart for practice</h2>
+  <p>Click a chord chip to jump the player to that moment and check the change by ear. Once the progression looks right, open the same song in the practice studio below to slow it down, transpose it to your voice or instrument, and loop the hard bars. The free tier analyzes the first 60 seconds; Songbench Pro — one-time $3.99, no subscription — analyzes the full song and gives you a copyable text chart.</p>
+</section>
+<section>
+  <h2>Honest limits</h2>
+  <p>This is template matching on chroma, not a trained transcription model. It hears the harmony that dominates each half-second: bass inversions may be named by their root position, extended jazz voicings collapse to their closest triad or seventh, and a loud melody can pull a reading off. Treat it as a fast first draft for learning a song, then trust your ears.</p>
+</section>
+<section id="privacy">
+  <div class="note" data-i18n="legal">Rights-safe by design: Songbench does not host a song catalogue, does not supply lyrics, and does not download audio from video platforms. You supply the audio and the rights. The share link contains practice parameters only - speed, key, loop points and notes - never the music itself. Your files stay on your device.</div>
+</section>
+
+<section id="pricing">
+  <h2 data-i18n="prH">Free to practise. Pay once for the whole toolkit.</h2>
+  <p class="mut" data-i18n="prS">Everything runs in your browser. The free tier lets you try the studio and take a preview; Pro unlocks full-length exports, saving, automation and practice packs - one payment, no subscription.</p>
+  <div class="grid g2" style="margin-top:16px">
+    <div class="price"><h3>Free</h3><div class="amt">$0</div><p class="mut" data-i18n="pr1">Try the whole studio and take a first 60-second WAV preview. No account, no watermark, no upload.</p><ul><li>Open, play, slow down, transpose, A-B loop</li><li>All 8 presets and centre-vocal cancel</li><li>60-second WAV preview export</li><li>One automatic tempo / key analysis</li><li>Save one practice setup in this browser</li><li>Share a practice sheet by link</li></ul></div>
+    <div class="price feat"><h3>Songbench Pro</h3><div class="amt">$3.99<span style="font-size:14px;font-weight:400"> once</span></div><p class="mut" data-i18n="pr2">One payment, yours for life. No subscription, no renewal, no cloud processing.</p><ul><li>Full-length, unlimited WAV exports</li><li>Unlimited automatic BPM / key detection + beat grid</li><li>Unlimited named sections and saved setups</li><li>Printable homework sheets + JSON backup</li><li>Speed Trainer and graded practice packs</li><li>Multi-file queue and one-click ZIP bundles</li><li>Google sign-in; restore Pro on any device</li></ul><button id="buyPro" class="buybtn" type="button">Get Songbench Pro - $3.99</button><small class="buymsg mut" id="buyMsg">Google sign-in is required first. Secure one-time payment by Waffo, no subscription.</small><button type="button" class="linkbtn" id="restorePro" style="display:block;margin-top:10px">Already purchased? Restore Pro</button></div>
+  </div>
+  <p class="mut" style="margin-top:12px;font-size:12.5px">Prices are in USD; applicable tax is calculated at checkout. Pro is a lightweight software unlock rather than copy protection - the Terms describe honestly what it does and does not do. The voice changer preview is free; free export is the first 60 seconds.</p>
+</section>
+
+<section id="faq" class="faq">
+  <h2 data-i18n="faqH">Frequently asked questions</h2>
+  <details open><summary>How accurate is the chord finder?</summary><p>On typical pop, rock and worship arrangements the main progression is usually right; inversions, passing chords and extended voicings are simplified. Click each chord to hear the moment and confirm by ear.</p></details>
+  <details><summary>Does my song get uploaded?</summary><p>No. Decoding and chord analysis happen in your browser; the file never leaves your device.</p></details>
+  <details><summary>What does Pro add?</summary><p>Free analysis covers the first 60 seconds. Songbench Pro is a one-time $3.99 payment — full-song chord analysis, a copyable chart, full-length exports and the whole toolkit, no subscription.</p></details>
+  <details><summary>Can it find chords from a YouTube link?</summary><p>No — Songbench works on files you open locally, which keeps it rights-safe and upload-free. Download or record the audio you have the rights to use, then drop it in.</p></details>
+</section>
+</div>
+
+<footer><div class="wrap foot"><span data-i18n="foot">Songbench - browser-local audio tools. The free preview needs no account; Google sign-in is required only to buy Pro or unlock Pro features. Your files never leave the device.</span><nav class="footlinks"><a href="/pricing/">Pricing</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/sitemap/">Sitemap</a><a href="/#faq">FAQ</a></nav></div></footer>
+
+<div id="printSheet" aria-hidden="true"></div>
+
+<div class="gatewrap" id="gate" hidden>
+  <div class="card gatecard" role="dialog" aria-modal="true" aria-labelledby="gateTitle" tabindex="-1">
+    <h3 id="gateTitle">Sign in before you pay</h3>
+    <p class="mut" id="gateDesc">Google sign-in is required before checkout so the order and the Pro licence can be tied to a real email address. Free tools and single-file exports never need an account, and your audio never leaves the device.</p>
+    <div class="gbtn" id="googleBtn"></div>
+    <div class="gacts"><span class="gmsg" id="gateMsg"></span><button type="button" class="linkbtn" id="gateCancel">Cancel</button></div>
+    <p class="mut" style="margin:10px 0 0">Trouble signing in? <a href="/contact/">Contact us</a> and we will help you complete the purchase.</p>
+  </div>
+</div>
+
+<div class="gatewrap" id="upgrade" hidden>
+  <div class="card gatecard" role="dialog" aria-modal="true" aria-labelledby="upTitle" tabindex="-1">
+    <h3 id="upTitle">Unlock this with Songbench Pro</h3>
+    <p class="mut" id="upDesc">This is a Pro feature. One $3.99 payment unlocks the whole toolkit for life - no subscription and no renewal. The free preview stays free.</p>
+    <div class="gacts" style="margin-top:16px">
+      <button type="button" class="buybtn" id="upBuy" style="width:auto;margin:0">Get Pro - $3.99 once</button>
+      <button type="button" class="linkbtn" id="upRestore">Already purchased? Restore Pro</button>
+    </div>
+    <p class="mut" id="upMsg" style="min-height:18px;margin:12px 0 0"></p>
+    <div class="gacts" style="margin-top:8px"><button type="button" class="linkbtn" id="upCancel">Not now</button></div>
+  </div>
+</div>
+
+<script>
+var I18N={
+en:{h1:"Turn any song into a lesson-ready practice track",sub:"Slow it down, change the key, loop the hard bar, take out the lead vocal - then hand your student a practice sheet. Free, in your browser, nothing uploaded.",b1:"No signup",b2:"No upload - files stay on your device",b3:"No watermark",b4:"Works on Chromebook and phone",navTool:"Tool",navUse:"Use cases",navPrice:"Pricing",navFaq:"FAQ",toolH:"Practice studio",toolSub:"Optional: open a song here to slow it down, transpose it, loop a section and export a WAV. Everything runs locally on your device.",dropT:"Drop a song here or click to choose",dropS:"MP3, WAV, M4A, OGG, FLAC - up to whatever your browser can decode",lgFile:"File",lgTime:"Position",lgLoop:"Loop",lgHint:"Drag on the waveform to set A and B",btnPlay:"Play",btnStop:"Stop",btnLoop:"Loop: off",btnClear:"Clear A-B",btnCancel:"Remove center vocal: off",lbSpeed:"Speed",lbKey:"Transpose (applied on export)",lbBpm:"Tap tempo",btnTap:"Tap",lbKeyName:"Key",lbNote:"Note for your student",btnWav:"Export WAV",btnLoopWav:"Export loop only",btnSheet:"Download practice sheet",btnShare:"Copy share link",outInit:"Key and tempo results will appear here. Nothing is sent to a server.",techNote:"All processing runs offline in your browser with the Web Audio API. Key detection is an estimate; export is 16-bit WAV.",howH:"Three steps to a practice track",s1t:"Open your own audio",s1d:"Drop a recording, a licensed track or a student demo. It never leaves the browser tab.",s2t:"Shape the exercise",s2d:"Slow to 70%, transpose to a singable key, loop bars 12-20, mute the lead vocal with center cancellation.",s3t:"Hand it over",s3d:"Export a WAV for practice, or share a practice sheet link with the exact settings - no audio, no copyright transfer.",ucH:"Built for people who prepare music every week",ucS:"Each scenario opens the same workbench with the settings already set for that task.",uc1t:"Vocal coaches",uc1d:"Transpose a song into the student's range and loop the phrase they keep missing.",uc2t:"Instrument teachers",uc2d:"Slow a solo to half speed without changing pitch, then ramp it back up.",uc3t:"Worship teams",uc3d:"Build a rehearsal backing track and share the key and tempo with the band.",uc4t:"Karaoke hosts",uc4d:"Make a quick instrumental and export a clean WAV for the venue system.",uc5t:"Language teachers",uc5d:"Slow lyrics for listening exercises and hand out a timed practice sheet.",uc6t:"Cover artists",uc6d:"Drop the lead vocal, keep the real arrangement, rehearse over it.",legal:"Rights-safe by design: Songbench does not host a song catalogue, does not supply lyrics, and does not download audio from video platforms. You supply the audio and the rights. The share link contains practice parameters only - speed, key, loop points and notes - never the music itself. Your files stay on your device.",prH:"Find keys free. Pay once for the whole toolkit.",prS:"Everything runs in your browser. The free tier lets you detect a key and take a preview; Pro unlocks unlimited detection, full-length exports, saving and practice packs - one payment, no subscription.",pr1:"Detect a key and take a first 60-second WAV preview. No account, no watermark, no upload.",pr2:"One payment, yours for life. No subscription, no renewal, and no cloud processing.",pr3:"Embed the studio in an LMS, or license it for a department.",faqH:"Frequently asked questions",q1:"Do I need an account, and are my files uploaded?",a1:"No for the free tier. Audio is decoded and processed inside your browser with no upload and no watermark. A verified Google sign-in is required to buy Pro and to unlock Pro features, so the licence can be tied to your email.",q2:"Can I use copyrighted songs?",a2:"Only open audio you have the right to use: your own recordings, licensed material or student work. We do not provide songs, lyrics, or downloads from streaming or video platforms.",q3:"What exactly do I share with a student?",a3:"A practice sheet - speed, key shift, loop points, tempo and your note - encoded in the link. No audio travels with it, so the student opens their own legally held copy of the song and gets your exact settings.",q4:"Does slowing a song change the key?",a4:"Two modes. Practice mode locks the original pitch so you can slow a song for rehearsal in the same key. Remix presets (Slowed + reverb, Nightcore, Daycore, Sped up) let the pitch move with the speed - that is the classic slowed and nightcore sound. Use the Pitch button under Speed to switch, and the Transpose slider for a semitone shift on export.",q5:"Which browsers and formats work?",a5:"Current Chrome, Edge, Firefox and Safari. Any format your browser decodes (MP3, WAV, M4A/AAC, OGG, FLAC). Exports are 16-bit WAV.",foot:"Songbench - browser-local key finder and audio tools. The free preview needs no account; Google sign-in is required only to buy Pro or unlock Pro features. Your files never leave the device."},
+es:{h1:"Convierte cualquier cancion en una pista de practica para tus clases",sub:"Baja la velocidad, cambia el tono, repite el compas dificil, quita la voz principal y entrega una ficha de practica. Gratis, en tu navegador, sin subir archivos.",b1:"Sin registro",b2:"Sin subida - tus archivos quedan en tu equipo",b3:"Sin marca de agua",b4:"Funciona en Chromebook y movil",navTool:"Herramienta",navUse:"Usos",navPrice:"Precios",navFaq:"Preguntas",toolH:"Estudio de pistas de practica",toolSub:"Abre un archivo de audio que tengas derecho a usar. Todo se procesa en tu dispositivo.",dropT:"Suelta una cancion aqui o haz clic para elegir",dropS:"MP3, WAV, M4A, OGG, FLAC",lgFile:"Archivo",lgTime:"Posicion",lgLoop:"Bucle",lgHint:"Arrastra sobre la forma de onda para marcar A y B",btnPlay:"Reproducir",btnStop:"Detener",btnLoop:"Bucle: no",btnClear:"Borrar A-B",btnCancel:"Quitar voz central: no",lbSpeed:"Velocidad",lbKey:"Transponer (al exportar)",lbBpm:"Tempo a golpes",btnTap:"Golpea",lbKeyName:"Tono",lbNote:"Nota para tu alumno",btnWav:"Exportar WAV",btnLoopWav:"Exportar solo el bucle",btnSheet:"Descargar ficha",btnShare:"Copiar enlace",outInit:"El resultado aparecera aqui. Nada se envia a un servidor.",techNote:"Todo el procesamiento se realiza en el navegador con Web Audio API. La exportacion es WAV de 16 bits.",howH:"Tres pasos para crear una pista",s1t:"Abre tu propio audio",s1d:"Usa una grabacion propia, con licencia o de un alumno.",s2t:"Prepara el ejercicio",s2d:"Baja a 70%, transpon, repite los compases 12-20 y atenua la voz.",s3t:"Entregalo",s3d:"Exporta un WAV o comparte una ficha con los ajustes exactos.",ucH:"Para quien prepara musica cada semana",ucS:"Cada situacion abre el mismo estudio con los ajustes ya preparados para esa tarea.",uc1t:"Profesores de canto",uc1d:"Transpon al rango del alumno y repite la frase dificil.",uc2t:"Profesores de instrumento",uc2d:"Baja un solo a media velocidad sin cambiar el tono.",uc3t:"Equipos de alabanza",uc3d:"Crea una base y comparte tono y tempo con la banda.",uc4t:"Animadores de karaoke",uc4d:"Genera un instrumental y exporta un WAV limpio.",uc5t:"Profesores de idiomas",uc5d:"Ralentiza las letras para ejercicios de escucha.",uc6t:"Cantantes de versiones",uc6d:"Quita la voz principal y conserva el arreglo real.",legal:"Diseno seguro en derechos: no alojamos canciones ni letras ni descargamos audio de plataformas de video. El enlace solo contiene parametros de practica, nunca la musica.",prH:"Free to practise. Pay once for the whole toolkit.",prS:"Everything runs in your browser. The free tier lets you try the studio and take a preview; Pro unlocks full-length exports, saving, automation and practice packs - one payment, no subscription.",pr1:"Try the whole studio and take a first 60-second WAV preview. No account, no watermark, no upload.",pr2:"One payment, yours for life. No subscription, no renewal, no cloud processing.",pr3:"Integra el estudio en un LMS o licencialo por departamento.",faqH:"Preguntas frecuentes",q1:"Necesito cuenta? Se suben mis archivos?",a1:"No for the free tier. Audio is decoded and processed inside your browser with no upload and no watermark. A verified Google sign-in is required to buy Pro and to unlock Pro features, so the licence can be tied to your email.",q2:"Puedo usar canciones con derechos?",a2:"Solo audio que tengas derecho a usar.",q3:"Que comparto con el alumno?",a3:"Una ficha con velocidad, tono, bucle y notas; nunca el audio.",q4:"Bajar la velocidad cambia el tono?",a4:"Dos modos. El modo practica conserva el tono original; los presets remix (Slowed + reverb, Nightcore, Daycore, Sped up) dejan que el tono siga a la velocidad, que es el sonido clasico. Usa el boton Pitch bajo Velocidad para cambiar.",q5:"Que navegadores funcionan?",a5:"Chrome, Edge, Firefox y Safari actuales.",foot:"Songbench - browser-local audio tools. The free preview needs no account; Google sign-in is required only to buy Pro or unlock Pro features. Your files never leave the device."},
+pt:{h1:"Transforme qualquer musica em uma faixa de pratica para sua aula",sub:"Diminua a velocidade, mude o tom, repita o trecho dificil, retire a voz principal e entregue uma ficha de pratica. Gratis, no navegador, sem upload.",b1:"Sem cadastro",b2:"Sem upload - arquivos ficam no seu aparelho",b3:"Sem marca d'agua",b4:"Funciona no Chromebook e no celular",navTool:"Ferramenta",navUse:"Usos",navPrice:"Precos",navFaq:"Duvidas",toolH:"Estudio de faixas de pratica",toolSub:"Abra um audio que voce tem direito de usar. Tudo roda no seu dispositivo.",dropT:"Solte uma musica aqui ou clique para escolher",dropS:"MP3, WAV, M4A, OGG, FLAC",lgFile:"Arquivo",lgTime:"Posicao",lgLoop:"Loop",lgHint:"Arraste na forma de onda para marcar A e B",btnPlay:"Tocar",btnStop:"Parar",btnLoop:"Loop: nao",btnClear:"Limpar A-B",btnCancel:"Remover voz central: nao",lbSpeed:"Velocidade",lbKey:"Transpor (na exportacao)",lbBpm:"Tempo por toques",btnTap:"Toque",lbKeyName:"Tom",lbNote:"Recado para o aluno",btnWav:"Exportar WAV",btnLoopWav:"Exportar so o loop",btnSheet:"Baixar ficha",btnShare:"Copiar link",outInit:"O resultado aparece aqui. Nada e enviado a um servidor.",techNote:"Todo o processamento acontece no navegador com Web Audio API. A exportacao e WAV de 16 bits.",howH:"Tres passos para a faixa de pratica",s1t:"Abra seu proprio audio",s1d:"Use uma gravacao propria, licenciada ou de um aluno.",s2t:"Monte o exercicio",s2d:"Reduza para 70%, transponha, repita os compassos 12-20.",s3t:"Entregue",s3d:"Exporte um WAV ou compartilhe a ficha com os ajustes.",ucH:"Para quem prepara musica toda semana",ucS:"Cada situacao abre o mesmo estudio com os ajustes prontos para aquela tarefa.",uc1t:"Professores de canto",uc1d:"Transponha para a extensao do aluno e repita a frase.",uc2t:"Professores de instrumento",uc2d:"Diminua um solo pela metade sem mudar o tom.",uc3t:"Equipes de louvor",uc3d:"Crie uma base e compartilhe tom e tempo com a banda.",uc4t:"Anfitrioes de karaoke",uc4d:"Gere um instrumental e exporte um WAV limpo.",uc5t:"Professores de idiomas",uc5d:"Desacelere as letras para exercicios de escuta.",uc6t:"Artistas de covers",uc6d:"Retire a voz principal e mantenha o arranjo real.",legal:"Seguro em direitos: nao hospedamos musicas nem letras e nao baixamos audio de plataformas de video. O link contem apenas parametros de pratica, nunca a musica.",prH:"Free to practise. Pay once for the whole toolkit.",prS:"Everything runs in your browser. The free tier lets you try the studio and take a preview; Pro unlocks full-length exports, saving, automation and practice packs - one payment, no subscription.",pr1:"Try the whole studio and take a first 60-second WAV preview. No account, no watermark, no upload.",pr2:"One payment, yours for life. No subscription, no renewal, no cloud processing.",pr3:"Incorpore o estudio em um LMS ou licencie por departamento.",faqH:"Perguntas frequentes",q1:"Preciso de conta? Meus arquivos sao enviados?",a1:"No for the free tier. Audio is decoded and processed inside your browser with no upload and no watermark. A verified Google sign-in is required to buy Pro and to unlock Pro features, so the licence can be tied to your email.",q2:"Posso usar musicas protegidas?",a2:"Somente audio que voce tem direito de usar.",q3:"O que compartilho com o aluno?",a3:"Uma ficha com velocidade, tom, loop e notas; nunca o audio.",q4:"Diminuir a velocidade muda o tom?",a4:"Dois modos. O modo pratica mantem o tom original; os presets remix (Slowed + reverb, Nightcore, Daycore, Sped up) deixam o tom acompanhar a velocidade, que e o som classico. Use o botao Pitch abaixo de Velocidade para alternar.",q5:"Quais navegadores funcionam?",a5:"Chrome, Edge, Firefox e Safari atuais.",foot:"Songbench - browser-local audio tools. The free preview needs no account; Google sign-in is required only to buy Pro or unlock Pro features. Your files never leave the device."},
+id:{h1:"Ubah lagu apa pun menjadi trek latihan siap pakai untuk les",sub:"Perlambat, ubah nada, ulang bagian yang sulit, hilangkan vokal utama, lalu kirim lembar latihan ke murid. Gratis, di browser, tanpa upload.",b1:"Tanpa daftar",b2:"Tanpa upload - file tetap di perangkat Anda",b3:"Tanpa watermark",b4:"Jalan di Chromebook dan ponsel",navTool:"Alat",navUse:"Kegunaan",navPrice:"Harga",navFaq:"Tanya jawab",toolH:"Studio trek latihan",toolSub:"Buka file audio yang berhak Anda gunakan. Semua diproses di perangkat Anda.",dropT:"Letakkan lagu di sini atau klik untuk memilih",dropS:"MP3, WAV, M4A, OGG, FLAC",lgFile:"File",lgTime:"Posisi",lgLoop:"Ulang",lgHint:"Tarik pada gelombang untuk menentukan A dan B",btnPlay:"Putar",btnStop:"Berhenti",btnLoop:"Ulang: mati",btnClear:"Hapus A-B",btnCancel:"Hilangkan vokal tengah: mati",lbSpeed:"Kecepatan",lbKey:"Ubah nada (saat ekspor)",lbBpm:"Ketuk tempo",btnTap:"Ketuk",lbKeyName:"Nada dasar",lbNote:"Catatan untuk murid",btnWav:"Ekspor WAV",btnLoopWav:"Ekspor hanya ulangan",btnSheet:"Unduh lembar latihan",btnShare:"Salin tautan",outInit:"Hasil akan muncul di sini. Tidak ada yang dikirim ke server.",techNote:"Semua pemrosesan berjalan di browser dengan Web Audio API. Hasil ekspor berupa WAV 16-bit.",howH:"Tiga langkah membuat trek latihan",s1t:"Buka audio Anda sendiri",s1d:"Gunakan rekaman sendiri, berlisensi, atau karya murid.",s2t:"Atur latihannya",s2d:"Turunkan ke 70%, ubah nada, ulang birama 12-20.",s3t:"Serahkan",s3d:"Ekspor WAV atau bagikan lembar berisi pengaturan.",ucH:"Untuk yang menyiapkan musik setiap minggu",ucS:"Setiap situasi membuka studio yang sama dengan pengaturan yang sudah disiapkan.",uc1t:"Guru vokal",uc1d:"Ubah nada ke jangkauan murid dan ulang frasa sulit.",uc2t:"Guru alat musik",uc2d:"Perlambat solo setengah kecepatan tanpa ubah nada.",uc3t:"Tim ibadah",uc3d:"Buat trek pengiring dan bagikan nada dasar serta tempo.",uc4t:"Penyelenggara karaoke",uc4d:"Buat instrumental dan ekspor WAV bersih.",uc5t:"Guru bahasa",uc5d:"Perlambat lirik untuk latihan menyimak.",uc6t:"Penyanyi cover",uc6d:"Hilangkan vokal utama, pertahankan aransemen asli.",legal:"Aman secara hak cipta: kami tidak menyimpan lagu atau lirik dan tidak mengunduh audio dari platform video. Tautan hanya berisi parameter latihan, bukan musiknya.",prH:"Free to practise. Pay once for the whole toolkit.",prS:"Everything runs in your browser. The free tier lets you try the studio and take a preview; Pro unlocks full-length exports, saving, automation and practice packs - one payment, no subscription.",pr1:"Try the whole studio and take a first 60-second WAV preview. No account, no watermark, no upload.",pr2:"One payment, yours for life. No subscription, no renewal, no cloud processing.",pr3:"Sematkan studio ke LMS atau lisensikan per departemen.",faqH:"Pertanyaan umum",q1:"Perlu akun? Apakah file diunggah?",a1:"No for the free tier. Audio is decoded and processed inside your browser with no upload and no watermark. A verified Google sign-in is required to buy Pro and to unlock Pro features, so the licence can be tied to your email.",q2:"Boleh pakai lagu berhak cipta?",a2:"Hanya audio yang berhak Anda gunakan.",q3:"Apa yang dibagikan ke murid?",a3:"Lembar berisi kecepatan, nada, titik ulang, dan catatan; bukan audio.",q4:"Memperlambat mengubah nada?",a4:"Dua mode. Mode latihan menjaga nada tetap; preset remix (Slowed + reverb, Nightcore, Daycore, Sped up) membuat nada mengikuti kecepatan - itulah suara khasnya. Gunakan tombol Pitch di bawah Kecepatan untuk berganti.",q5:"Browser apa yang didukung?",a5:"Chrome, Edge, Firefox, dan Safari terbaru.",foot:"Songbench - browser-local audio tools. The free preview needs no account; Google sign-in is required only to buy Pro or unlock Pro features. Your files never leave the device."},
+ja:{h1:"あらゆる曲を、レッスン用の練習トラックに",sub:"テンポを落とし、キーを変え、難しい小節をループし、リードボーカルを消して、生徒に練習シートを渡す。無料・ブラウザ内・アップロードなし。",b1:"登録不要",b2:"アップロードなし - 端末内で処理",b3:"透かしなし",b4:"Chromebook とスマホで動作",navTool:"ツール",navUse:"活用例",navPrice:"料金",navFaq:"よくある質問",toolH:"練習トラックスタジオ",toolSub:"使用権のある音声ファイルを開いてください。処理はすべて端末内で行われます。",dropT:"ここに曲をドロップ、またはクリックして選択",dropS:"MP3 / WAV / M4A / OGG / FLAC",lgFile:"ファイル",lgTime:"位置",lgLoop:"ループ",lgHint:"波形をドラッグして A と B を指定",btnPlay:"再生",btnStop:"停止",btnLoop:"ループ: オフ",btnClear:"A-B を消去",btnCancel:"センターボーカル除去: オフ",lbSpeed:"速度",lbKey:"移調（書き出し時に適用）",lbBpm:"タップテンポ",btnTap:"タップ",lbKeyName:"キー",lbNote:"生徒へのメモ",btnWav:"WAV を書き出し",btnLoopWav:"ループのみ書き出し",btnSheet:"練習シートを保存",btnShare:"共有リンクをコピー",outInit:"結果はここに表示されます。サーバーには送信されません。",techNote:"処理はすべて Web Audio API でブラウザ内完結。書き出しは 16-bit WAV です。",howH:"練習トラック作成の3ステップ",s1t:"自分の音声を開く",s1d:"自作録音、ライセンス済み音源、生徒の課題を使用。",s2t:"練習内容を整える",s2d:"70% に減速、移調、12〜20小節をループ。",s3t:"渡す",s3d:"WAV を書き出すか、設定入りの練習シートを共有。",ucH:"毎週音楽を準備する人のために",ucS:"どの場面も同じスタジオを開き、その作業に合った設定が最初から入っています。",uc1t:"ボーカル講師",uc1d:"生徒の音域に移調し、苦手なフレーズをループ。",uc2t:"楽器講師",uc2d:"ソロをピッチを変えずに半分の速度へ。",uc3t:"賛美チーム",uc3d:"リハーサル用バッキングを作り、キーとテンポを共有。",uc4t:"カラオケ主催者",uc4d:"インストを作り、クリーンな WAV を書き出し。",uc5t:"語学講師",uc5d:"歌詞を遅くしてリスニング教材に。",uc6t:"カバーアーティスト",uc6d:"リードボーカルを消し、本来のアレンジは残す。",legal:"権利に配慮した設計：曲・歌詞の提供も、動画サイトからの音声取得も行いません。共有リンクには練習設定のみ含まれ、音楽データは含まれません。",prH:"Free to practise. Pay once for the whole toolkit.",prS:"Everything runs in your browser. The free tier lets you try the studio and take a preview; Pro unlocks full-length exports, saving, automation and practice packs - one payment, no subscription.",pr1:"Try the whole studio and take a first 60-second WAV preview. No account, no watermark, no upload.",pr2:"One payment, yours for life. No subscription, no renewal, no cloud processing.",pr3:"LMS への埋め込み、部門単位のライセンス。",faqH:"よくある質問",q1:"アカウントは必要？ファイルは送信されますか？",a1:"No for the free tier. Audio is decoded and processed inside your browser with no upload and no watermark. A verified Google sign-in is required to buy Pro and to unlock Pro features, so the licence can be tied to your email.",q2:"著作権のある曲は使えますか？",a2:"使用権のある音声のみご利用ください。",q3:"生徒に何を共有しますか？",a3:"速度・キー・ループ位置・メモのみ。音声は含みません。",q4:"速度を落とすとキーが変わりますか？",a4:"モードは2種類。練習モードはピッチを維持し、リミックスプリセット（Slowed + reverb / Nightcore / Daycore / Sped up）はピッチが速度に追従します。速度の下の Pitch ボタンで切り替えられます。",q5:"対応ブラウザは？",a5:"最新版の Chrome / Edge / Firefox / Safari。",foot:"Songbench - browser-local audio tools. The free preview needs no account; Google sign-in is required only to buy Pro or unlock Pro features. Your files never leave the device."},
+ru:{h1:"Превратите любую песню в трек для занятий",sub:"Замедлите, смените тональность, зациклите сложный такт, уберите ведущий вокал и отправьте ученику лист упражнения. Бесплатно, в браузере, без загрузки файлов.",b1:"Без регистрации",b2:"Без загрузки - файлы остаются на устройстве",b3:"Без водяного знака",b4:"Работает на Chromebook и телефоне",navTool:"Инструмент",navUse:"Сценарии",navPrice:"Цены",navFaq:"Вопросы",toolH:"Студия треков для занятий",toolSub:"Откройте аудио, на которое у вас есть права. Всё обрабатывается локально.",dropT:"Перетащите песню сюда или нажмите для выбора",dropS:"MP3, WAV, M4A, OGG, FLAC",lgFile:"Файл",lgTime:"Позиция",lgLoop:"Повтор",lgHint:"Потяните по волне, чтобы задать A и B",btnPlay:"Играть",btnStop:"Стоп",btnLoop:"Повтор: выкл",btnClear:"Сбросить A-B",btnCancel:"Убрать центральный вокал: выкл",lbSpeed:"Скорость",lbKey:"Транспозиция (при экспорте)",lbBpm:"Темп по нажатиям",btnTap:"Нажмите",lbKeyName:"Тональность",lbNote:"Заметка ученику",btnWav:"Экспорт WAV",btnLoopWav:"Экспорт только повтора",btnSheet:"Скачать лист упражнения",btnShare:"Копировать ссылку",outInit:"Результат появится здесь. Ничего не отправляется на сервер.",techNote:"Вся обработка идёт в браузере через Web Audio API. Экспорт - 16-битный WAV.",howH:"Три шага до трека для занятий",s1t:"Откройте своё аудио",s1d:"Своя запись, лицензированный трек или работа ученика.",s2t:"Настройте упражнение",s2d:"Замедлите до 70%, транспонируйте, зациклите такты 12-20.",s3t:"Передайте",s3d:"Экспортируйте WAV или поделитесь листом с настройками.",ucH:"Для тех, кто готовит музыку каждую неделю",ucS:"Каждая задача открывает тот же редактор с уже настроенными параметрами.",uc1t:"Преподаватели вокала",uc1d:"Транспонируйте под диапазон ученика и зациклите фразу.",uc2t:"Преподаватели инструментов",uc2d:"Замедлите соло вдвое без изменения тона.",uc3t:"Команды прославления",uc3d:"Сделайте минусовку и поделитесь тоном и темпом.",uc4t:"Ведущие караоке",uc4d:"Сделайте инструментал и экспортируйте чистый WAV.",uc5t:"Преподаватели языков",uc5d:"Замедлите текст для упражнений на аудирование.",uc6t:"Кавер-исполнители",uc6d:"Уберите ведущий вокал, сохранив настоящую аранжировку.",legal:"Безопасно по правам: мы не храним песни и тексты и не скачиваем аудио с видеоплатформ. Ссылка содержит только параметры упражнения, но не музыку.",prH:"Free to practise. Pay once for the whole toolkit.",prS:"Everything runs in your browser. The free tier lets you try the studio and take a preview; Pro unlocks full-length exports, saving, automation and practice packs - one payment, no subscription.",pr1:"Try the whole studio and take a first 60-second WAV preview. No account, no watermark, no upload.",pr2:"One payment, yours for life. No subscription, no renewal, no cloud processing.",pr3:"Встраивание в LMS или лицензия на отделение.",faqH:"Частые вопросы",q1:"Нужен ли аккаунт? Файлы загружаются на сервер?",a1:"No for the free tier. Audio is decoded and processed inside your browser with no upload and no watermark. A verified Google sign-in is required to buy Pro and to unlock Pro features, so the licence can be tied to your email.",q2:"Можно ли использовать песни с авторскими правами?",a2:"Только аудио, на которое у вас есть права.",q3:"Что именно получает ученик?",a3:"Лист со скоростью, тоном, точками повтора и заметкой, но не аудио.",q4:"Меняется ли тон при замедлении?",a4:"Два режима. Практический сохраняет тон; ремикс-пресеты (Slowed + reverb, Nightcore, Daycore, Sped up) позволяют тону следовать за скоростью - это классическое звучание. Переключатель Pitch под скоростью.",q5:"Какие браузеры подходят?",a5:"Актуальные Chrome, Edge, Firefox и Safari.",foot:"Songbench - browser-local audio tools. The free preview needs no account; Google sign-in is required only to buy Pro or unlock Pro features. Your files never leave the device."}
+};
+var PAUSE={en:"Pause",es:"Pausa",pt:"Pausa",id:"Jeda",ja:"一時停止",ru:"Пауза"};
+var T2={
+en:{presetL:"Quick presets",presetHint:"one click sets speed, key and effects; every button opens the same studio",revL:"Reverb mix",bassL:"Warm bass",verL:"Versions from one file",verHint:"Pick any set below and export them together.",batchL:"Batch versions",batchBtn:"Export selected versions",batchHint:"Pick any set of presets and export them together as separate WAV files, plus a plain-text manifest.",selected:"selected",custom:"Custom",pitchLocked:"Pitch: locked (practice)",pitchFollows:"Pitch: follows speed (remix)",remixL:"One-click remixes",remixHint:"Slowed + reverb, Nightcore, Daycore and Sped up - pitch moves with the speed, the way these edits are meant to sound."},
+es:{presetL:"Ajustes rapidos",presetHint:"un clic ajusta velocidad, tono y efectos; todos abren el mismo estudio",revL:"Mezcla de reverb",bassL:"Graves calidos",verL:"Versiones desde un archivo",verHint:"Elige varias y exportalas juntas.",batchL:"Versiones por lote",batchBtn:"Exportar versiones",batchHint:"Elige varios ajustes y exportalos juntos como archivos WAV independientes, con un manifest de texto.",selected:"seleccionadas",custom:"Personalizado",pitchLocked:"Tono: fijo (practica)",pitchFollows:"Tono: sigue la velocidad (remix)",remixL:"Remixes de un clic",remixHint:"Slowed + reverb, Nightcore, Daycore y Sped up: el tono sigue a la velocidad, como debe sonar."},
+pt:{presetL:"Ajustes rapidos",presetHint:"um clique define velocidade, tom e efeitos; todos abrem o mesmo estudio",revL:"Mix de reverb",bassL:"Graves quentes",verL:"Versoes de um arquivo",verHint:"Escolha varias e exporte juntas.",batchL:"Versoes em lote",batchBtn:"Exportar versoes",batchHint:"Escolha varios ajustes e exporte-os juntos como arquivos WAV separados, com um manifest em texto.",selected:"selecionadas",custom:"Personalizado",pitchLocked:"Tom: travado (pratica)",pitchFollows:"Tom: acompanha a velocidade (remix)",remixL:"Remixes de um clique",remixHint:"Slowed + reverb, Nightcore, Daycore e Sped up: o tom acompanha a velocidade, como deve soar."},
+id:{presetL:"Preset cepat",presetHint:"satu klik mengatur kecepatan, nada dan efek; semuanya membuka studio yang sama",revL:"Campuran reverb",bassL:"Bass hangat",verL:"Versi dari satu file",verHint:"Pilih beberapa lalu ekspor bersama.",batchL:"Ekspor batch",batchBtn:"Ekspor versi terpilih",batchHint:"Pilih beberapa preset dan ekspor bersama sebagai file WAV terpisah, plus manifest teks.",selected:"dipilih",custom:"Kustom",pitchLocked:"Nada: terkunci (latihan)",pitchFollows:"Nada: mengikuti kecepatan (remix)",remixL:"Remix sekali klik",remixHint:"Slowed + reverb, Nightcore, Daycore dan Sped up - nada mengikuti kecepatan, seperti suara aslinya."},
+ja:{presetL:"クイックプリセット",presetHint:"ワンクリックで速度・キー・エフェクトを設定。どれも同じスタジオで開きます",revL:"リバーブ量",bassL:"低音の温かみ",verL:"1ファイルから複数バージョン",verHint:"複数選んでまとめて書き出せます。",batchL:"一括バージョン",batchBtn:"選択したバージョンを書き出し",batchHint:"プリセットをいくつでも選び、別々の WAV とテキストの manifest として一括書き出しします。",selected:"件選択",custom:"カスタム",pitchLocked:"ピッチ：固定（練習）",pitchFollows:"ピッチ：速度に追従（リミックス）",remixL:"ワンクリック リミックス",remixHint:"Slowed + reverb、Nightcore、Daycore、Sped up - ピッチが速度に追従する、本来の音です。"},
+ru:{presetL:"Готовые пресеты",presetHint:"один клик задаёт скорость, тон и эффекты; все открывают одну студию",revL:"Уровень реверба",bassL:"Тёплый бас",verL:"Версии из одного файла",verHint:"Выберите несколько и экспортируйте вместе.",batchL:"Пакет версий",batchBtn:"Экспорт версий",batchHint:"Выберите несколько пресетов и экспортируйте их сразу отдельными WAV-файлами с текстовым манифестом.",selected:"выбрано",custom:"Свои настройки",pitchLocked:"Тон: зафиксирован (практика)",pitchFollows:"Тон: следует за скоростью (ремикс)",remixL:"Ремиксы в один клик",remixHint:"Slowed + reverb, Nightcore, Daycore и Sped up - тон меняется вместе со скоростью, как и должно звучать."}
+};
+(function(){var x={
+en:["Output gain","Peak normalize","Normalize: off","Normalize: on"],
+es:["Ganancia de salida","Normalizar pico","Normalizar: no","Normalizar: si"],
+pt:["Ganho de saida","Normalizar pico","Normalizar: nao","Normalizar: sim"],
+id:["Gain keluaran","Normalisasi puncak","Normalisasi: mati","Normalisasi: aktif"],
+ja:["出力ゲイン","ピーク正規化","正規化: オフ","正規化: オン"],
+ru:["Усиление выхода","Нормализация пика","Нормализация: выкл","Нормализация: вкл"]};
+Object.keys(x).forEach(function(l){T2[l].gainL=x[l][0];T2[l].normL=x[l][1];T2[l].normOff=x[l][2];T2[l].normOn=x[l][3]})})();
+function t2(k){var l=document.getElementById("lang").value||"en";return (T2[l]||T2.en)[k]||T2.en[k]||k}
+function setLang(l,keepSeo){
+  var d=I18N[l]||I18N.en,d2=T2[l]||T2.en;
+  document.documentElement.lang=(window.PAGE_CONFIG&&window.PAGE_CONFIG.lang)||l;
+  document.querySelectorAll("[data-i18n]").forEach(function(el){
+    var k=el.getAttribute("data-i18n");
+    if(d[k]) el.textContent=d[k];
+  });
+  document.querySelectorAll("[data-i18n2]").forEach(function(el){
+    var k=el.getAttribute("data-i18n2");
+    if(d2[k]) el.textContent=d2[k];
+  });
+  if(typeof applyLibI18n==="function")applyLibI18n();
+  if(!keepSeo) document.title=(l==="en"?"Songbench - Turn Any Song Into a Lesson-Ready Practice Track":"Songbench - "+d.h1);
+}
+document.getElementById("lang").addEventListener("change",function(e){setLang(e.target.value,true)});
+setLang("en");
+
+var AC=null, buf=null, playBuf=null, src=null, playing=false, startedAt=0, startOffset=0;
+var speed=1, semi=0, loopA=-1, loopB=-1, loopOn=false, cancelCenter=false, fileName="", bpm=0, taps=[], followPitch=false;
+var cv=document.getElementById("cv"), ctx=cv.getContext("2d"), peaks=null, dragging=false, dragStart=0;
+var statusEl=document.getElementById("status"), outEl=document.getElementById("out");
+function say(msg,cls){statusEl.textContent=msg;statusEl.className="status "+(cls||"")}
+function fmt(t){if(!isFinite(t)||t<0)t=0;var m=Math.floor(t/60),s=t-m*60;return m+":"+(s<10?"0":"")+s.toFixed(1)}
+function ensureAC(){if(!AC)AC=new (window.AudioContext||window.webkitAudioContext)();if(AC.state==="suspended")AC.resume();return AC}
+function g(id){return document.getElementById(id)}
+
+g("drop").addEventListener("click",function(){g("file").click()});
+["dragenter","dragover"].forEach(function(ev){g("drop").addEventListener(ev,function(e){e.preventDefault();g("drop").classList.add("over")})});
+["dragleave","drop"].forEach(function(ev){g("drop").addEventListener(ev,function(e){e.preventDefault();g("drop").classList.remove("over")})});
+g("drop").addEventListener("drop",function(e){if(e.dataTransfer.files[0])load(e.dataTransfer.files[0])});
+g("file").addEventListener("change",function(e){if(e.target.files[0])load(e.target.files[0])});
+
+function load(f){
+  say("Decoding "+f.name+" ...");
+  fileName=f.name;
+  var r=new FileReader();
+  r.onload=function(){
+    ensureAC().decodeAudioData(r.result,function(b){
+      buf=b; rebuild(); drawWave();
+      g("fName").textContent=f.name;
+      ["play","stop","loopBtn","clearLoop","cancelBtn","expWav","expLoop","expSheet","share","expBatch","analyzeBtn","libAddMark","trBuild"].forEach(function(id){g(id).disabled=false});
+      say("Ready. "+b.duration.toFixed(1)+" s, "+b.numberOfChannels+" ch, "+b.sampleRate+" Hz.","ok");
+      outEl.textContent="Loaded: "+f.name+"\nDuration: "+b.duration.toFixed(2)+" s\nNo data left this browser.";
+      if(typeof onAudioLoaded==="function")onAudioLoaded(b,f);
+    },function(){say("This browser could not decode that file. Try WAV or MP3.","err")});
+  };
+  r.readAsArrayBuffer(f);
+}
+function centerCancel(b){
+  var out=AC.createBuffer(1,b.length,b.sampleRate);
+  var L=b.getChannelData(0),R=b.numberOfChannels>1?b.getChannelData(1):L,O=out.getChannelData(0);
+  for(var i=0;i<b.length;i++)O[i]=(L[i]-R[i])*0.5;
+  return out;
+}
+function rebuild(){playBuf=(cancelCenter&&buf)?centerCancel(buf):buf}
+function drawWave(){
+  var w=cv.clientWidth||600,h=cv.clientHeight||130,dpr=window.devicePixelRatio||1;
+  cv.width=w*dpr;cv.height=h*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+  ctx.clearRect(0,0,w,h);
+  if(!buf){ctx.fillStyle="#8b9bad";ctx.font="13px system-ui";ctx.fillText("Open an audio file to see the waveform",14,h/2);return}
+  var data=playBuf.getChannelData(0),N=Math.min(w,1200),step=Math.max(1,Math.floor(data.length/N));
+  peaks=[];
+  for(var i=0;i<N;i++){var mx=0;for(var j=0;j<step;j++){var v=Math.abs(data[i*step+j]||0);if(v>mx)mx=v}peaks.push(mx)}
+  var mid=h/2;
+  ctx.fillStyle="#c7dcf3";
+  for(var k=0;k<peaks.length;k++){var bh=Math.max(1,peaks[k]*mid*0.92);ctx.fillRect(k*(w/peaks.length),mid-bh,Math.max(1,w/peaks.length-0.4),bh*2)}
+  if(loopA>=0&&loopB>loopA){
+    var x1=loopA/playBuf.duration*w,x2=loopB/playBuf.duration*w;
+    ctx.fillStyle="rgba(22,104,193,0.16)";ctx.fillRect(x1,0,x2-x1,h);
+    ctx.strokeStyle="#2f9e44";ctx.lineWidth=1.5;
+    ctx.beginPath();ctx.moveTo(x1,0);ctx.lineTo(x1,h);ctx.moveTo(x2,0);ctx.lineTo(x2,h);ctx.stroke();
+  }
+  if(typeof gridOn!=="undefined"&&gridOn&&bpm>0&&playBuf){
+    var beatLen=60/bpm,count=Math.min(240,Math.floor(playBuf.duration/beatLen));
+    ctx.strokeStyle="rgba(110,145,180,0.3)";ctx.lineWidth=1;ctx.beginPath();
+    for(var bi=0;bi<=count;bi++){var bx=(bi*beatLen)/playBuf.duration*w;if(bx>w)break;ctx.moveTo(bx,0);ctx.lineTo(bx,h)}
+    ctx.stroke();
+  }
+  if(typeof marksList!=="undefined"&&marksList.length&&playBuf){
+    ctx.strokeStyle="rgba(15,138,106,.5)";ctx.lineWidth=1;ctx.beginPath();
+    marksList.forEach(function(m){var mx=m.a/playBuf.duration*w;ctx.moveTo(mx,0);ctx.lineTo(mx,h)});
+    ctx.stroke();
+  }
+  if(playing){
+    var pos=loopOn&&loopB>loopA?(loopA+((AC.currentTime-startedAt)*speed+startOffset)%(loopB-loopA)):Math.min(playBuf.duration,(AC.currentTime-startedAt)*speed+startOffset);
+    var px=pos/playBuf.duration*w;
+    ctx.strokeStyle="#0e9c93";ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(px,0);ctx.lineTo(px,h);ctx.stroke();
+    g("tPos").textContent=fmt(pos);
+  }
+}
+function xToTime(x){var w=cv.clientWidth||600;return Math.max(0,Math.min(playBuf.duration,x/w*playBuf.duration))}
+cv.addEventListener("pointerdown",function(e){if(!playBuf)return;dragging=true;var r=cv.getBoundingClientRect();dragStart=xToTime(e.clientX-r.left);loopA=dragStart;loopB=dragStart;cv.setPointerCapture(e.pointerId);drawWave()});
+cv.addEventListener("pointermove",function(e){if(!dragging||!playBuf)return;var r=cv.getBoundingClientRect(),t=xToTime(e.clientX-r.left);loopA=Math.min(dragStart,t);loopB=Math.max(dragStart,t);if(loopB-loopA<0.05){loopA=-1;loopB=-1}updateLoopLabel();drawWave()});
+cv.addEventListener("pointerup",function(){dragging=false;if(typeof gridOn!=="undefined"&&gridOn&&loopA>=0&&loopB>loopA&&typeof snapToBeat==="function"){loopA=snapToBeat(loopA);loopB=snapToBeat(loopB);if(loopB<=loopA)loopB=loopA+0.1;drawWave()}updateLoopLabel()});
+function updateLoopLabel(){g("tLoop").textContent=loopA>=0&&loopB>loopA?"A "+fmt(loopA)+" / B "+fmt(loopB):"A - / B -"}
+
+function stopPlay(){if(src){try{src.stop()}catch(e){}src=null}playing=false;g("play").textContent=I18N[document.getElementById("lang").value]?I18N[document.getElementById("lang").value].btnPlay:"Play";g("tPos").textContent="0:00.0";drawWave()}
+function startPlay(){
+  if(!playBuf)return;ensureAC();stopPlay();
+  src=AC.createBufferSource();src.buffer=playBuf;src.playbackRate.value=speed;
+  // Practice mode locks the key. Remix mode (slowed+reverb / nightcore /
+  // daycore / sped up) lets the pitch move with the rate - the sound people
+  // actually expect from those names, not the time-stretched practice sound.
+  try{src.preservesPitch=!followPitch}catch(e){}
+  try{src.detune.value=0}catch(e){}
+  if(loopOn&&loopB>loopA){src.loop=true;src.loopStart=loopA;src.loopEnd=loopB}
+  src.connect(AC.destination);
+  src.onended=function(){if(playing)stopPlay()};
+  startOffset=(loopOn&&loopB>loopA)?Math.max(loopA,0):0;
+  src.start(0,startOffset);startedAt=AC.currentTime;playing=true;
+  g("play").textContent=PAUSE[document.getElementById("lang").value]||"Pause";
+  tick();
+}
+function tick(){if(!playing)return;drawWave();requestAnimationFrame(tick)}
+g("play").addEventListener("click",function(){if(playing)stopPlay();else startPlay()});
+g("stop").addEventListener("click",stopPlay);
+g("loopBtn").addEventListener("click",function(){
+  loopOn=!loopOn;
+  var d=I18N[document.getElementById("lang").value]||I18N.en;
+  g("loopBtn").textContent=loopOn?d.btnLoop.replace("off","on").replace("no","si").replace("nao","sim").replace("mati","nyala").replace("オフ","オン").replace("выкл","вкл"):d.btnLoop;
+  g("loopBtn").classList.toggle("on",loopOn);
+  if(playing)startPlay();
+});
+g("clearLoop").addEventListener("click",function(){loopA=-1;loopB=-1;updateLoopLabel();drawWave();if(playing)startPlay()});
+g("cancelBtn").addEventListener("click",function(){
+  cancelCenter=!cancelCenter;rebuild();
+  var d=I18N[document.getElementById("lang").value]||I18N.en;
+  g("cancelBtn").textContent=cancelCenter?d.btnCancel.replace("off","on").replace("no","si").replace("nao","sim").replace("mati","nyala").replace("オフ","オン").replace("выкл","вкл"):d.btnCancel;
+  g("cancelBtn").classList.toggle("on",cancelCenter);drawWave();if(playing)startPlay();
+  say(cancelCenter?"Center cancellation on. Works best when the lead vocal is panned center; it also removes other center-panned content.":"Center cancellation off.");
+});
+g("speed").addEventListener("input",function(e){speed=parseInt(e.target.value,10)/100;g("speedV").textContent=e.target.value+"%";if(playing)startPlay()});
+g("semi").addEventListener("input",function(e){semi=parseInt(e.target.value,10);g("semiV").textContent=(semi>0?"+":"")+semi+" st"});
+g("tap").addEventListener("click",function(){
+  var n=performance.now();taps.push(n);if(taps.length>8)taps.shift();
+  if(taps.length>1){var d=[];for(var i=1;i<taps.length;i++)d.push(taps[i]-taps[i-1]);var avg=d.reduce(function(a,b){return a+b},0)/d.length;bpm=Math.round(60000/avg);g("bpmV").textContent=bpm+" BPM"}
+});
+
+function sliceBuffer(b,a,z){
+  var s0=Math.max(0,Math.floor(a*b.sampleRate)),s1=Math.min(b.length,Math.ceil(z*b.sampleRate));
+  var out=AC.createBuffer(b.numberOfChannels,Math.max(1,s1-s0),b.sampleRate);
+  for(var c=0;c<b.numberOfChannels;c++)out.getChannelData(c).set(b.getChannelData(c).subarray(s0,s1));
+  return out;
+}
+async function offlineRender(input,rate,keepPitch,duration){
+  var len=Math.max(1,Math.ceil(duration*input.sampleRate));
+  var oc=new OfflineAudioContext(input.numberOfChannels,len,input.sampleRate);
+  var s=oc.createBufferSource();s.buffer=input;s.playbackRate.value=rate;
+  try{s.preservesPitch=keepPitch}catch(e){}
+  s.connect(oc.destination);s.start();
+  return await oc.startRendering();
+}
+function timeStretch(input,targetLen){
+  var out=AC.createBuffer(input.numberOfChannels,targetLen,input.sampleRate),ratio=input.length/targetLen;
+  for(var c=0;c<input.numberOfChannels;c++){
+    var s=input.getChannelData(c),o=out.getChannelData(c);
+    for(var i=0;i<targetLen;i++){var p=i*ratio,i0=Math.floor(p),f=p-i0;o[i]=(s[i0]||0)*(1-f)+(s[i0+1]||0)*f}
+  }
+  return out;
+}
+async function renderFinal(loopOnly){
+  if(!playBuf)return null;
+  var b=loopOnly&&loopA>=0&&loopB>loopA?sliceBuffer(playBuf,loopA,loopB):playBuf;
+  if(speed!==1)b=await offlineRender(b,speed,!followPitch,b.duration/speed);
+  if(semi!==0){
+    var r=Math.pow(2,semi/12);
+    var tmp=await offlineRender(b,r,false,b.duration/r);
+    b=timeStretch(tmp,b.length);
+  }
+  return b;
+}
+function wavBlob(b,maxLen){
+  var ch=b.numberOfChannels,sr=b.sampleRate;
+  // Hard backstop: no browser-side export path (single file, batch or ZIP)
+  // can emit more than the free preview unless the server-verified Pro
+  // entitlement is active. This keeps the paywall consistent even if a
+  // second call site is added later.
+  var hardCap=(typeof PRO!=="undefined"&&!PRO.active)?Math.round(sr*FREE_EXPORT_SECONDS):0;
+  var len=Math.min(b.length,maxLen>0?maxLen:b.length,hardCap>0?hardCap:b.length),bytes=44+len*ch*2;
+  var ab=new ArrayBuffer(bytes),v=new DataView(ab),p=0;
+  function str(s){for(var i=0;i<s.length;i++)v.setUint8(p++,s.charCodeAt(i))}
+  function u32(x){v.setUint32(p,x,true);p+=4}
+  function u16(x){v.setUint16(p,x,true);p+=2}
+  str("RIFF");u32(bytes-8);str("WAVE");str("fmt ");u32(16);u16(1);u16(ch);u32(sr);u32(sr*ch*2);u16(ch*2);u16(16);str("data");u32(len*ch*2);
+  var chans=[];for(var c=0;c<ch;c++)chans.push(b.getChannelData(c));
+  for(var i=0;i<len;i++)for(var c2=0;c2<ch;c2++){var s2=Math.max(-1,Math.min(1,chans[c2][i]));v.setInt16(p,s2<0?s2*0x8000:s2*0x7fff,true);p+=2}
+  return new Blob([ab],{type:"audio/wav"});
+}
+function download(blob,name){var a=document.createElement("a"),u=URL.createObjectURL(blob);a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u)},2000)}
+function baseName(){return (fileName||"practice").replace(/\.[^.]+$/,"")}
+async function doExport(loopOnly){
+  if(!playBuf){say("Open an audio file first.","err");return}
+  var pro=(typeof PRO!=="undefined"&&PRO.active);
+  var cap=pro?0:Math.round(playBuf.sampleRate*FREE_EXPORT_SECONDS);
+  say("Rendering ...");
+  try{
+    var b=await renderFinal(loopOnly);
+    var limited=cap>0&&b.length>cap;
+    var tag=(loopOnly?"_loop":"_practice")+(speed!==1?"_"+Math.round(speed*100)+"pct":"")+(followPitch?"_pitchfollow":"")+(semi!==0?"_"+(semi>0?"+":"")+semi+"st":"")+(limited?"_60s_preview":"");
+    download(wavBlob(b,cap),baseName()+tag+".wav");
+    say(limited
+      ? "Free preview: first "+FREE_EXPORT_SECONDS+" seconds exported. Pro unlocks the full-length WAV."
+      : "WAV exported. "+(loopOnly?"Loop section only. ":"")+"Speed "+Math.round(speed*100)+"%, "+(followPitch?"pitch follows speed (remix)":"transpose "+(semi>0?"+":"")+semi+" st")+".","ok");
+    outEl.textContent="Export complete: "+baseName()+tag+".wav\nSpeed: "+speed.toFixed(2)+"x ("+(followPitch?"pitch follows speed":"pitch preserved")+")\nTranspose: "+(semi>0?"+":"")+semi+" semitones\nCenter vocal cancellation: "+(cancelCenter?"on":"off")+
+      (limited?"\nFREE PREVIEW: first "+FREE_EXPORT_SECONDS+" seconds only. Songbench Pro exports the full song.":"")+"\nRendered locally, no upload.";
+  }catch(e){say("Render failed: "+e.message,"err")}
+}
+g("expWav").addEventListener("click",function(){doExport(false)});
+g("expLoop").addEventListener("click",function(){if(loopA<0){say("Set an A-B loop on the waveform first.","err");return}doExport(true)});
+function sheetText(){
+  return "Songbench practice sheet\n"+
+    "File: "+(fileName||"(open your own copy)")+"\n"+
+    "Speed: "+Math.round(speed*100)+"% ("+(followPitch?"pitch follows speed":"pitch preserved")+")\n"+
+    "Transpose: "+(semi>0?"+":"")+semi+" semitones\n"+
+    "Key: "+(g("keyName").value||"-")+"\n"+
+    "Tempo: "+(bpm?bpm+" BPM":"-")+"\n"+
+    "Loop: "+(loopA>=0&&loopB>loopA?fmt(loopA)+" -> "+fmt(loopB):"-")+"\n"+
+    "Lead vocal removed: "+(cancelCenter?"yes":"no")+"\n"+
+    "Note: "+(g("note").value||"-")+"\n\n"+
+    "This sheet contains practice settings only. Open your own legally held copy of the audio in Songbench to reproduce it.\n";
+}
+g("expSheet").addEventListener("click",function(){download(new Blob([sheetText()],{type:"text/plain;charset=utf-8"}),baseName()+"_practice_sheet.txt");outEl.textContent=sheetText();say("Practice sheet downloaded.","ok")});
+function b64url(s){var bytes=new TextEncoder().encode(s),bin="";bytes.forEach(function(b){bin+=String.fromCharCode(b)});return btoa(bin).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"")}
+function unb64url(s){s=s.replace(/-/g,"+").replace(/_/g,"/");while(s.length%4)s+="=";var bin=atob(s),bytes=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);return new TextDecoder().decode(bytes)}
+g("share").addEventListener("click",function(){
+  var p={n:fileName,s:speed,k:semi,f:followPitch,a:loopA,b:loopB,bpm:bpm,key:g("keyName").value,note:g("note").value,c:cancelCenter};
+  var url=location.origin+location.pathname+"#p="+b64url(JSON.stringify(p));
+  outEl.textContent=url+"\n\n"+"The link contains settings only - no audio. The recipient opens their own copy of the song.";
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(url).then(function(){say("Share link copied.","ok")},function(){say("Link shown above - copy it manually.","ok")})}else say("Link shown above - copy it manually.","ok");
+});
+function restoreHash(){
+  var m=location.hash.match(/[#&]p=([^&]+)/);if(!m)return;
+  try{
+    var p=JSON.parse(unb64url(m[1]));
+    speed=p.s||1;semi=p.k||0;followPitch=!!p.f;loopA=typeof p.a==="number"?p.a:-1;loopB=typeof p.b==="number"?p.b:-1;bpm=p.bpm||0;cancelCenter=!!p.c;refreshPitchBtn();
+    g("speed").value=Math.round(speed*100);g("speedV").textContent=Math.round(speed*100)+"%";
+    g("semi").value=semi;g("semiV").textContent=(semi>0?"+":"")+semi+" st";
+    g("bpmV").textContent=bpm?bpm+" BPM":"- BPM";
+    g("keyName").value=p.key||"";g("note").value=p.note||"";
+    if(cancelCenter){var d=I18N.en;g("cancelBtn").textContent="Remove center vocal: on";g("cancelBtn").classList.add("on")}
+    updateLoopLabel();
+    outEl.textContent="Practice sheet loaded from a shared link.\n"+(p.n?"Expected audio: "+p.n+"\n":"")+"Speed "+Math.round(speed*100)+"%, transpose "+(semi>0?"+":"")+semi+" st.\nOpen your own copy of that audio to continue. No audio was transferred.";
+    say("Shared practice sheet loaded. Now open your own audio file.","ok");
+  }catch(e){say("That share link could not be read.","err")}
+}
+var PRESETS=[
+{id:"original",L:{en:"Original",es:"Original",pt:"Original",id:"Asli",ja:"オリジナル",ru:"Оригинал"},speed:1,semi:0,cancel:false,rev:0,sec:2.5,bass:0,pan:false},
+{id:"slowed",L:{en:"Slowed + reverb",es:"Slowed + reverb",pt:"Slowed + reverb",id:"Slowed + reverb",ja:"スロー＋リバーブ",ru:"Slowed + reverb"},speed:0.85,semi:0,follow:true,cancel:false,rev:0.35,sec:3.2,bass:6,pan:false},
+{id:"nightcore",L:{en:"Nightcore",es:"Nightcore",pt:"Nightcore",id:"Nightcore",ja:"ナイトコア",ru:"Найткор"},speed:1.25,semi:0,follow:true,cancel:false,rev:0.1,sec:0.8,bass:0,pan:false},
+{id:"daycore",L:{en:"Daycore",es:"Daycore",pt:"Daycore",id:"Daycore",ja:"デイコア",ru:"Дэйкор"},speed:0.8,semi:0,follow:true,cancel:false,rev:0.25,sec:2,bass:3,pan:false},
+{id:"spedup",L:{en:"Sped up",es:"Acelerada",pt:"Acelerada",id:"Dipercepat",ja:"スピードアップ",ru:"Ускорено"},speed:1.15,semi:0,follow:true,cancel:false,rev:0,sec:1,bass:0,pan:false},
+{id:"backing",L:{en:"Backing track",es:"Pista instrumental",pt:"Faixa de acompanhamento",id:"Trek pengiring",ja:"バッキング",ru:"Минусовка"},speed:1,semi:0,cancel:true,rev:0,sec:1,bass:0,pan:false},
+{id:"practice",L:{en:"Practice 70%",es:"Practica 70%",pt:"Pratica 70%",id:"Latihan 70%",ja:"練習 70%",ru:"Практика 70%"},speed:0.7,semi:0,cancel:false,rev:0,sec:1,bass:0,pan:false},
+{id:"eightd",L:{en:"8D audio"},speed:1,semi:0,cancel:false,rev:0.1,sec:1,bass:0,pan:true}
+];
+var P={speed:1,semi:0,follow:false,cancel:false,rev:0,sec:2.5,bass:0,pan:false,gain:0,norm:false},activeId="original";
+function pitchBtnText(){return followPitch?t2("pitchFollows"):t2("pitchLocked")}
+function refreshPitchBtn(){var b=g("pitchBtn");if(!b)return;b.textContent=pitchBtnText();b.classList.toggle("on",followPitch)}
+g("pitchBtn").addEventListener("click",function(){followPitch=!followPitch;P.follow=followPitch;refreshPitchBtn();markCustom();if(playing)startPlay();say(followPitch?"Pitch follows speed - the classic slowed / nightcore sound.":"Pitch locked - practice mode.")});
+function langKey(){return document.getElementById("lang").value||"en"}
+function pL(p){return p.L[langKey()]||p.L.en}
+function markCustom(){activeId="custom";document.querySelectorAll(".preset").forEach(function(e){e.classList.remove("on")})}
+function buildPresetUI(){
+  var box=g("presets");box.innerHTML="";
+  var rb=g("remixes");if(rb)rb.innerHTML="";
+  PRESETS.forEach(function(p){
+    var b=document.createElement("button");
+    b.className="preset";b.type="button";b.dataset.id=p.id;b.textContent=pL(p);
+    b.addEventListener("click",function(){applyParams(p,p.id)});
+    box.appendChild(b);
+    if(p.follow&&rb){
+      var r=document.createElement("button");
+      r.className="preset";r.type="button";r.dataset.id=p.id;r.textContent=pL(p);
+      r.addEventListener("click",function(){applyParams(p,p.id);if(!playBuf)g("drop").scrollIntoView({behavior:"smooth",block:"center"})});
+      rb.appendChild(r);
+    }
+  });
+}
+function buildBatchUI(){
+  var box=g("batchChips");box.innerHTML="";
+  PRESETS.filter(function(p){return p.id!=="original"}).forEach(function(p){
+    var lab=document.createElement("label");lab.className="chip";
+    var cb=document.createElement("input");cb.type="checkbox";cb.value=p.id;
+    cb.addEventListener("change",updateBatchCount);
+    lab.appendChild(cb);lab.appendChild(document.createTextNode(pL(p)));
+    box.appendChild(lab);
+  });
+}
+function updateBatchCount(){g("batchCount").textContent=document.querySelectorAll("#batchChips input:checked").length+" "+t2("selected")}
+function applyParams(p,id){
+  P={speed:p.speed,semi:p.semi,follow:!!p.follow,cancel:p.cancel,rev:p.rev,sec:p.sec,bass:p.bass,pan:p.pan,gain:p.gain||0,norm:!!p.norm};
+  speed=P.speed;semi=P.semi;cancelCenter=P.cancel;followPitch=P.follow;refreshPitchBtn();
+  g("speed").value=Math.round(P.speed*100);g("speedV").textContent=Math.round(P.speed*100)+"%";
+  g("semi").value=P.semi;g("semiV").textContent=(P.semi>0?"+":"")+P.semi+" st";
+  g("rev").value=Math.round(P.rev*100);g("revV").textContent=Math.round(P.rev*100)+"%";
+  g("bass").value=P.bass;g("bassV").textContent=P.bass+" dB";
+  g("gain").value=P.gain;g("gainV").textContent=P.gain+" dB";
+  g("normBtn").textContent=P.norm?t2("normOn"):t2("normOff");g("normV").textContent=P.norm?"on":"off";g("normBtn").classList.toggle("on",P.norm);
+  var d=I18N[langKey()]||I18N.en;
+  g("cancelBtn").textContent=P.cancel?d.btnCancel.replace("off","on").replace("no","si").replace("nao","sim").replace("mati","nyala").replace("オフ","オン").replace("выкл","вкл"):d.btnCancel;
+  g("cancelBtn").classList.toggle("on",P.cancel);
+  rebuild();drawWave();
+  activeId=id||"custom";
+  document.querySelectorAll(".preset").forEach(function(e){e.classList.toggle("on",e.dataset.id===activeId)});
+  g("verCount").textContent=PRESETS.length+" presets";
+}
+function makeIR(oc,sec){
+  var len=Math.max(1,Math.floor((sec||2)*oc.sampleRate));
+  var b=oc.createBuffer(2,len,oc.sampleRate);
+  for(var c=0;c<2;c++){var d=b.getChannelData(c);for(var i=0;i<len;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/len,2.2)}
+  return b;
+}
+async function effectChain(input,p){
+  var oc=new OfflineAudioContext(input.numberOfChannels,input.length,input.sampleRate);
+  var s=oc.createBufferSource();s.buffer=input;
+  var node=s;
+  if(p.bass>0){var eq=oc.createBiquadFilter();eq.type="lowshelf";eq.frequency.value=180;eq.gain.value=p.bass;node.connect(eq);node=eq}
+  if(p.rev>0){
+    var conv=oc.createConvolver();conv.buffer=makeIR(oc,p.sec);
+    var dry=oc.createGain();dry.gain.value=1-p.rev*0.5;
+    var wet=oc.createGain();wet.gain.value=p.rev;
+    node.connect(dry);dry.connect(oc.destination);
+    node.connect(conv);conv.connect(wet);wet.connect(oc.destination);
+  }else node.connect(oc.destination);
+  s.start();return await oc.startRendering();
+}
+async function apply8D(input){
+  var oc=new OfflineAudioContext(2,input.length,input.sampleRate);
+  var s=oc.createBufferSource();s.buffer=input;
+  if(oc.createStereoPanner){
+    var p=oc.createStereoPanner();p.pan.setValueAtTime(0,0);
+    for(var t=0.05;t<input.duration;t+=0.05)p.pan.linearRampToValueAtTime(Math.sin(2*Math.PI*0.22*t),t);
+    s.connect(p);p.connect(oc.destination);
+  }else s.connect(oc.destination);
+  s.start();return await oc.startRendering();
+}
+function renderFinal(loopOnly,p,srcBuf){
+  p=p||P;
+  var source=srcBuf||buf;
+  if(!source)return Promise.resolve(null);
+  var base=p.cancel?centerCancel(source):source;
+  var b=loopOnly&&loopA>=0&&loopB>loopA?sliceBuffer(base,loopA,loopB):base;
+  return (async function(){
+    if(p.speed!==1)b=await offlineRender(b,p.speed,!p.follow,b.duration/p.speed);
+    if(p.semi!==0){var r=Math.pow(2,p.semi/12);var tmp=await offlineRender(b,r,false,b.duration/r);b=timeStretch(tmp,b.length)}
+    if(p.rev>0||p.bass>0)b=await effectChain(b,p);
+    if(p.pan)b=await apply8D(b);
+    b=applyGain(b,p);
+    return b;
+  })();
+}
+g("speed").addEventListener("input",function(){P.speed=speed;markCustom()});
+g("semi").addEventListener("input",function(){P.semi=semi;markCustom()});
+g("cancelBtn").addEventListener("click",function(){P.cancel=cancelCenter;markCustom()});
+g("rev").addEventListener("input",function(e){P.rev=parseInt(e.target.value,10)/100;g("revV").textContent=e.target.value+"%";markCustom()});
+g("bass").addEventListener("input",function(e){P.bass=parseInt(e.target.value,10);g("bassV").textContent=e.target.value+" dB";markCustom()});
+g("gain").addEventListener("input",function(e){P.gain=parseInt(e.target.value,10);g("gainV").textContent=e.target.value+" dB";markCustom()});
+g("normBtn").addEventListener("click",function(){P.norm=!P.norm;g("normBtn").textContent=P.norm?t2("normOn"):t2("normOff");g("normV").textContent=P.norm?"on":"off";g("normBtn").classList.toggle("on",P.norm);markCustom()});
+function applyGain(b,p){
+  if(!p.gain&&!p.norm)return b;
+  var g=Math.pow(10,(p.gain||0)/20),ch=b.numberOfChannels,len=b.length;
+  var peak=0;
+  if(p.norm){
+    for(var c=0;c<ch;c++){var s=b.getChannelData(c);for(var i=0;i<len;i++){var v=Math.abs(s[i]*g);if(v>peak)peak=v}}
+  }
+  var scale=p.norm&&peak>0?0.891/peak:1;
+  var out=AC.createBuffer(ch,len,b.sampleRate);
+  for(var c2=0;c2<ch;c2++){
+    var si=b.getChannelData(c2),so=out.getChannelData(c2);
+    for(var j=0;j<len;j++){var y=si[j]*g*scale;so[j]=y>1?1:(y<-1?-1:y)}
+  }
+  return out;
+}
+async function runBatchExport(){
+  if(!buf){say("Open an audio file first.","err");return}
+  var ids=Array.prototype.slice.call(document.querySelectorAll("#batchChips input:checked")).map(function(x){return x.value});
+  if(!ids.length){say("Select at least one version below first.","err");return}
+  say("Rendering "+ids.length+" versions ...");
+  var man=["Songbench batch export","Source: "+(fileName||"(local file)"),"Versions: "+ids.length,""];
+  for(var i=0;i<ids.length;i++){
+    var p=PRESETS.filter(function(x){return x.id===ids[i]})[0];
+    if(!p)continue;
+    try{
+      var b=await renderFinal(false,p);
+      var nm=baseName()+"_"+p.id+".wav";
+      download(wavBlob(b),nm);
+      man.push("- "+p.id+" | "+p.speed+"x | "+(p.follow?"pitch follows speed":(p.semi>0?"+":"")+p.semi+" st pitch locked")+" | reverb "+Math.round(p.rev*100)+"% | "+nm);
+      say("Rendered "+(i+1)+" / "+ids.length+" ...");
+    }catch(e){man.push("- "+p.id+" FAILED: "+e.message)}
+  }
+  man.push("","All rendering happened locally. No audio was uploaded.","Your browser may ask permission to download multiple files.");
+  download(new Blob([man.join("\n")],{type:"text/plain;charset=utf-8"}),baseName()+"_batch_manifest.txt");
+  outEl.textContent=man.join("\n");
+  say("Batch complete: "+ids.length+" versions.","ok");
+}
+g("expBatch").addEventListener("click",function(){requirePro(runBatchExport,"batch")});
+function applyPageConfig(){
+  var c=window.PAGE_CONFIG||{};
+  var l=(c.lang||"en").split("-")[0];
+  if(I18N[l]){g("lang").value=l;setLang(l,true)}
+  if(c.title)document.title=c.title;
+  if(c.desc){var m=document.querySelector('meta[name="description"]');if(m)m.setAttribute("content",c.desc)}
+  if(c.h1){var h=document.querySelector('h1[data-i18n="h1"]');if(h)h.textContent=c.h1}
+  if(c.sub){var s=document.querySelector(".sub");if(s)s.textContent=c.sub}
+  document.documentElement.lang=c.lang||"en";
+  if(c.preset){var p=PRESETS.filter(function(x){return x.id===c.preset})[0];if(p)applyParams(p,p.id)}
+  if(c.related&&c.related.length){
+    var d=document.createElement("div");d.className="pager";
+    c.related.forEach(function(r){var a=document.createElement("a");a.href=r.u;a.textContent=r.t;d.appendChild(a)});
+    var host=document.getElementById("tool");if(host)host.appendChild(d);
+  }
+}
+function syncPFromUI(){P.speed=speed;P.semi=semi;P.cancel=cancelCenter;P.rev=parseInt(g("rev").value,10)/100;P.bass=parseInt(g("bass").value,10);P.gain=parseInt(g("gain").value,10);P.norm=g("normBtn").classList.contains("on")}
+window.addEventListener("resize",drawWave);
+/* ------------------------------------------------------------------
+   Paid actions. Buying Pro AND downloading the Pro batch versions both
+   require a verified Google sign-in, so every order has a real owner.
+------------------------------------------------------------------ */
+var CHECKOUT_BUSY=false;
+function resetBuyButton(text){
+  var btn=document.getElementById("buyPro"),msg=document.getElementById("buyMsg");
+  if(btn){btn.disabled=false;btn.textContent="Get Songbench Pro - $3.99"}
+  if(msg)msg.textContent=text||"";
+}
+async function openCheckout(){
+  if(CHECKOUT_BUSY)return;
+  CHECKOUT_BUSY=true;
+  var btn=document.getElementById("buyPro"),msg=document.getElementById("buyMsg");
+  if(btn){btn.disabled=true;btn.textContent="Opening secure checkout..."}
+  if(msg)msg.textContent="";
+  try{
+    var r=await fetch("/api/checkout",{
+      method:"POST",credentials:"same-origin",
+      headers:{"Content-Type":"application/json"},body:"{}"
+    });
+    var j=await r.json();
+    if(r.status===401&&j.error==="sign_in_required"){
+      CHECKOUT_BUSY=false;
+      setAccount(null);
+      resetBuyButton("Please sign in with Google first so the order can be tied to your email.");
+      requireGoogle(openCheckout,"buy");
+      return;
+    }
+    if(!r.ok||!j.url)throw new Error(j.error||"checkout_failed");
+    // Remember our order reference locally so the thank-you page can verify
+    // this exact purchase even if the buyer edits the checkout email.
+    savePendingRef(j.ref);
+    window.location.href=j.url;
+  }catch(e){
+    CHECKOUT_BUSY=false;
+    resetBuyButton("Checkout is unavailable right now. Please try again in a moment.");
+  }
+}
+(function(){
+  var btn=document.getElementById("buyPro");
+  if(btn)btn.addEventListener("click",function(){requireGoogle(openCheckout,"buy")});
+})();
+/* ------------------------------------------------------------------
+   Google sign-in - deliberately lazy.
+   Nothing here runs for free/trial usage: no Google script is loaded,
+   no cookie is written and no auth request is made until a visitor
+   actually starts a PAID action (buying Pro or a Pro batch download).
+------------------------------------------------------------------ */
+var GOOGLE_CLIENT_ID="1001028322938-jebcce8lq1u8mu21i12t20ppvqht24jj.apps.googleusercontent.com";
+var AUTH={user:null,pending:null,busy:false,reason:"buy",watch:null},gisReady=false;
+var GATE_COPY={
+  buy:{t:"Sign in before you pay",d:"Google sign-in is required before checkout so the $3.99 order and your Pro licence can be tied to a real email address. Free tools and preview exports never need an account, and your audio never leaves the device."},
+  pro:{t:"Sign in to check your Pro licence",d:"Pro features are unlocked after we confirm a completed order for your Google account. Sign in with the account you used to buy Pro - or buy it now. Free tools and the 60-second preview never need an account."},
+  download:{t:"Sign in to use Pro features",d:"Google sign-in is required so we can verify the Pro order tied to your email address. Free preview exports, practice sheets and share links never need an account. Your audio still never leaves the device."}
+};
+function hasSignFlag(){return /(?:^|;\s*)sb_signed=1(?:;|$)/.test(document.cookie)}
+function setAccount(u){
+  AUTH.user=u||null;
+  var acct=g("acct"),who=g("acctWho");
+  if(acct)acct.hidden=!AUTH.user;
+  if(who)who.textContent=AUTH.user?(AUTH.user.email||"Signed in"):"";
+}
+function gateMsg(t){var el=g("gateMsg");if(el)el.textContent=t||""}
+function showGate(show,reason){
+  var el=g("gate");if(!el)return;
+  el.hidden=!show;
+  document.body.style.overflow=show?"hidden":"";
+  if(!show&&AUTH.watch){clearTimeout(AUTH.watch);AUTH.watch=null}
+  if(show){
+    gateMsg("");
+    var c=GATE_COPY[reason||AUTH.reason]||GATE_COPY.buy;
+    var t=g("gateTitle"),d=g("gateDesc");
+    if(t)t.textContent=c.t;
+    if(d)d.textContent=c.d;
+    try{el.querySelector(".gatecard").focus()}catch(e){}
+  }
+}
+async function readSession(){
+  try{
+    var ctl=new AbortController(),tmr=setTimeout(function(){ctl.abort()},6000);
+    var r=await fetch("/api/auth/session",{method:"GET",credentials:"same-origin",cache:"no-store",signal:ctl.signal});
+    clearTimeout(tmr);
+    var j=await r.json();
+    if(j&&j.signedIn){setAccount({email:j.email,name:j.name,sub:j.sub});return true}
+  }catch(e){}
+  setAccount(null);return false;
+}
+function loadGIS(cb){
+  if(window.google&&window.google.accounts&&window.google.accounts.id){cb();return}
+  var old=document.getElementById("gisClient");
+  if(old){
+    if(old.getAttribute("data-loaded")==="1"){cb();return}
+    old.addEventListener("load",cb);
+    old.addEventListener("error",function(){
+      if(old.parentNode)old.parentNode.removeChild(old);
+      gateMsg("Google sign-in could not load. Check your connection and try again.");
+    });
+    return;
+  }
+  var s=document.createElement("script");
+  s.id="gisClient";s.src="https://accounts.google.com/gsi/client";s.async=true;
+  s.onload=function(){s.setAttribute("data-loaded","1");cb()};
+  s.onerror=function(){
+    if(s.parentNode)s.parentNode.removeChild(s);
+    gateMsg("Google sign-in could not load. Check your connection and try again.");
+  };
+  document.head.appendChild(s);
+}
+function onGoogleCredential(resp){
+  if(!resp||!resp.credential){gateMsg("Google returned no credential. Please try again.");return}
+  gateMsg("Verifying your Google account ...");
+  fetch("/api/auth/google",{
+    method:"POST",credentials:"same-origin",
+    headers:{"Content-Type":"application/json"},
+    body:JSON.stringify({credential:resp.credential})
+  }).then(function(r){return r.json().then(function(j){return {ok:r.ok,j:j}})})
+    .then(function(x){
+      if(!x.ok||!x.j.ok){gateMsg("Sign-in could not be verified. Please try again.");return}
+      setAccount({email:x.j.email,name:x.j.name,sub:x.j.sub});
+      showGate(false);gateMsg("");
+      var fn=AUTH.pending;AUTH.pending=null;
+      if(fn)fn();
+    })
+    .catch(function(){gateMsg("Network error during sign-in. Please try again.")});
+}
+function initGIS(){
+  if(gisReady)return;
+  if(!(window.google&&window.google.accounts&&window.google.accounts.id))return;
+  gisReady=true;
+  try{
+    // Button flow only: One Tap is unreliable on browsers that moved to FedCM
+    // and can silently cover a modal. A rendered button always returns a token.
+    google.accounts.id.initialize({
+      client_id:GOOGLE_CLIENT_ID,callback:onGoogleCredential,
+      ux_mode:"popup",cancel_on_tap_outside:false
+    });
+    var host=g("googleBtn");
+    if(host&&!host.hasChildNodes()){
+      google.accounts.id.renderButton(host,{theme:"outline",size:"large",text:"signin_with",shape:"rectangular",width:240});
+    }
+  }catch(e){
+    gisReady=false;
+    gateMsg("Google sign-in could not start in this browser. Please try Chrome or Edge.");
+    console.error("Songbench: GIS initialize failed",e);
+    return;
+  }
+}
+async function requireGoogle(action,reason){
+  AUTH.reason=reason||"buy";
+  if(AUTH.user){action();return}
+  if(AUTH.busy)return;
+  AUTH.busy=true;AUTH.pending=action;
+  // New visitors have no sign flag: show the dialog immediately, with no
+  // network round trip that could make the button look unresponsive.
+  var ok=hasSignFlag()?await readSession():false;
+  AUTH.busy=false;
+  if(ok){AUTH.pending=null;action();return}
+  showGate(true,AUTH.reason);
+  loadGIS(initGIS);
+  // Watchdog covering both failure modes: the GIS script never arriving
+  // (network / accounts.google.com blocked) and Google refusing to render
+  // the button (origin not authorised or OAuth app still in Testing).
+  if(AUTH.watch)clearTimeout(AUTH.watch);
+  AUTH.watch=setTimeout(function(){
+    var host=g("googleBtn"),wrap=g("gate");
+    if(!wrap||wrap.hidden||!host||host.hasChildNodes())return;
+    var ready=window.google&&window.google.accounts&&window.google.accounts.id;
+    var msg=ready
+      ? "Google sign-in is blocked for this site. Check the site's Google sign-in setup."
+      : "Google sign-in could not load. Make sure accounts.google.com is reachable, then try again.";
+    gateMsg(msg);
+    console.error("Songbench: GIS not ready.",msg,"origin:",location.origin);
+  },8000);
+}
+/* ------------------------------------------------------------------
+   Pro entitlement. A paid feature is released only after the server has
+   confirmed a real, completed, non-refunded Waffo order belonging to the
+   signed-in Google account. The signed cookie is a one-day cache, not a
+   licence database: /api/entitlement re-checks the order at least daily,
+   so a refund revokes Pro automatically. Everything below is deliberately
+   lazy - a free visitor makes no auth and no entitlement request at all.
+------------------------------------------------------------------ */
+var PENDING_KEY="songbench.pending.v1";
+var FREE_ANALYZE_KEY="songbench.freeAnalyze.v1";
+var FREE_EXPORT_SECONDS=60;
+var PRO={active:false,checked:false,email:null,orderId:null,reason:null,busy:false,pending:null,feature:"analyze"};
+var PRO_INFLIGHT=null;
+var PRO_COPY={
+  analyze:{t:"Unlimited automatic detection is Pro",d:"You have used the free one-time tempo and key analysis. Pro unlocks unlimited detection, the beat grid and suggested sections - one $3.99 payment, no subscription."},
+  library:{t:"Save more than one practice setup",d:"The free tier keeps one setup in this browser. Pro unlocks unlimited named setups, sections, printable homework sheets and JSON backup for other devices."},
+  print:{t:"Printable homework sheets are Pro",d:"Pro generates a printable practice sheet with the student label, loop points, notes and named sections, ready for a lesson."},
+  batch:{t:"Batch export and ZIP packs are Pro",d:"Pro renders every selected version, speed-ladder step or a whole queue of songs into one ZIP with a manifest and practice sheet."},
+  trainer:{t:"Speed Trainer is Pro",d:"Pro builds graded tempo versions automatically - the single most useful thing for weekly practice prep."},
+  export:{t:"Full-length export is Pro",d:"The free preview gives the first 60 seconds. Pro exports the whole song, unlimited times, at full length."}
+};
+function readPendingRef(){try{return localStorage.getItem(PENDING_KEY)||""}catch(e){return ""}}
+function savePendingRef(ref){try{if(ref)localStorage.setItem(PENDING_KEY,ref)}catch(e){}}
+function upMsg(t){var el=g("upMsg");if(el)el.textContent=t||""}
+function showUpgrade(show,feature){
+  var el=g("upgrade");if(!el)return;
+  el.hidden=!show;
+  document.body.style.overflow=show?"hidden":"";
+  if(show){
+    var c=PRO_COPY[feature]||PRO_COPY.analyze;
+    var t=g("upTitle"),d=g("upDesc");
+    if(t)t.textContent=c.t;
+    if(d)d.textContent=c.d;
+    upMsg("");
+    try{el.querySelector(".gatecard").focus()}catch(e){}
+  }
+}
+function setProUI(){
+  var badge=g("proBadge");if(badge)badge.hidden=!PRO.active;
+  var buy=g("buyPro"),msg=g("buyMsg"),restore=g("restorePro");
+  if(PRO.active){
+    if(buy){buy.disabled=true;buy.textContent="Songbench Pro is active"}
+    if(msg)msg.textContent="Pro is active on this device. Sign in with the same Google account to restore it elsewhere.";
+    if(restore)restore.hidden=true;
+  }else{
+    if(buy){buy.disabled=false;buy.textContent="Get Songbench Pro - $3.99"}
+    if(msg)msg.textContent="Google sign-in is required first. Secure one-time payment by Waffo, no subscription.";
+    if(restore)restore.hidden=false;
+  }
+}
+async function loadEntitlement(opts){
+  if(PRO_INFLIGHT)return PRO_INFLIGHT;
+  PRO_INFLIGHT=(async function(){
+    try{
+      var qs=[];
+      if(opts&&opts.refresh)qs.push("refresh=1");
+      var ref=(opts&&opts.ref)||readPendingRef();
+      if(ref)qs.push("ref="+encodeURIComponent(ref));
+      var ctl=new AbortController(),tmr=setTimeout(function(){ctl.abort()},12000);
+      var r=await fetch("/api/entitlement"+(qs.length?"?"+qs.join("&"):""),
+        {method:"GET",credentials:"same-origin",cache:"no-store",signal:ctl.signal});
+      clearTimeout(tmr);
+      var j=await r.json();
+      PRO.checked=true;
+      PRO.active=!!(j&&j.pro);
+      PRO.email=(j&&j.email)||null;
+      PRO.orderId=(j&&j.orderId)||null;
+      PRO.reason=(j&&j.reason)||(r.status>=500?"verification_unavailable":null);
+      setProUI();
+      return PRO.active;
+    }catch(e){
+      PRO.reason="verification_unavailable";
+      return PRO.active;
+    }
+  })();
+  try{return await PRO_INFLIGHT}finally{PRO_INFLIGHT=null}
+}
+async function doRestore(target){
+  var set=function(t){var el=g(target||"upMsg");if(el)el.textContent=t};
+  if(!AUTH.user){
+    set("Sign in with the Google account you used to buy Pro ...");
+    requireGoogle(function(){doRestore(target)},"pro");
+    return;
+  }
+  set("Checking your Waffo order ...");
+  await loadEntitlement({refresh:true});
+  if(PRO.active){set("Pro is active. You can close this window and keep working.");return}
+  set(PRO.reason==="verification_unavailable"
+    ? "We could not reach the payment provider just now. Please try again in a minute."
+    : PRO.reason==="no_purchase"
+      ? "No completed Pro order was found for this Google account. If you checked out with a different email, contact us and we will sort it out."
+      : "Could not verify the purchase. Please try again.");
+}
+async function afterProSignIn(){
+  await loadEntitlement({refresh:true});
+  if(PRO.active&&PRO.pending){var fn=PRO.pending;PRO.pending=null;fn();return}
+  showUpgrade(true,PRO.feature);
+}
+async function requirePro(action,feature){
+  if(PRO.active){action();return}
+  PRO.feature=feature||"analyze";
+  PRO.pending=action;
+  if(!AUTH.user){requireGoogle(afterProSignIn,"pro");return}
+  var ok=await loadEntitlement({refresh:true});
+  if(ok){PRO.pending=null;action();return}
+  showUpgrade(true,PRO.feature);
+}
+(function bindAccountUI(){
+  // Only a returning signed-in visitor triggers a session lookup, and only
+  // then do we ask the server whether that account owns a Pro order. A free
+  // visitor makes zero auth and zero entitlement requests on page load.
+  if(hasSignFlag())readSession().then(function(ok){if(ok)loadEntitlement()});
+  var out=g("signOut");
+  if(out)out.addEventListener("click",function(){
+    fetch("/api/auth/logout",{method:"POST",credentials:"same-origin"}).catch(function(){});
+    setAccount(null);showGate(false);AUTH.pending=null;
+    PRO.active=false;PRO.checked=false;PRO.pending=null;setProUI();
+  });
+  function closeGate(){showGate(false);AUTH.pending=null;gateMsg("")}
+  function closeUpgrade(){showUpgrade(false);PRO.pending=null}
+  var cancel=g("gateCancel");
+  if(cancel)cancel.addEventListener("click",closeGate);
+  var wrap=g("gate");
+  if(wrap)wrap.addEventListener("click",function(e){if(e.target===wrap)closeGate()});
+  var upWrap=g("upgrade");
+  if(upWrap)upWrap.addEventListener("click",function(e){if(e.target===upWrap)closeUpgrade()});
+  var upCancel=g("upCancel");
+  if(upCancel)upCancel.addEventListener("click",closeUpgrade);
+  var upBuy=g("upBuy");
+  if(upBuy)upBuy.addEventListener("click",function(){showUpgrade(false);requireGoogle(openCheckout,"buy")});
+  var upRestore=g("upRestore");
+  if(upRestore)upRestore.addEventListener("click",function(){doRestore("upMsg")});
+  var restore=g("restorePro");
+  if(restore)restore.addEventListener("click",function(){doRestore("buyMsg")});
+  document.addEventListener("keydown",function(e){
+    if(e.key!=="Escape")return;
+    if(wrap&&!wrap.hidden)closeGate();
+    if(upWrap&&!upWrap.hidden)closeUpgrade();
+  });
+})();
+
+/* ==================================================================
+   Practice Library / Automatic tempo + key / Speed ladder + ZIP packs
+   All three run entirely in the browser. No upload, no server call,
+   no audio file is ever persisted - only small JSON practice setups.
+   ================================================================== */
+var LIB_I18N={
+  en:{
+    anH:"Automatic tempo & key",anEst:"estimate",anSub:"Key and tempo are analysed in your browser after you open a file. Results are estimates that you can always edit by hand.",
+    anTempo:"Tempo",anKey:"Estimated key",anGrid:"Beat grid",anGridOff:"Grid: off",anGridOn:"Grid: on",anSections:"Suggested 8-bar sections",anRun:"Analyse this file",
+    libH:"Practice library",libLocal:"saved on this device",libSub:"Save a key-finding setup - speed, key, loop, named sections, student and notes - and reopen it next week. Nothing is uploaded. Audio files are not stored; reopen the same file to continue.",
+    libName:"Setup name",libStudent:"Student / class",libSave:"Save setup",libMarks:"Named sections",libMarkName:"Section name",libAddMark:"Save current A-B as named section",
+    libExport:"Export backup (.json)",libImport:"Import backup",libPrint:"Print homework sheet",libClear:"Clear all",libWarn:"Stored in this browser only. Clearing site data or using private mode removes it - export a backup to keep it or move it to another device. Key detection is never uploaded.",
+    libEmpty:"No saved setups yet. Set your speed, key and loop, give it a name, then press Save setup.",libOpen:"Open",libSheet:"Sheet",libDel:"Delete",
+    libSaved:"Setup saved on this device.",libRestored:"Setup restored. Reopen the same audio file to continue.",libDeleted:"Setup deleted.",libCleared:"Library cleared.",
+    libConfirmDelete:"Delete this saved setup?",libConfirmClear:"Delete ALL saved setups on this device? Export a backup first if you want to keep them.",
+    libExported:"Backup exported.",libImported:"setups imported.",libBadFile:"That file is not a Songbench backup.",libNoLoop:"Drag on the waveform to mark an A-B section first.",
+    libMarkAdded:"Section added to this setup.",libMatchText:"saved setup(s) for this file.",libRestore:"Restore latest",
+    trH:"Speed ladder & practice packs",trZip:"ZIP, made in your browser",trSub:"Build a graded set of practice versions from one file, or apply the current settings to a whole set of songs. One ZIP instead of a wall of download prompts.",
+    trStart:"Start speed %",trStep:"Step %",trLevels:"Steps",trBuild:"Build speed ladder ZIP",trQueue:"Multiple songs - same settings",trBatch:"Build batch ZIP",
+    trNeedFile:"Open an audio file first.",trNoQueue:"Choose one or more audio files first.",trBuilding:"Rendering",trDone:"Ready:",trFail:"Could not build the pack. Try a shorter file or fewer steps.",trVersions:"files in one ZIP."
+  },
+  es:{anH:"Tempo y tono automaticos",anEst:"estimado",anTempo:"Tempo",anKey:"Tono estimado",anGrid:"Cuadricula",anGridOff:"Cuadricula: no",anGridOn:"Cuadricula: si",anRun:"Analizar archivo",
+    libH:"Biblioteca de practica",libLocal:"guardado en este dispositivo",libName:"Nombre",libStudent:"Alumno / clase",libSave:"Guardar",libMarks:"Secciones",libMarkName:"Nombre de seccion",libAddMark:"Guardar A-B como seccion",
+    libExport:"Exportar copia",libImport:"Importar copia",libPrint:"Imprimir ficha",libClear:"Borrar todo",libOpen:"Abrir",libSheet:"Ficha",libDel:"Borrar",libEmpty:"Aun no hay practicas guardadas.",
+    trH:"Escalera de velocidad y packs",trZip:"ZIP local",trBuild:"Crear ZIP de velocidades",trBatch:"Crear ZIP por lote",trDone:"Listo:",trFail:"No se pudo crear el paquete."},
+  pt:{anH:"Tempo e tom automaticos",anEst:"estimativa",anTempo:"Tempo",anKey:"Tom estimado",anGrid:"Grade",anGridOff:"Grade: nao",anGridOn:"Grade: sim",anRun:"Analisar arquivo",
+    libH:"Biblioteca de pratica",libLocal:"salvo neste aparelho",libName:"Nome",libStudent:"Aluno / turma",libSave:"Salvar",libMarks:"Seccoes",libMarkName:"Nome da seccao",libAddMark:"Salvar A-B como seccao",
+    libExport:"Exportar copia",libImport:"Importar copia",libPrint:"Imprimir ficha",libClear:"Apagar tudo",libOpen:"Abrir",libSheet:"Ficha",libDel:"Apagar",libEmpty:"Nenhuma pratica salva ainda.",
+    trH:"Escada de velocidade e pacotes",trZip:"ZIP local",trBuild:"Criar ZIP de velocidades",trBatch:"Criar ZIP em lote",trDone:"Pronto:",trFail:"Nao foi possivel criar o pacote."},
+  id:{anH:"Tempo & kunci otomatis",anEst:"perkiraan",anTempo:"Tempo",anKey:"Kunci perkiraan",anGrid:"Grid ketuk",anGridOff:"Grid: mati",anGridOn:"Grid: aktif",anRun:"Analisis berkas",
+    libH:"Pustaka latihan",libLocal:"tersimpan di perangkat ini",libName:"Nama",libStudent:"Murid / kelas",libSave:"Simpan",libMarks:"Bagian",libMarkName:"Nama bagian",libAddMark:"Simpan A-B sebagai bagian",
+    libExport:"Ekspor cadangan",libImport:"Impor cadangan",libPrint:"Cetak lembar tugas",libClear:"Hapus semua",libOpen:"Buka",libSheet:"Lembar",libDel:"Hapus",libEmpty:"Belum ada latihan tersimpan.",
+    trH:"Tangga kecepatan & paket",trZip:"ZIP lokal",trBuild:"Buat ZIP kecepatan",trBatch:"Buat ZIP batch",trDone:"Siap:",trFail:"Gagal membuat paket."},
+  ja:{anH:"テンポ・キー自動解析",anEst:"推定値",anTempo:"テンポ",anKey:"推定キー",anGrid:"ビートグリッド",anGridOff:"グリッド: オフ",anGridOn:"グリッド: オン",anRun:"解析する",
+    libH:"練習ライブラリ",libLocal:"この端末に保存",libName:"名前",libStudent:"生徒 / クラス",libSave:"保存",libMarks:"セクション",libMarkName:"セクション名",libAddMark:"A-B をセクションとして保存",
+    libExport:"バックアップ書き出し",libImport:"バックアップ読込",libPrint:"練習シート印刷",libClear:"すべて削除",libOpen:"開く",libSheet:"シート",libDel:"削除",libEmpty:"保存済みの練習はありません。",
+    trH:"スピード練習パック",trZip:"ブラウザ内 ZIP",trBuild:"速度別 ZIP 作成",trBatch:"一括 ZIP 作成",trDone:"完了:",trFail:"パックを作成できませんでした。"},
+  ru:{anH:"Автоопределение темпа и тональности",anEst:"оценка",anTempo:"Темп",anKey:"Тональность",anGrid:"Сетка долей",anGridOff:"Сетка: выкл",anGridOn:"Сетка: вкл",anRun:"Анализировать",
+    libH:"Библиотека упражнений",libLocal:"сохранено на этом устройстве",libName:"Название",libStudent:"Ученик / класс",libSave:"Сохранить",libMarks:"Фрагменты",libMarkName:"Название фрагмента",libAddMark:"Сохранить A-B как фрагмент",
+    libExport:"Экспорт копии",libImport:"Импорт копии",libPrint:"Печать листа",libClear:"Удалить всё",libOpen:"Открыть",libSheet:"Лист",libDel:"Удалить",libEmpty:"Сохранённых упражнений пока нет.",
+    trH:"Лестница темпа и пакеты",trZip:"ZIP в браузере",trBuild:"Создать ZIP темпов",trBatch:"Создать пакетный ZIP",trDone:"Готово:",trFail:"Не удалось создать пакет."}
+};
+function libT(k){
+  if(!LIB_I18N||!LIB_I18N.en)return k;
+  var l=(g("lang")&&g("lang").value)||"en";
+  return (LIB_I18N[l]||LIB_I18N.en)[k]||LIB_I18N.en[k]||k;
+}
+function applyLibI18n(){
+  if(!LIB_I18N||!LIB_I18N.en)return;
+  document.querySelectorAll("[data-lib]").forEach(function(el){var v=libT(el.getAttribute("data-lib"));if(v)el.textContent=v});
+  var gb=g("gridBtn");if(gb)gb.textContent=gridOn?libT("anGridOn"):libT("anGridOff");
+}
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function num(v,d){var n=Number(v);return isFinite(n)?n:d}
+
+/* ---------- 1. Automatic tempo / key / beat grid ------------------ */
+var gridOn=false,detectedKey="",detectedBpm=0,marksList=[],fileSig="",queueFiles=[];
+function snapToBeat(t){if(!bpm||!playBuf)return t;var beat=60/bpm;return Math.max(0,Math.min(playBuf.duration,Math.round(t/beat)*beat))}
+function fft(re,im){
+  var n=re.length,i,j,k,len,ang,wr,wi,cr,ci,ur,ui,vr,vi,ncr,tr,ti,bit;
+  for(i=1,j=0;i<n;i++){bit=n>>1;for(;j&bit;bit>>=1)j^=bit;j^=bit;if(i<j){tr=re[i];re[i]=re[j];re[j]=tr;ti=im[i];im[i]=im[j];im[j]=ti}}
+  for(len=2;len<=n;len<<=1){
+    ang=-2*Math.PI/len;wr=Math.cos(ang);wi=Math.sin(ang);
+    for(i=0;i<n;i+=len){cr=1;ci=0;
+      for(k=0;k<len/2;k++){
+        ur=re[i+k];ui=im[i+k];
+        vr=re[i+k+len/2]*cr-im[i+k+len/2]*ci;
+        vi=re[i+k+len/2]*ci+im[i+k+len/2]*cr;
+        re[i+k]=ur+vr;im[i+k]=ui+vi;
+        re[i+k+len/2]=ur-vr;im[i+k+len/2]=ui-vi;
+        ncr=cr*wr-ci*wi;ci=cr*wi+ci*wr;cr=ncr;
+      }
+    }
+  }
+}
+function estimateBPM(buffer){
+  var ch=buffer.getChannelData(0),sr=buffer.sampleRate,win=1024,hop=1024;
+  var n=Math.floor((ch.length-win)/hop);
+  if(n<64)return 0;
+  var stride=Math.max(1,Math.floor(n/6000)),frames=Math.ceil(n/stride),env=new Float32Array(frames),i,j,s,st,k;
+  for(i=0,k=0;i<n;i+=stride,k++){
+    s=0;st=i*hop;
+    for(j=0;j<win;j+=2){var v=ch[st+j]||0;s+=v*v}
+    env[k]=Math.sqrt(s/(win/2));
+  }
+  var on=new Float32Array(frames),mean=0;
+  for(i=1;i<frames;i++){var d=env[i]-env[i-1];on[i]=d>0?d:0}
+  for(i=0;i<frames;i++)mean+=on[i];mean/=frames;
+  for(i=0;i<frames;i++)on[i]-=mean;
+  var fps=sr/(hop*stride),minLag=Math.max(2,Math.round(fps*60/220)),maxLag=Math.min(frames-2,Math.round(fps*60/50));
+  var best=0,bestScore=-1;
+  for(var lag=minLag;lag<=maxLag;lag++){
+    var sc=0;for(i=0;i+lag<frames;i++)sc+=on[i]*on[i+lag];
+    sc/=(frames-lag);
+    if(sc>bestScore){bestScore=sc;best=lag}
+  }
+  if(best<=0)return 0;
+  var v=60*fps/best;
+  while(v<70)v*=2;while(v>180)v/=2;
+  return Math.round(v);
+}
+function estimateKey(buffer){
+  var ch=buffer.getChannelData(0),sr=buffer.sampleRate,N=4096,i,k;
+  var dur=Math.min(buffer.duration,30),start=Math.floor(Math.max(0,(buffer.duration-dur)/2)*sr);
+  var frames=48,hop=Math.max(N,Math.floor(dur*sr/frames));
+  var chroma=new Float64Array(12),win=new Float64Array(N);
+  for(i=0;i<N;i++)win[i]=0.5-0.5*Math.cos(2*Math.PI*i/(N-1));
+  var used=0;
+  for(var f=0;f<frames;f++){
+    var off=start+f*hop;if(off+N>=ch.length)break;
+    var re=new Float64Array(N),im=new Float64Array(N);
+    for(i=0;i<N;i++)re[i]=ch[off+i]*win[i];
+    fft(re,im);used++;
+    for(k=1;k<N/2;k++){
+      var freq=k*sr/N;if(freq<80||freq>2000)continue;
+      var midi=69+12*Math.log(freq/440)/Math.LN2;
+      var pc=((Math.round(midi)%12)+12)%12;
+      chroma[pc]+=re[k]*re[k]+im[k]*im[k];
+    }
+  }
+  if(!used)return "";
+  var sum=0;for(i=0;i<12;i++)sum+=chroma[i];if(sum<=0)return "";
+  for(i=0;i<12;i++)chroma[i]/=sum;
+  var major=[6.35,2.23,3.48,2.33,4.38,4.09,2.52,5.19,2.39,3.66,2.29,2.88];
+  var minor=[6.33,2.68,3.52,5.38,2.60,3.53,2.54,4.75,3.98,2.69,3.34,3.17];
+  var names=["C","C#","D","D#","E","F","F#","G","G#","A","A#","B"],bestT=0,bestMaj=true,best=-1;
+  for(var t=0;t<12;t++){
+    for(var m=0;m<2;m++){
+      var prof=m?minor:major,a=0;
+      for(i=0;i<12;i++)a+=chroma[i]*prof[(i-t+12)%12];
+      if(a>best){best=a;bestT=t;bestMaj=(m===0)}
+    }
+  }
+  return names[bestT]+" "+(bestMaj?"major":"minor");
+}
+function buildSections(b){
+  var box=g("sectionChips");if(!box)return;box.innerHTML="";
+  if(!bpm||!b||b.duration<16){box.innerHTML='<span class="mut">-</span>';return}
+  var seg=8*4*60/bpm,n=Math.min(8,Math.floor(b.duration/seg));
+  if(n<2){box.innerHTML='<span class="mut">-</span>';return}
+  for(var i=0;i<n;i++){
+    (function(i){
+      var a=i*seg,z=Math.min(b.duration,(i+1)*seg);
+      var el=document.createElement("span");el.className="markchip";
+      el.textContent="Section "+(i+1)+"  "+fmt(a)+"-"+fmt(z);
+      el.addEventListener("click",function(){loopA=a;loopB=z;updateLoopLabel();drawWave();say("Section "+(i+1)+" selected.","ok")});
+      box.appendChild(el);
+    })(i);
+  }
+}
+function analyzeBuffer(b){
+  if(!b)return;
+  var t0=performance.now(),bp=0,ky="";
+  try{bp=estimateBPM(b)}catch(e){}
+  try{ky=estimateKey(b)}catch(e){}
+  detectedBpm=bp;detectedKey=ky;
+  if(bp){bpm=bp;g("bpmV").textContent=bp+" BPM";g("anBpm").textContent=bp+" BPM"}
+  if(ky){g("anKey").textContent=ky;if(!g("keyName").value)g("keyName").value=ky}
+  g("anMsg").textContent="Estimated in "+Math.round(performance.now()-t0)+" ms - check by ear before relying on it.";
+  buildSections(b);drawWave();
+}
+function onAudioLoaded(b,f){
+  fileSig=(f.name||"")+"|"+f.size;
+  var lib=libRead(),matches=lib.items.filter(function(x){return x.sig===fileSig}),el=g("libMatch");
+  if(!el)return;
+  el.innerHTML="";
+  if(matches.length){
+    el.appendChild(document.createTextNode(matches.length+" "+libT("libMatchText")+" "));
+    var btn=document.createElement("button");btn.type="button";btn.textContent=libT("libRestore");
+    btn.addEventListener("click",function(){applySetup(matches[0])});
+    el.appendChild(btn);
+  }
+  setTimeout(function(){analyzeBuffer(b)},300);
+}
+g("analyzeBtn").addEventListener("click",function(){
+  if(!buf){say(libT("trNeedFile"),"err");return}
+  if(PRO.active){analyzeBuffer(buf);return}
+  var n=0;try{n=Number(localStorage.getItem(FREE_ANALYZE_KEY)||0)}catch(e){}
+  if(n<1){
+    try{localStorage.setItem(FREE_ANALYZE_KEY,"1")}catch(e){}
+    analyzeBuffer(buf);
+    say("Free preview: your one automatic analysis is used. Pro unlocks unlimited detection and the beat grid.","ok");
+    return;
+  }
+  requirePro(function(){analyzeBuffer(buf)},"analyze");
+});
+g("gridBtn").addEventListener("click",function(){
+  gridOn=!gridOn;this.textContent=gridOn?libT("anGridOn"):libT("anGridOff");
+  this.classList.toggle("on",gridOn);drawWave();
+});
+
+/* ---------- 2. Practice library (localStorage) -------------------- */
+var LIB_KEY="songbench.library.v1";
+function libRead(){
+  try{var o=JSON.parse(localStorage.getItem(LIB_KEY)||"{}");if(o&&Array.isArray(o.items))return o}catch(e){}
+  return {version:1,items:[]};
+}
+function libWrite(o){
+  try{localStorage.setItem(LIB_KEY,JSON.stringify(o));return true}
+  catch(e){say("Could not save in this browser (storage full or private mode). Export a backup instead.","err");return false}
+}
+function captureSetup(title,student){
+  return {
+    id:"s"+Date.now().toString(36)+Math.random().toString(36).slice(2,6),
+    title:String(title||"").slice(0,80)||(baseName()+" - "+Math.round(speed*100)+"%"),
+    student:String(student||"").slice(0,60),file:fileName||"",sig:fileSig||"",duration:buf?buf.duration:0,
+    savedAt:Date.now(),speed:speed,semi:semi,bpm:bpm,keyName:g("keyName").value,note:g("note").value,
+    loopA:loopA,loopB:loopB,cancelCenter:cancelCenter,
+    fx:{speed:P.speed,semi:P.semi,follow:P.follow,cancel:P.cancel,rev:P.rev,sec:P.sec,bass:P.bass,pan:P.pan,gain:P.gain,norm:P.norm},
+    marks:marksList.map(function(m){return {id:m.id,label:m.label,a:m.a,b:m.b}})
+  };
+}
+function applySetup(s){
+  var fx=s.fx||{};
+  applyParams({speed:num(fx.speed,s.speed),semi:num(fx.semi,s.semi),follow:!!fx.follow,cancel:!!(fx.cancel||s.cancelCenter),
+    rev:num(fx.rev,0),sec:num(fx.sec,2.5),bass:num(fx.bass,0),pan:!!fx.pan,gain:num(fx.gain,0),norm:!!fx.norm},"custom");
+  loopA=num(s.loopA,-1);loopB=num(s.loopB,-1);updateLoopLabel();drawWave();
+  bpm=num(s.bpm,0);g("bpmV").textContent=bpm?bpm+" BPM":"- BPM";
+  g("keyName").value=s.keyName||"";g("note").value=s.note||"";
+  g("libTitle").value=s.title||"";g("libStudent").value=s.student||"";
+  marksList=(Array.isArray(s.marks)?s.marks:[]).map(function(m){return {id:m.id||("m"+Math.random().toString(36).slice(2)),label:String(m.label||"Section"),a:num(m.a,0),b:num(m.b,0)}});
+  renderMarks();drawWave();say(libT("libRestored"),"ok");
+}
+function renderMarks(){
+  var box=g("markChips");if(!box)return;box.innerHTML="";
+  if(!marksList.length){box.innerHTML='<span class="mut">-</span>';drawWave();return}
+  marksList.forEach(function(m){
+    var el=document.createElement("span");el.className="markchip";
+    el.appendChild(document.createTextNode(m.label+"  "+fmt(m.a)+"-"+fmt(m.b)));
+    el.addEventListener("click",function(){loopA=m.a;loopB=m.b;updateLoopLabel();drawWave();say("Loaded section: "+m.label,"ok")});
+    var x=document.createElement("span");x.className="x";x.textContent="x";
+    x.addEventListener("click",function(e){e.stopPropagation();marksList=marksList.filter(function(z){return z.id!==m.id});renderMarks()});
+    el.appendChild(x);box.appendChild(el);
+  });
+  drawWave();
+}
+function renderLib(){
+  var box=g("libList"),lib=libRead();if(!box)return;
+  box.innerHTML="";
+  if(!lib.items.length){box.innerHTML='<div class="libempty">'+esc(libT("libEmpty"))+'</div>';return}
+  lib.items.slice().sort(function(a,b){return (b.savedAt||0)-(a.savedAt||0)}).forEach(function(s){
+    var row=document.createElement("div");row.className="libitem";
+    var info=document.createElement("div");info.className="lt";
+    info.innerHTML='<strong>'+esc(s.title||"Untitled")+'</strong><span class="lm">'+esc([
+      s.student,s.file?("File: "+s.file):"",Math.round(num(s.speed,1)*100)+"% - "+(num(s.semi,0)>0?"+":"")+num(s.semi,0)+" st - "+(s.keyName||"-")
+    ].filter(Boolean).join(" | "))+'</span>';
+    row.appendChild(info);
+    [["libOpen","open"],["libSheet","sheet"],["libDel","del"]].forEach(function(pair){
+      var b=document.createElement("button");b.type="button";b.textContent=libT(pair[0]);
+      b.addEventListener("click",function(){
+        if(pair[1]==="open")applySetup(s);
+        else if(pair[1]==="sheet")requirePro(function(){printSheet(s)},"print");
+        else{
+          if(!window.confirm(libT("libConfirmDelete")))return;
+          var l=libRead();l.items=l.items.filter(function(x){return x.id!==s.id});libWrite(l);renderLib();say(libT("libDeleted"),"ok");
+        }
+      });
+      row.appendChild(b);
+    });
+    box.appendChild(row);
+  });
+}
+function printSheet(s){
+  s=s||captureSetup(g("libTitle").value.trim()||baseName(),g("libStudent").value.trim());
+  var rows=[
+    ["Song / file",s.file||"-"],["Student / class",s.student||"-"],["Setup",s.title||"-"],
+    ["Speed",Math.round(num(s.speed,1)*100)+"% (pitch preserved)"],
+    ["Transpose",(num(s.semi,0)>0?"+":"")+num(s.semi,0)+" semitones"],
+    ["Key",s.keyName||"-"],["Tempo",s.bpm?s.bpm+" BPM":"-"],
+    ["Main loop",(num(s.loopA,-1)>=0&&num(s.loopB,-1)>num(s.loopA,-1))?fmt(num(s.loopA,0))+" -> "+fmt(num(s.loopB,0)):"-"],
+    ["Lead vocal removed",s.cancelCenter?"Yes":"No"],["Notes",s.note||"-"]
+  ];
+  var html='<h1>Songbench practice sheet</h1><p>Prepared for '+esc(s.student||"student")+" - "+esc(new Date().toLocaleDateString())+'</p><table>';
+  rows.forEach(function(r){html+='<tr><td>'+esc(r[0])+'</td><td>'+esc(r[1])+'</td></tr>'});
+  html+='</table>';
+  var mk=Array.isArray(s.marks)?s.marks:[];
+  if(mk.length){
+    html+='<h2>Named sections</h2><table>';
+    mk.forEach(function(m){html+='<tr><td>'+esc(m.label)+'</td><td>'+esc(fmt(num(m.a,0))+" -> "+fmt(num(m.b,0)))+'</td></tr>'});
+    html+='</table>';
+  }
+  html+='<h2>How to use this sheet</h2><p>Open your own legally held copy of the audio in Songbench and load the saved setup, or set the values above by hand. This sheet contains practice settings only - no audio is included or transferred.</p>';
+  g("printSheet").innerHTML=html;
+  window.print();
+}
+g("libSave").addEventListener("click",function(){
+  var title=g("libTitle").value.trim(),student=g("libStudent").value.trim();
+  var doSave=function(){
+    var s=captureSetup(title,student),lib=libRead();
+    lib.items=lib.items.filter(function(x){return !(x.title===s.title&&x.sig===s.sig)});
+    lib.items.push(s);
+    if(lib.items.length>300)lib.items=lib.items.slice(-300);
+    if(libWrite(lib)){renderLib();say(libT("libSaved"),"ok")}
+  };
+  if(PRO.active){doSave();return}
+  // Free tier keeps one saved setup. Editing that same setup stays free;
+  // saving a second one is a Pro feature.
+  var probe=captureSetup(title,student),lib=libRead();
+  var isEdit=lib.items.some(function(x){return x.title===probe.title&&x.sig===probe.sig});
+  if(!isEdit&&lib.items.length>=1){requirePro(doSave,"library");return}
+  doSave();
+});
+g("libAddMark").addEventListener("click",function(){
+  if(!(loopA>=0&&loopB>loopA)){say(libT("libNoLoop"),"err");return}
+  var name=g("markName").value.trim()||("Section "+(marksList.length+1));
+  marksList.push({id:"m"+Date.now().toString(36)+Math.random().toString(36).slice(2,5),label:name.slice(0,60),a:loopA,b:loopB});
+  g("markName").value="";renderMarks();say(libT("libMarkAdded"),"ok");
+});
+g("libExport").addEventListener("click",function(){
+  requirePro(function(){
+    var payload={app:"songbench",version:1,exportedAt:new Date().toISOString(),items:libRead().items};
+    download(new Blob([JSON.stringify(payload,null,2)],{type:"application/json"}),"songbench-library-"+new Date().toISOString().slice(0,10)+".json");
+    say(libT("libExported"),"ok");
+  },"library");
+});
+g("libImport").addEventListener("click",function(){requirePro(function(){g("libFile").click()},"library")});
+g("libFile").addEventListener("change",function(e){
+  var f=(e.target.files||[])[0];if(!f)return;
+  var r=new FileReader();
+  r.onload=function(){
+    try{
+      if(!PRO.active){say("JSON backup is a Pro feature.","err");return}
+      var o=JSON.parse(r.result);
+      if(!o||!Array.isArray(o.items))throw new Error("bad");
+      var lib=libRead(),seen={},added=0;
+      lib.items.forEach(function(x){seen[x.id]=1});
+      o.items.slice(0,500).forEach(function(x){
+        if(!x||typeof x!=="object"||!x.id||seen[x.id])return;
+        seen[x.id]=1;lib.items.push(x);added++;
+      });
+      lib.items=lib.items.slice(-500);
+      libWrite(lib);renderLib();say(added+" "+libT("libImported"),"ok");
+    }catch(err){say(libT("libBadFile"),"err")}
+  };
+  r.readAsText(f);
+  e.target.value="";
+});
+g("libPrint").addEventListener("click",function(){requirePro(function(){printSheet(null)},"print")});
+g("libClear").addEventListener("click",function(){
+  if(!window.confirm(libT("libConfirmClear")))return;
+  libWrite({version:1,items:[]});renderLib();say(libT("libCleared"),"ok");
+});
+
+/* ---------- 3. ZIP packs: speed ladder + multi-file batch --------- */
+var CRC_TABLE=(function(){
+  var t=new Uint32Array(256),i,k,c;
+  for(i=0;i<256;i++){c=i;for(k=0;k<8;k++)c=(c&1)?(0xEDB88320^(c>>>1)):(c>>>1);t[i]=c>>>0}
+  return t;
+})();
+function crc32(u8){var c=0xFFFFFFFF;for(var i=0;i<u8.length;i++)c=CRC_TABLE[(c^u8[i])&255]^(c>>>8);return (c^0xFFFFFFFF)>>>0}
+function zipBlob(files){
+  var parts=[],central=[],offset=0;
+  files.forEach(function(f){
+    var nm=new TextEncoder().encode(f.name),data=f.data,crc=crc32(data),sz=data.length;
+    var lh=new Uint8Array(30+nm.length),dv=new DataView(lh.buffer);
+    dv.setUint32(0,0x04034b50,true);dv.setUint16(4,20,true);dv.setUint16(6,0x0800,true);
+    dv.setUint32(14,crc,true);dv.setUint32(18,sz,true);dv.setUint32(22,sz,true);dv.setUint16(26,nm.length,true);
+    lh.set(nm,30);parts.push(lh,data);
+    var cd=new Uint8Array(46+nm.length),cv=new DataView(cd.buffer);
+    cv.setUint32(0,0x02014b50,true);cv.setUint16(4,20,true);cv.setUint16(6,20,true);cv.setUint16(8,0x0800,true);cv.setUint16(10,0,true);
+    cv.setUint32(16,crc,true);cv.setUint32(20,sz,true);cv.setUint32(24,sz,true);cv.setUint16(28,nm.length,true);
+    cv.setUint32(42,offset,true);cd.set(nm,46);central.push(cd);
+    offset+=lh.length+sz;
+  });
+  var cdSize=0;central.forEach(function(c){cdSize+=c.length});
+  var eo=new Uint8Array(22),ev=new DataView(eo.buffer);
+  ev.setUint32(0,0x06054b50,true);ev.setUint16(8,files.length,true);ev.setUint16(10,files.length,true);
+  ev.setUint32(12,cdSize,true);ev.setUint32(16,offset,true);
+  return new Blob(parts.concat(central,[eo]),{type:"application/zip"});
+}
+function txtFile(name,text){return {name:name,data:new TextEncoder().encode(text)}}
+async function wavBytes(b){return new Uint8Array(await wavBlob(b).arrayBuffer())}
+function safeName(s){return String(s||"audio").replace(/\.[^.]+$/,"").replace(/[^\w\- ]/g,"_").slice(0,70)||"audio"}
+async function buildSpeedLadder(){
+  if(!buf){say(libT("trNeedFile"),"err");return}
+  var start=Math.max(50,Math.min(100,num(g("trStart").value,60))),
+      step=Math.max(5,Math.min(20,num(g("trStep").value,10))),
+      levels=Math.max(2,Math.min(8,num(g("trLevels").value,5))),
+      btn=g("trBuild"),files=[],
+      man=["Songbench speed ladder","Source: "+(fileName||"(local file)"),
+           "Start "+start+"% / step "+step+"% / "+levels+" steps",
+           "Use the files in order: start slow, move up when the passage is clean.",""];
+  btn.disabled=true;
+  try{
+    for(var i=0;i<levels;i++){
+      var v=Math.min(125,start+i*step);
+      g("trMsg").textContent=libT("trBuilding")+" "+(i+1)+"/"+levels+" ("+v+"%)";
+      var p={speed:v/100,semi:P.semi,follow:P.follow,cancel:P.cancel,rev:P.rev,sec:P.sec,bass:P.bass,pan:P.pan,gain:P.gain,norm:P.norm};
+      var b=await renderFinal(true,p);
+      if(!b)throw new Error("render returned null");
+      var nm=String(i+1).padStart(2,"0")+"_"+v+"pct_"+safeName(fileName)+".wav";
+      files.push({name:nm,data:await wavBytes(b)});
+      man.push(nm+"  -  "+v+"% speed");
+    }
+    man.push("","Tempo: "+(bpm?bpm+" BPM":"-")+"   Key: "+(g("keyName").value||"-"),
+      "Note: "+(g("note").value||"-"),"",
+      "All rendering happened locally in your browser. No audio was uploaded.");
+    files.push(txtFile("manifest.txt",man.join("\n")),txtFile("practice_sheet.txt",sheetText()));
+    download(zipBlob(files),safeName(fileName)+"_speed_ladder.zip");
+    g("trMsg").textContent=libT("trDone")+" "+levels+" "+libT("trVersions");
+    say("Speed ladder ZIP is ready.","ok");
+  }catch(e){
+    g("trMsg").textContent=libT("trFail");say("Could not build the pack: "+(e&&e.message?e.message:e),"err");
+  }finally{btn.disabled=false}
+}
+function decodeFile(f){
+  return new Promise(function(resolve,reject){
+    var r=new FileReader();
+    r.onload=function(){ensureAC().decodeAudioData(r.result,resolve,reject)};
+    r.onerror=function(){reject(new Error("read failed"))};
+    r.readAsArrayBuffer(f);
+  });
+}
+async function buildBatch(){
+  if(!queueFiles.length){say(libT("trNoQueue"),"err");return}
+  syncPFromUI();
+  var btn=g("trBatch"),files=[],
+      man=["Songbench batch practice pack","Same settings applied to every file",
+           "Speed "+Math.round(speed*100)+"% - transpose "+(semi>0?"+":"")+semi+" st - key "+(g("keyName").value||"-"),""];
+  btn.disabled=true;
+  try{
+    for(var i=0;i<queueFiles.length;i++){
+      var f=queueFiles[i];
+      g("trMsg").textContent=libT("trBuilding")+" "+(i+1)+"/"+queueFiles.length+": "+f.name;
+      var b=await decodeFile(f),rendered=await renderFinal(false,P,b);
+      if(!rendered)throw new Error("render returned null");
+      var nm=safeName(f.name)+"_practice.wav";
+      files.push({name:nm,data:await wavBytes(rendered)});
+      man.push(nm+"  <-  "+f.name);
+    }
+    man.push("","All decoding and rendering happened locally. No audio was uploaded.");
+    files.push(txtFile("manifest.txt",man.join("\n")));
+    download(zipBlob(files),"songbench_practice_pack.zip");
+    g("trMsg").textContent=libT("trDone")+" "+queueFiles.length+" "+libT("trVersions");
+    say("Batch ZIP is ready.","ok");
+  }catch(e){
+    g("trMsg").textContent=libT("trFail");say("Could not build the pack: "+(e&&e.message?e.message:e),"err");
+  }finally{btn.disabled=false}
+}
+g("trBuild").addEventListener("click",function(){requirePro(buildSpeedLadder,"trainer")});
+g("trBatch").addEventListener("click",function(){requirePro(buildBatch,"batch")});
+g("trFiles").addEventListener("change",function(e){
+  queueFiles=Array.prototype.slice.call(e.target.files||[]);
+  var box=g("trQueue");box.innerHTML="";
+  if(!queueFiles.length){box.innerHTML='<span class="mut">-</span>';return}
+  queueFiles.forEach(function(f){var c=document.createElement("span");c.className="chip";c.textContent=f.name;box.appendChild(c)});
+});
+
+buildPresetUI();buildBatchUI();applyParams(PRESETS[0],"original");applyPageConfig();restoreHash();syncPFromUI();updateBatchCount();drawWave();
+applyLibI18n();renderLib();renderMarks();
+</script>
+<script>
+// Songbench chord finder — browser-local chroma analysis.
+// FFT windows -> 12 pitch classes -> chord template matching (major, minor,
+// dominant 7, minor 7) with median smoothing. Free: first 60 seconds.
+// Pro ($3.99 once): full song + copyable chord chart.
+(function(){
+"use strict";
+var $=function(id){return document.getElementById(id)};
+var drop=$("cfDrop"),fileIn=$("cfFile"),status=$("cfStatus"),runBtn=$("cfRun"),
+    out=$("cfOut"),copyBtn=$("cfCopy"),player=$("cfPlayer");
+var audio=null,chart=null; // {name,dur,mono,sr} / [{t,chord,conf}]
+function say(m){status.textContent=m}
+function isPro(){return !!(window.PRO&&window.PRO.active)}
+var NAMES=["C","C#","D","D#","E","F","F#","G","G#","A","A#","B"];
+var TEMPLATES=[];
+for(var r=0;r<12;r++){
+  TEMPLATES.push({name:NAMES[r],notes:[0,4,7],root:r});
+  TEMPLATES.push({name:NAMES[r]+"m",notes:[0,3,7],root:r});
+  TEMPLATES.push({name:NAMES[r]+"7",notes:[0,4,7,10],root:r});
+  TEMPLATES.push({name:NAMES[r]+"m7",notes:[0,3,7,10],root:r});
+}
+function fft(re,im){
+  var n=re.length;
+  for(var i=1,j=0;i<n;i++){var bit=n>>1;for(;j&bit;bit>>=1)j^=bit;j^=bit;
+    if(i<j){var t=re[i];re[i]=re[j];re[j]=t;t=im[i];im[i]=im[j];im[j]=t}}
+  for(var len=2;len<=n;len<<=1){
+    var ang=-2*Math.PI/len,wr=Math.cos(ang),wi=Math.sin(ang);
+    for(var i2=0;i2<n;i2+=len){var cwr=1,cwi=0;
+      for(var k=0;k<len/2;k++){
+        var ur=re[i2+k],ui=im[i2+k];
+        var vr=re[i2+k+len/2]*cwr-im[i2+k+len/2]*cwi;
+        var vi=re[i2+k+len/2]*cwi+im[i2+k+len/2]*cwr;
+        re[i2+k]=ur+vr;im[i2+k]=ui+vi;re[i2+k+len/2]=ur-vr;im[i2+k+len/2]=ui-vi;
+        var nwr=cwr*wr-cwi*wi;cwi=cwr*wi+cwi*wr;cwr=nwr;
+      }}}
+}
+function chromaAt(mono,sr,start,size){
+  var re=new Float64Array(size),im=new Float64Array(size);
+  for(var i=0;i<size;i++){
+    var x=(start+i<mono.length)?mono[start+i]:0;
+    re[i]=x*(0.5-0.5*Math.cos(2*Math.PI*i/(size-1)));
+  }
+  fft(re,im);
+  var chroma=new Float64Array(12),energy=0;
+  for(var bin=2;bin<size/2;bin++){
+    var f=bin*sr/size;
+    if(f<55||f>2200)continue;
+    var mag=Math.sqrt(re[bin]*re[bin]+im[bin]*im[bin]);
+    var midi=Math.round(69+12*Math.log2(f/440));
+    var w=mag/(1+Math.max(0,midi-72)*0.15);
+    chroma[((midi%12)+12)%12]+=w;energy+=w;
+  }
+  if(energy>0)for(var j=0;j<12;j++)chroma[j]/=energy;
+  return chroma;
+}
+function matchChord(chroma){
+  var best=null,bestScore=-1;
+  TEMPLATES.forEach(function(t){
+    var score=0;
+    for(var pc=0;pc<12;pc++){
+      var rel=((pc-t.root)%12+12)%12;
+      score+=t.notes.indexOf(rel)>=0?chroma[pc]*1.6:-chroma[pc]*0.55;
+    }
+    if(t.notes.length===4)score*=0.9; // prefer plain triads unless the 7th is really there
+    if(score>bestScore){bestScore=score;best=t.name}
+  });
+  return {chord:best,score:bestScore};
+}
+function analyze(seconds){
+  var sr=audio.sr,size=8192,hop=Math.floor(sr*0.5);
+  var total=Math.min(audio.mono.length,Math.floor(sr*seconds));
+  var frames=[];
+  for(var start=0;start+size<=total;start+=hop){
+    var c=chromaAt(audio.mono,sr,start,size);
+    var m=matchChord(c);
+    frames.push({t:start/sr,chord:m.chord,score:m.score});
+  }
+  // median smoothing over 3 frames
+  var smooth=frames.map(function(f,i){
+    var win=[frames[Math.max(0,i-1)].chord,f.chord,frames[Math.min(frames.length-1,i+1)].chord];
+    var counts={};win.forEach(function(c){counts[c]=(counts[c]||0)+1});
+    var top=f.chord;Object.keys(counts).forEach(function(c){if(counts[c]>counts[top])top=c});
+    return {t:f.t,chord:top};
+  });
+  var merged=[];
+  smooth.forEach(function(f){
+    if(!merged.length||merged[merged.length-1].chord!==f.chord)merged.push(f);
+  });
+  return merged;
+}
+function fmtT(s){var m=Math.floor(s/60),ss=Math.floor(s%60);return m+":"+(ss<10?"0":"")+ss}
+function render(){
+  out.innerHTML="";
+  chart.forEach(function(f){
+    var b=document.createElement("button");b.type="button";b.className="focus-chip";
+    b.textContent=f.chord+"  "+fmtT(f.t);
+    b.title="Play from "+fmtT(f.t);
+    b.onclick=function(){if(player.src){player.currentTime=f.t;player.play()}};
+    out.appendChild(b);
+  });
+  copyBtn.disabled=false;
+}
+async function loadFile(file){
+  if(!file)return;
+  say("Decoding "+file.name+" …");
+  try{
+    var raw=await file.arrayBuffer();
+    var AC=window.AudioContext||window.webkitAudioContext;
+    var tmp=new AC();var decoded=await tmp.decodeAudioData(raw.slice(0));tmp.close();
+    var sr=22050,len=Math.ceil(decoded.duration*sr);
+    var off=new OfflineAudioContext(1,len,sr);
+    var src=off.createBufferSource();src.buffer=decoded;src.connect(off.destination);src.start();
+    var buf=await off.startRendering();
+    audio={name:file.name,dur:decoded.duration,mono:buf.getChannelData(0).slice(),sr:sr};
+    player.src=URL.createObjectURL(file);
+    runBtn.disabled=false;chart=null;out.innerHTML="";copyBtn.disabled=true;
+    say("Loaded "+file.name+" ("+audio.dur.toFixed(0)+"s). Free analysis covers the first 60 seconds; Pro covers the full song.");
+  }catch(e){say("Could not decode that file. Try MP3, WAV, M4A, OGG or FLAC.")}
+}
+drop.addEventListener("click",function(){fileIn.click()});
+fileIn.addEventListener("change",function(){loadFile(fileIn.files[0])});
+["dragover","dragleave","drop"].forEach(function(ev){
+  drop.addEventListener(ev,function(e){e.preventDefault();
+    if(ev==="drop"&&e.dataTransfer.files.length)loadFile(e.dataTransfer.files[0])});
+});
+runBtn.addEventListener("click",function(){
+  if(!audio)return;
+  var seconds=isPro()?audio.dur:Math.min(60,audio.dur);
+  say("Analyzing chords …");
+  setTimeout(function(){
+    chart=analyze(seconds);render();
+    say("Found "+chart.length+" chord changes in the first "+Math.round(seconds)+"s. Click a chord to hear that moment."+
+      (isPro()?"":" Pro ($3.99 once) analyzes the full song and unlocks the copyable chart."));
+  },30);
+});
+copyBtn.addEventListener("click",function(){
+  if(!chart)return;
+  function doCopy(){
+    if(!isPro()&&audio.dur>60){chart=analyze(audio.dur);render()}
+    var text=audio.name+" — chords (Songbench)\n"+chart.map(function(f){return fmtT(f.t)+"  "+f.chord}).join("\n");
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){say("Full chord chart copied to clipboard.")});
+    }else say(text);
+  }
+  if(isPro())doCopy();
+  else if(typeof requirePro==="function")requirePro(doCopy,"analyze");
+  else doCopy();
+});
+window.SongbenchChordFinder={analyze:analyze};
+})();
+
+</script>
+<script>(function(){document.querySelectorAll('[data-filepick]').forEach(function(b){var i=document.getElementById(b.getAttribute('data-filepick'));if(!i)return;b.addEventListener('click',function(e){e.stopPropagation();i.click();});i.addEventListener('change',function(){var n=document.getElementById(i.id+'Name');if(n)n.textContent=i.files&&i.files.length?(i.files.length>1?i.files.length+' files chosen':i.files[0].name):'No file chosen';});});})();</script>
+</body>
+</html>
