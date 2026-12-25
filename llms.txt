@@ -49,6 +49,7 @@ recording does not make it royalty-free. Share links contain practice parameters
 ## Published entry pages
 
 - https://songbench.online/ :: slow down song without changing pitch
+- https://songbench.online/pricing/ :: pricing - free tier vs Songbench Pro ($3.99 once, no subscription)
 - https://songbench.online/transpose-song/ :: change key of a song
 - https://songbench.online/ab-loop/ :: ab loop player
 - https://songbench.online/slowed-reverb/ :: slowed and reverb generator (free online maker)
