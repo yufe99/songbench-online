@@ -175,7 +175,23 @@ footer{border-top:1px solid var(--line);background:#fbfdfb;padding:26px 0;margin
 @media print{body.app>*:not(#printSheet){display:none!important}#printSheet{display:block!important}@page{margin:18mm}}
 @media(max-width:900px){.hd nav{gap:14px}}
 @media(max-width:760px){h1{font-size:34px;letter-spacing:-1px;background:none;-webkit-text-fill-color:var(--acc)}.sub{font-size:16px}.g3,.g2{grid-template-columns:1fr}.hd nav{display:none}.hero{padding:52px 20px 28px;margin:0 -20px}.card{padding:18px}.wrap{padding:0 20px}}
-main{padding:46px 0 10px}.wrap{max-width:860px}main h1{font-size:40px;text-align:left;max-width:none;letter-spacing:-1px;background:none;-webkit-text-fill-color:var(--ink);color:var(--ink)}main .sub{margin-left:0;text-align:left}main p{max-width:760px}h2{font-size:22px}p{margin:0 0 12px}ul{margin:0 0 12px;padding-left:22px}.card{margin-bottom:16px}.smlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:4px 18px;list-style:none;padding:0;margin:0}.smlist li{font-size:14.5px}.smlist li::before{content:"\2192";color:var(--acc);margin-right:7px}</style>
+main{padding:46px 0 10px}.wrap{max-width:860px}main h1{font-size:40px;text-align:left;max-width:none;letter-spacing:-1px;background:none;-webkit-text-fill-color:var(--ink);color:var(--ink)}main .sub{margin-left:0;text-align:left}main p{max-width:760px}h2{font-size:22px}p{margin:0 0 12px}ul{margin:0 0 12px;padding-left:22px}.card{margin-bottom:16px}.smlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:4px 18px;list-style:none;padding:0;margin:0}.smlist li{font-size:14.5px}.smlist li::before{content:"\2192";color:var(--acc);margin-right:7px}
+/* Contrast fix: price cards + gate follow theme vars (dark mode had white cards with light text) */
+.price{background:var(--price-bg);color:var(--ink)}
+.price.feat{background:linear-gradient(var(--price-bg),var(--price-bg)) padding-box,var(--grad) border-box}
+.price .amt{color:var(--price-ink)}
+.price h3,.price li{color:var(--ink)}
+.gatecard{background:var(--gate-bg);border-color:var(--gate-line);color:var(--ink)}
+.gatecard .gmsg{color:var(--gate-msg)}
+.hd nav a{color:var(--mut)}
+.hd select{background:var(--card)}
+.faq summary{color:var(--ink)}
+.drop strong{color:var(--ink)}
+footer{background:var(--bg)}
+.remixbar{background:var(--soft)}
+.libbox,.liblist{background:var(--card)}
+.note{background:var(--soft);color:var(--ink)}
+</style>
 </head>
 <body>
 <header><div class="wrap hd"><div class="logo"><a href="/" aria-label="Songbench home"><svg class="mark" viewBox="0 0 48 48" width="34" height="34" aria-hidden="true" focusable="false"><defs><linearGradient id="sbMark" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5ab61d"/><stop offset="1" stop-color="#0aa58f"/></linearGradient></defs><rect width="48" height="48" rx="13" fill="url(#sbMark)"/><path d="M11 30h26" stroke="#fff" stroke-width="3.6" stroke-linecap="round"/><path d="M15 30v7M33 30v7" stroke="#fff" stroke-width="3.6" stroke-linecap="round"/><path d="M15 23v-5M21 23v-11M27 23v-8M33 23v-4" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg><span class="word">Song<span>bench</span></span></a></div><nav><a href="/">Tool</a><a href="/tools/">Tools</a><a href="/pricing/">Pricing</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/contact/">Contact</a><a href="/sitemap/">Sitemap</a></nav></div></header>
