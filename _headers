@@ -37,3 +37,7 @@
 
 /sitemap_index.xml
   Content-Type: application/xml; charset=utf-8
+
+/vocal-remover/*
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Embedder-Policy: credentialless
