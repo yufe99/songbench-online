@@ -56,6 +56,9 @@ recording does not make it royalty-free. Share links contain practice parameters
 - https://songbench.online/transpose-song/ :: change key of a song
 - https://songbench.online/ab-loop/ :: ab loop player
 - https://songbench.online/slowed-reverb/ :: slowed and reverb generator (free online maker)
+- https://songbench.online/slowed-and-reverb-maker/ :: slowed and reverb maker (one-click 0.85x preset, slow and reverb maker)
+- https://songbench.online/slowed-and-reverb-studio/ :: slowed and reverb studio (tune speed, reverb mix and warm bass)
+- https://songbench.online/how-to-slow-and-reverb-songs/ :: how to slow and reverb songs (step-by-step guide with the free tool)
 - https://songbench.online/nightcore/ :: nightcore maker
 - https://songbench.online/daycore/ :: daycore maker
 - https://songbench.online/speed-up/ :: sped up song
