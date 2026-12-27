@@ -88,7 +88,8 @@ button.pri{background:var(--grad);border:0;color:#fff;font-weight:600;box-shadow
 button.pri:hover{filter:brightness(1.05);color:#fff;transform:translateY(-1px)}
 button:disabled{opacity:.45;cursor:not-allowed;transform:none;box-shadow:none}
 button:disabled:hover{background:#fff;color:#294036;border-color:#dce5dd}
-button.pri:disabled:hover{background:var(--grad);color:#fff;border:0}
+button.pri:disabled{opacity:1;background:var(--soft);color:var(--ink);border:1px solid #d5e7d7;box-shadow:none;transform:none;cursor:not-allowed}
+button.pri:disabled:hover{background:var(--soft);color:var(--ink);border-color:#d5e7d7;filter:none;transform:none}
 button.on{background:var(--soft);border-color:#a8d6b0;color:#237345}
 .wave{position:relative;margin-top:18px}
 canvas{width:100%;height:140px;display:block;background:linear-gradient(180deg,#fbfdfb,#f6faf8);border:1px solid #dfe8df;border-radius:14px;touch-action:none;cursor:crosshair}
