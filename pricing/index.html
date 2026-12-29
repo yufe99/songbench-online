@@ -192,6 +192,9 @@ footer{background:var(--bg)}
 .libbox,.liblist{background:var(--card)}
 .note{background:var(--soft);color:var(--ink)}
 </style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Product","name":"Songbench Pro","description":"One-time unlock for the Songbench browser audio toolkit: batch ZIP bundles, unlimited tempo/key detection, saved setups and practice packs. Single slowed, nightcore and sped-up exports are full length free.","url":"https://songbench.online/pricing/","brand":{"@type":"Brand","name":"Songbench"},"offers":{"@type":"Offer","price":"3.99","priceCurrency":"USD","url":"https://songbench.online/pricing/","description":"One-time payment, yours for life. No subscription."}}
+</script>
 </head>
 <body>
 <header><div class="wrap hd"><div class="logo"><a href="/" aria-label="Songbench home"><svg class="mark" viewBox="0 0 48 48" width="34" height="34" aria-hidden="true" focusable="false"><defs><linearGradient id="sbMark" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5ab61d"/><stop offset="1" stop-color="#0aa58f"/></linearGradient></defs><rect width="48" height="48" rx="13" fill="url(#sbMark)"/><path d="M11 30h26" stroke="#fff" stroke-width="3.6" stroke-linecap="round"/><path d="M15 30v7M33 30v7" stroke="#fff" stroke-width="3.6" stroke-linecap="round"/><path d="M15 23v-5M21 23v-11M27 23v-8M33 23v-4" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg><span class="word">Song<span>bench</span></span></a></div><nav><a href="/">Tool</a><a href="/tools/">Tools</a><a href="/pricing/">Pricing</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/contact/">Contact</a><a href="/sitemap/">Sitemap</a></nav></div></header>
@@ -203,9 +206,33 @@ footer{background:var(--bg)}
   <p class="mut">Everything runs in your browser. The free tier lets you try the studio and take a preview; single slowed, nightcore and sped-up exports are full length free; Pro unlocks batch ZIP bundles, saving, automation and practice packs - one payment, no subscription.</p>
   <div class="grid g2" style="margin-top:16px">
     <div class="price"><h3>Free</h3><div class="amt">$0</div><p class="mut">Full-length single slowed, nightcore and sped-up exports in WAV and MP3. No account, no watermark, no upload.</p><ul><li>Open, play, slow down, transpose, A-B loop</li><li>All 8 presets and centre-vocal cancel</li><li>Full-length single slowed / nightcore / sped-up WAV + MP3 export</li><li>60-second preview for other practice exports</li><li>One automatic tempo / key analysis</li><li>Save one practice setup in this browser</li><li>Share a practice sheet by link</li></ul></div>
-    <div class="price feat"><h3>Songbench Pro</h3><div class="amt">$3.99<span style="font-size:14px;font-weight:400"> once</span></div><p class="mut">One payment, yours for life. No subscription, no renewal, no cloud processing.</p><ul><li>Batch ZIP bundles and multi-file queue</li><li>Unlimited automatic BPM / key detection + beat grid</li><li>Unlimited named sections and saved setups</li><li>Printable homework sheets + JSON backup</li><li>Speed Trainer and graded practice packs</li><li>Multi-file queue and one-click ZIP bundles</li><li>Google sign-in; restore Pro on any device</li></ul><button id="buyPro" class="buybtn" type="button">Get Songbench Pro - $3.99</button><small class="buymsg mut" id="buyMsg">Google sign-in is required first. Secure one-time payment by Waffo, no subscription.</small><button type="button" class="linkbtn" id="restorePro" style="display:block;margin-top:10px">Already purchased? Restore Pro</button></div>
+    <div class="price feat"><h3>Songbench Pro</h3><div class="amt">$3.99<span style="font-size:14px;font-weight:400"> once</span></div><p class="mut">One payment, yours for life. No subscription, no renewal, no cloud processing.</p><ul><li>Batch ZIP bundles and multi-file queue</li><li>Unlimited automatic BPM / key detection + beat grid</li><li>Unlimited named sections and saved setups</li><li>Printable homework sheets + JSON backup</li><li>Speed Trainer and graded practice packs</li><li>Multi-file queue and one-click ZIP bundles</li><li>Google sign-in; restore Pro on any device</li></ul><button id="buyPro" class="buybtn" type="button">Get Songbench Pro - $3.99</button><small class="buymsg mut" id="buyMsg">Google sign-in is required first. Secure one-time payment by Waffo, no subscription.</small><button type="button" class="linkbtn" id="restorePro" style="display:block;margin-top:10px">Already purchased? Restore Pro</button>
+<small class="mut" style="display:block;margin-top:10px">7-day refund for first-time buyers — see the <a href="/terms/">Terms</a>. Secure checkout by Waffo; how we handle your data: <a href="/privacy/">Privacy</a>.</small></div>
   </div>
   <p class="mut" style="margin-top:12px;font-size:12.5px">Prices are in USD; applicable tax is calculated at checkout. Pro is a lightweight software unlock rather than copy protection - the Terms describe honestly what it does and does not do.</p>
+  <div class="libbox" style="margin-top:18px">
+    <div class="libhead"><h3>Practice tips and new tools, by email</h3></div>
+    <p class="mut">One short email when a new practice tool or feature ships. No spam; your address is stored only on this site — see the <a href="/privacy/">privacy policy</a>. Unsubscribe any time by replying. Your audio still never leaves this device.</p>
+    <form data-subscribe="pricing" style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px">
+      <label for="capture-email-pricing" style="flex-basis:100%;font-weight:600">Email address</label>
+      <input id="capture-email-pricing" type="email" required autocomplete="email" placeholder="you@example.com" style="flex:1 1 240px;min-height:44px;padding:10px 12px;font-size:16px">
+      <button type="submit" style="min-height:44px">Send me practice tips</button>
+      <span class="mut" data-subscribe-status role="status"></span>
+    </form>
+  </div>
+  <script>
+  document.querySelectorAll('[data-subscribe]').forEach(function(form){
+    form.addEventListener('submit',function(e){
+      e.preventDefault();
+      var input=form.querySelector('input[type="email"]'),status=form.querySelector('[data-subscribe-status]'),btn=form.querySelector('button[type="submit"]');
+      btn.disabled=true; if(status)status.textContent='Saving\u2026';
+      fetch('/api/subscribe',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:input.value.trim(),source:form.getAttribute('data-subscribe')})})
+      .then(function(r){ if(!r.ok)throw new Error(r.status); form.innerHTML='<p role="status" style="font-weight:600">You are on the list. Welcome aboard.</p>'; })
+      .catch(function(){ btn.disabled=false; if(status)status.textContent='That did not save. Check the address and try again.'; });
+    });
+  });
+  </script>
+
 </section>
 <section class="card" style="margin-top:18px"><h2>How buying Pro works</h2>
 <p>Click "Get Songbench Pro - $3.99" and sign in with Google first, so the order and your Pro licence can be tied to a real email address. Payment is a secure one-time checkout by Waffo - no subscription and no renewal. Free tools and single full-length remix exports never need an account, and your audio never leaves the device.</p>
