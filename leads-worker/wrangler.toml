@@ -1,0 +1,9 @@
+name = "songbench-leads"
+main = "worker.mjs"
+compatibility_date = "2026-11-13"
+workers_dev = false
+routes = [{ pattern = "songbench.online/api/subscribe", zone_name = "songbench.online" }]
+
+[[kv_namespaces]]
+binding = "LEADS_KV"
+id = "8110735175a745a0996866c80d1b1734"
