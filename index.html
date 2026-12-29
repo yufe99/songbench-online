@@ -311,6 +311,29 @@ footer{border-top:1px solid var(--line);background:var(--footer-bg);padding:26px
     <button id="expSheet" disabled data-i18n="btnSheet">Download practice sheet</button>
     <button id="share" disabled data-i18n="btnShare">Copy share link</button>
   </div>
+  <div class="libbox" style="margin-top:18px">
+    <div class="libhead"><h3>Practice tips and new tools, by email</h3></div>
+    <p class="mut">One short email when a new practice tool or feature ships. No spam; your address is stored only on this site — see the <a href="/privacy/">privacy policy</a>. Unsubscribe any time by replying. Your audio still never leaves this device.</p>
+    <form data-subscribe="home-export" style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px">
+      <label for="capture-email-home-export" style="flex-basis:100%;font-weight:600">Email address</label>
+      <input id="capture-email-home-export" type="email" required autocomplete="email" placeholder="you@example.com" style="flex:1 1 240px;min-height:44px;padding:10px 12px;font-size:16px">
+      <button type="submit" style="min-height:44px">Send me practice tips</button>
+      <span class="mut" data-subscribe-status role="status"></span>
+    </form>
+  </div>
+  <script>
+  document.querySelectorAll('[data-subscribe]').forEach(function(form){
+    form.addEventListener('submit',function(e){
+      e.preventDefault();
+      var input=form.querySelector('input[type="email"]'),status=form.querySelector('[data-subscribe-status]'),btn=form.querySelector('button[type="submit"]');
+      btn.disabled=true; if(status)status.textContent='Saving\u2026';
+      fetch('/api/subscribe',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:input.value.trim(),source:form.getAttribute('data-subscribe')})})
+      .then(function(r){ if(!r.ok)throw new Error(r.status); form.innerHTML='<p role="status" style="font-weight:600">You are on the list. Welcome aboard.</p>'; })
+      .catch(function(){ btn.disabled=false; if(status)status.textContent='That did not save. Check the address and try again.'; });
+    });
+  });
+  </script>
+
 
   <div class="row" style="margin-top:18px">
     <div class="ctl">
