@@ -16,7 +16,7 @@ const ALLOWED_PROPS = {
   task_error: new Set(["reason", "probe"]),
   export: new Set(["probe"]),
   cta_click: new Set(["moment", "offer_id", "variant", "ref", "sfr", "probe"]),
-  paywall_shown: new Set(["moment", "offer_id", "variant", "ref", "sfr", "probe"]),
+  paywall_shown: new Set(["moment", "where", "reason", "offer_id", "variant", "ref", "sfr", "probe"]),
   tool_job: new Set(["next", "outcome", "reason", "ms", "lane", "dur_s", "fmt", "kbps", "probe"]),
   first_paid_use: new Set(["plan_id", "probe"]),
 };
@@ -92,6 +92,10 @@ function sanitizeProps(name, props) {
       if (typeof value === "string" && /^[a-z][a-z0-9_]{0,39}$/.test(value)) result.moment = value.slice(0, 40);
       continue;
     }
+    if (key === "where") {
+      if (typeof value === "string" && /^[a-z][a-z0-9_]{0,31}$/.test(value)) result.where = value.slice(0, 32);
+      continue;
+    }
     if (key === "sfr" || key === "ref") {
       if (typeof value === "string" && /^[a-f0-9]{16}$/.test(value)) result[key] = value;
       continue;
@@ -126,11 +130,15 @@ export async function onRequestPost(context) {
   const sid = safeText(payload && payload.sid, 32);
   if (sid && !SID_RE.test(sid)) return json({ error: "invalid_sid" }, 400);
   const props = sanitizeProps(name, payload && payload.props);
+  if ("probe" in props) {
+    if (props.probe) props.probe = 1;
+    else delete props.probe;
+  }
   if (
     context.request.headers.get("x-shipsite-probe") === "1" ||
     context.request.headers.get("x-shipsite-qa-visit") === "1"
   ) {
-    props.probe = true;
+    props.probe = 1;
   }
 
   // Respect visitor DNT/GPC: do not persist a tracking event when the
